@@ -521,7 +521,7 @@
     "id": "2.11",
     "type": "writing",
     "prompt_ar": "صف مسكنك في خمس جمل، واستعمل ثلاث صفات على الأقل قبل الأسماء.",
-    "sample": "Ich wohne in einem Haus am Stadtrand. Das große Wohnzimmer ist mein Lieblingsraum. Auf dem grünen Sofa lese ich gern. Die moderne Küche ist nicht sehr groß. Hinter dem Haus gibt es den schönen Garten, den mein Vater pflegt.",
+    "sample": "Ich wohne in einem Haus am Stadtrand. Das große Wohnzimmer ist mein Lieblingsraum. Auf dem grünen Sofa lese ich gern. Die moderne Küche ist nicht sehr groß. Hinter dem Haus liegt der schöne Garten, den mein Vater pflegt.",
     "sol_ar": "انتبه إلى الحالة الإعرابية وجنس الاسم قبل اختيار النهاية."
    }
   ]
@@ -693,7 +693,7 @@
    {
     "id": "3.1",
     "type": "fill",
-    "q": "Gestern ___ ich nicht im Büro, ich war krank. (sein)",
+    "q": "Gestern ___ ich nicht im Büro, ich hatte Fieber. (sein)",
     "answers": [
      "war"
     ],
@@ -720,7 +720,7 @@
    {
     "id": "3.4",
     "type": "choice",
-    "q": "Wir ___ am Wochenende arbeiten.",
+    "q": "Letztes Wochenende ___ wir arbeiten.",
     "options": [
      "müssten",
      "mussten",
