@@ -228,7 +228,7 @@ function renderListening(u){
   const player = el('div','player');
   const audio = document.createElement('audio');
   audio.controls = true;
-  audio.preload = 'none';
+  audio.preload = 'metadata';
   audio.src = (L.audio || (u.site + '-' + String(u.unit).padStart(2,'0') + '.mp3'));
   player.appendChild(audio);
   wrap.appendChild(player);
