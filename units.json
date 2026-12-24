@@ -1,89 +1,37 @@
 [
  {
   "unit": 1,
-  "title_ar": "السفر والرحلات",
-  "title_de": "Reisen und Urlaub",
-  "intro_ar": "في هذه الوحدة نتعلم كيف نتحدث عن رحلة انتهت، وكيف نصف المكان والاتجاه.\n\nأولاً: زمن Perfekt هو أكثر أزمنة الماضي استعمالاً في الكلام. يتكون من فعل مساعد (haben أو sein) مصرَّف في المكان الثاني، ومن اسم المفعول Partizip II في آخر الجملة.\n\nنستعمل sein مع أفعال الانتقال من مكان إلى آخر مثل fahren و fliegen و gehen، ومع أفعال تغيّر الحالة مثل aufstehen و einschlafen، وكذلك مع bleiben و sein. ونستعمل haben مع معظم الأفعال الأخرى.\n\nثانياً: حروف الجر المتغيرة Wechselpräpositionen هي: in, an, auf, unter, über, vor, hinter, neben, zwischen. إذا كان السؤال Wohin? (إلى أين؟ حركة نحو هدف) جاء بعدها النصب Akkusativ. وإذا كان السؤال Wo? (أين؟ مكان ثابت) جاء بعدها الجر Dativ.",
+  "title_ar": "أدوات الربط السببية: weil · denn · nämlich",
+  "title_de": "Kausale Konnektoren: weil, denn, nämlich",
+  "intro_ar": "في هذا الدرس نتعلّم كيف نجيب عن سؤال «لماذا؟» (Warum?) بثلاث أدوات: weil و denn و nämlich. المعنى واحد («لأنّ»)، لكن ترتيب الكلمات يختلف.\n\nمع weil ينتقل الفعل إلى آخر الجملة الثانوية: Ich gehe nicht in die Schule, weil ich krank bin.\n\nمع denn يبقى الترتيب عادياً: الفاعل ثم الفعل: Ich gehe nicht in die Schule, denn ich bin krank.\n\nأما nämlich فهي ظرف يوضع داخل الجملة بعد الفعل مباشرة: Ich bin nämlich krank.",
   "blocks": [
    {
     "type": "table",
-    "caption_ar": "صياغة اسم المفعول Partizip II",
+    "caption_ar": "ترتيب الكلمات مع الأدوات الثلاث",
     "head": [
-     "نوع الفعل",
-     "المصدر",
-     "Perfekt"
+     "الأداة",
+     "الموقع",
+     "ترتيب الكلمات",
+     "مثال"
     ],
     "rows": [
      [
-      "منتظم",
-      "machen",
-      "hat gemacht"
+      "weil",
+      "تربط جملتين",
+      "الفعل في آخر الجملة",
+      "Ich bleibe zu Hause, weil ich krank bin."
      ],
      [
-      "منتظم",
-      "buchen",
-      "hat gebucht"
+      "denn",
+      "تربط جملتين",
+      "ترتيب عادي: فاعل + فعل",
+      "Ich bleibe zu Hause, denn ich bin krank."
      ],
      [
-      "شاذ",
-      "sehen",
-      "hat gesehen"
-     ],
-     [
-      "شاذ",
-      "fliegen",
-      "ist geflogen"
-     ],
-     [
-      "منفصل",
-      "ankommen",
-      "ist angekommen"
-     ],
-     [
-      "منفصل",
-      "einpacken",
-      "hat eingepackt"
-     ],
-     [
-      "غير منفصل",
-      "besuchen",
-      "hat besucht"
-     ],
-     [
-      "ينتهي بـ ieren",
-      "fotografieren",
-      "hat fotografiert"
-     ]
-    ]
-   },
-   {
-    "type": "table",
-    "caption_ar": "أداة التعريف بعد حروف الجر المتغيرة",
-    "head": [
-     "الجنس",
-     "Wohin? (Akkusativ)",
-     "Wo? (Dativ)"
-    ],
-    "rows": [
-     [
-      "مذكر",
-      "in den Park",
-      "im Park"
-     ],
-     [
-      "مؤنث",
-      "in die Stadt",
-      "in der Stadt"
-     ],
-     [
-      "محايد",
-      "ins Hotel",
-      "im Hotel"
-     ],
-     [
-      "جمع",
-      "in die Berge",
-      "in den Bergen"
+      "nämlich",
+      "ظرف داخل الجملة",
+      "بعد الفعل مباشرة",
+      "Ich bin nämlich krank."
      ]
     ]
    },
@@ -92,264 +40,182 @@
     "caption_ar": "أمثلة",
     "items": [
      {
-      "de": "Wir sind im Sommer nach Italien geflogen.",
-      "ar": "سافرنا بالطائرة إلى إيطاليا في الصيف."
+      "de": "Ich gehe nicht ins Kino, weil ich lernen muss.",
+      "ar": "لا أذهب إلى السينما لأنني يجب أن أدرس."
      },
      {
-      "de": "Ich habe ein Zimmer im Hotel gebucht.",
-      "ar": "حجزت غرفة في الفندق."
+      "de": "Ich gehe nicht ins Kino, denn ich muss lernen.",
+      "ar": "لا أذهب إلى السينما لأنني يجب أن أدرس."
      },
      {
-      "de": "Er legt den Pass in den Koffer.",
-      "ar": "يضع جواز السفر في الحقيبة."
+      "de": "Ich muss nämlich lernen.",
+      "ar": "فأنا يجب أن أدرس."
      },
      {
-      "de": "Der Pass liegt im Koffer.",
-      "ar": "جواز السفر موجود في الحقيبة."
-     },
-     {
-      "de": "Wir fahren ans Meer, weil wir Ruhe brauchen.",
-      "ar": "نسافر إلى البحر لأننا نحتاج إلى الهدوء."
+      "de": "Warum isst du nichts? — Weil ich schon gegessen habe.",
+      "ar": "لماذا لا تأكل؟ — لأنني أكلت مسبقاً."
      }
     ]
    },
    {
     "type": "note",
-    "text_ar": "الاختصارات الشائعة: in das = ins، in dem = im، an das = ans، an dem = am. ومع أسماء المدن ومعظم الدول نقول nach، أما الدول التي لها أداة فنستعمل معها in مثل: in die Schweiz، in die Türkei."
+    "text_ar": "إذا سُئلت بـ Warum فالأفضل أن تجيب بـ weil. وإذا لم يسألك أحد فيمكنك اختيار أي أداة من الثلاث."
    }
   ],
   "exercises": [
    {
     "id": "1.1",
     "type": "fill",
-    "q": "Wir ___ gestern in Berlin angekommen.",
-    "answers": [
-     "sind"
-    ],
-    "sol_ar": "الفعل ankommen يدل على انتقال، فيأخذ sein."
-   },
-   {
-    "id": "1.2",
-    "type": "fill",
-    "q": "Ich ___ viele Fotos gemacht.",
+    "q": "Ich komme nicht mit, weil ich keine Zeit ___. (haben)",
     "answers": [
      "habe"
     ],
-    "sol_ar": "الفعل machen يأخذ haben."
+    "sol_ar": "مع weil ينتقل الفعل إلى النهاية، وصيغة ich هي habe."
+   },
+   {
+    "id": "1.2",
+    "type": "choice",
+    "q": "أي جملة صحيحة؟",
+    "options": [
+     "Ich bleibe zu Hause, weil ich müde bin.",
+     "Ich bleibe zu Hause, weil ich bin müde.",
+     "Ich bleibe zu Hause, weil bin ich müde."
+    ],
+    "answer": 0,
+    "sol_ar": "بعد weil يأتي الفعل في آخر الجملة."
    },
    {
     "id": "1.3",
     "type": "choice",
-    "q": "Die Kinder sind im Meer ___.",
+    "q": "أي جملة صحيحة مع denn؟",
     "options": [
-     "geschwimmt",
-     "geschwommen",
-     "schwimmen"
+     "Ich lerne Deutsch, denn ich will in Deutschland arbeiten.",
+     "Ich lerne Deutsch, denn will ich in Deutschland arbeiten.",
+     "Ich lerne Deutsch, denn ich in Deutschland arbeiten will."
     ],
-    "answer": 1,
-    "sol_ar": "اسم المفعول من schwimmen شاذ: geschwommen."
+    "answer": 0,
+    "sol_ar": "denn لا تغيّر ترتيب الكلمات: فاعل ثم فعل."
    },
    {
     "id": "1.4",
-    "type": "choice",
-    "q": "Wir hängen die Karte an ___ Wand.",
-    "options": [
-     "der",
-     "die",
-     "den"
+    "type": "order",
+    "prompt_ar": "رتّب الكلمات لتكوّن جملة بـ weil",
+    "words": [
+     "nicht",
+     "Er",
+     "kommt",
+     "weil",
+     "Zeit",
+     "er",
+     "hat",
+     "keine"
     ],
-    "answer": 1,
-    "sol_ar": "السؤال Wohin? فنستعمل النصب، و Wand مؤنثة."
+    "answer": "Er kommt nicht, weil er keine Zeit hat.",
+    "sol_ar": "الجملة الثانية فعلها في النهاية: ... weil er keine Zeit hat."
    },
    {
     "id": "1.5",
-    "type": "choice",
-    "q": "Das Auto steht vor ___ Hotel.",
-    "options": [
-     "das",
-     "dem",
-     "den"
+    "type": "fill",
+    "q": "Ich trinke keinen Kaffee. Ich ___ nämlich schlecht. (schlafen)",
+    "answers": [
+     "schlafe"
     ],
-    "answer": 1,
-    "sol_ar": "السؤال Wo? فنستعمل الجر، و Hotel محايد."
+    "sol_ar": "nämlich ظرف يأتي بعد الفعل، والفعل يبقى في الموقع الثاني: Ich schlafe nämlich schlecht."
    },
    {
     "id": "1.6",
+    "type": "write",
+    "prompt_ar": "أجب عن السؤال بـ weil: Warum gehst du nicht zur Arbeit? (كلمة مفتاحية: krank)",
+    "answer": "Ich gehe nicht zur Arbeit, weil ich krank bin.",
+    "accept": [
+     "Weil ich krank bin."
+    ],
+    "sol_ar": "مع weil: الفعل sein في النهاية مع الضمير ich: ... weil ich krank bin."
+   },
+   {
+    "id": "1.7",
+    "type": "write",
+    "prompt_ar": "أعد كتابة الجملة بـ denn: Ich esse nichts, weil ich keinen Hunger habe.",
+    "answer": "Ich esse nichts, denn ich habe keinen Hunger.",
+    "sol_ar": "بعد denn يعود الترتيب العادي: الفاعل ثم الفعل."
+   },
+   {
+    "id": "1.8",
     "type": "match",
-    "prompt_ar": "صل الكلمة الألمانية بمعناها",
+    "prompt_ar": "صل الأداة بترتيب الكلمات الذي تفرضه",
     "pairs": [
      [
-      "die Fahrkarte",
-      "تذكرة السفر"
+      "weil",
+      "الفعل في آخر الجملة"
      ],
      [
-      "der Koffer",
-      "حقيبة السفر"
+      "denn",
+      "ترتيب عادي بعد الأداة"
      ],
      [
-      "die Abfahrt",
-      "المغادرة"
+      "nämlich",
+      "ظرف بعد الفعل داخل الجملة"
      ],
      [
-      "die Unterkunft",
-      "مكان الإقامة"
-     ],
-     [
-      "die Verspätung",
-      "التأخير"
+      "Warum?",
+      "سؤال عن السبب"
      ]
     ]
    },
    {
-    "id": "1.7",
-    "type": "order",
-    "prompt_ar": "رتّب الكلمات، وابدأ بـ Wir",
-    "words": [
-     "sind",
-     "Wir",
-     "nach",
-     "Hamburg",
-     "Zug",
-     "dem",
-     "mit",
-     "gefahren"
-    ],
-    "answer": "Wir sind mit dem Zug nach Hamburg gefahren.",
-    "sol_ar": "الفعل المساعد في المكان الثاني، واسم المفعول في آخر الجملة."
-   },
-   {
-    "id": "1.8",
-    "type": "write",
-    "prompt_ar": "حوّل إلى Perfekt: Er packt seinen Koffer.",
-    "answer": "Er hat seinen Koffer gepackt.",
-    "accept": [
-     "Er hat seinen Koffer gepackt"
-    ],
-    "sol_ar": "الفعل packen منتظم ويأخذ haben."
-   },
-   {
     "id": "1.9",
-    "type": "write",
-    "prompt_ar": "ترجم إلى الألمانية: بقينا ثلاثة أيام في فيينا.",
-    "answer": "Wir sind drei Tage in Wien geblieben.",
-    "accept": [
-     "Wir sind drei Tage in Wien geblieben",
-     "Wir sind in Wien drei Tage geblieben."
-    ],
-    "sol_ar": "الفعل bleiben يأخذ sein مع أنه لا يدل على حركة."
-   },
-   {
-    "id": "1.10",
     "type": "reading",
     "prompt_ar": "اقرأ النص ثم أجب",
-    "text_de": "Letzten Sommer ist Familie Haddad an die Ostsee gefahren. Sie hat eine kleine Ferienwohnung in der Nähe vom Strand gemietet. Am ersten Tag hat es geregnet, deshalb sind alle in ein Museum gegangen. Danach war das Wetter schön und die Kinder haben jeden Tag im Meer gebadet. Am Ende wollten sie nicht nach Hause fahren.",
+    "text_de": "Sami geht heute nicht zur Arbeit. Er hat Fieber und muss im Bett bleiben. Sein Chef ist nicht böse, denn Sami hat ihm früh am Morgen eine E-Mail geschrieben. Sami trinkt nämlich Tee und schläft viel, weil der Arzt ihm das gesagt hat.",
     "questions": [
      {
-      "q_ar": "إلى أين سافرت العائلة؟",
-      "answer": "إلى بحر البلطيق."
+      "q_ar": "لماذا لا يذهب سامي إلى العمل؟",
+      "answer": "لأنه مصاب بالحمى ويجب أن يبقى في السرير."
      },
      {
-      "q_ar": "ماذا فعلوا في اليوم الأول ولماذا؟",
-      "answer": "ذهبوا إلى متحف لأن السماء أمطرت."
+      "q_ar": "لماذا لم يغضب مديره؟",
+      "answer": "لأن سامي كتب له إيميلاً في الصباح الباكر."
      },
      {
-      "q_ar": "ماذا فعل الأطفال بعد ذلك؟",
-      "answer": "سبحوا في البحر كل يوم."
+      "q_ar": "بماذا نصحه الطبيب؟",
+      "answer": "بأن يشرب الشاي وينام كثيراً."
      }
     ]
    },
    {
-    "id": "1.11",
+    "id": "1.10",
     "type": "writing",
-    "prompt_ar": "اكتب أربع إلى ست جمل عن رحلة قمت بها، مستعملاً Perfekt.",
-    "sample": "Im April bin ich nach Istanbul geflogen. Ich habe bei einem Freund gewohnt. Wir haben die Altstadt besichtigt und viel Tee getrunken. Am Abend sind wir am Wasser spazieren gegangen. Die Reise hat mir sehr gut gefallen.",
-    "sol_ar": "تأكد من اختيار haben أو sein، ومن وضع Partizip II في آخر الجملة."
+    "prompt_ar": "اكتب خمس جمل: لماذا تتعلّم الألمانية؟ استعمل weil مرتين و denn مرة و nämlich مرة.",
+    "sample": "Ich lerne Deutsch, weil ich in Deutschland studieren möchte. Meine Familie lebt nämlich schon in Berlin. Ich gehe jeden Tag in den Kurs, denn ich möchte schnell sprechen. Außerdem brauche ich die Sprache für meine Arbeit, weil ich Ingenieur werden will.",
+    "sol_ar": "لاحظ: weil + فعل في النهاية، denn + ترتيب عادي، nämlich بعد الفعل."
    }
   ]
  },
  {
   "unit": 2,
-  "title_ar": "السكن والانتقال",
-  "title_de": "Wohnen und Umzug",
-  "intro_ar": "نتعلم في هذه الوحدة كيف نصف البيت والأثاث وكيف نتحدث عن الانتقال إلى مسكن جديد.\n\nالصفة في الألمانية نوعان من حيث الموقع. إذا جاءت بعد الفعل sein فلا تأخذ أي نهاية: Die Wohnung ist hell. وإذا جاءت قبل الاسم أخذت نهاية: die helle Wohnung.\n\nبعد أداة التعريف (der, die, das) تكون النهاية إما e وإما en. تأخذ الصفة e في حالة الرفع مع المفرد بأجناسه الثلاثة، وفي حالة النصب مع المؤنث والمحايد. وتأخذ en في كل ما عدا ذلك: النصب المذكر، والجر كله، والجمع كله.",
+  "title_ar": "الجملة الشرطية بـ wenn",
+  "title_de": "Konditionalsätze mit wenn",
+  "intro_ar": "كلمة wenn تعني «إذا / عندما» في حالة الشرط أو التكرار، وتجعل الجملة الثانوية ينتهي فعلها.\n\nالصيغتان صحيحتان:\nWenn ich Deutsch lerne, finde ich eine Arbeit. (الفعل في النهاية ثم الجملة الرئيسية)\nWenn ich Deutsch lerne, dann finde ich eine Arbeit. (نضيف dann بعد الفاصلة)\n\nإذا بدأت الجملة بـ wenn فالفعل في الجملة الرئيسية يأتي مباشرة بعد الفاصلة.",
   "blocks": [
    {
     "type": "table",
-    "caption_ar": "نهايات الصفة بعد أداة التعريف",
+    "caption_ar": "صيغتان للجملة الشرطية",
     "head": [
-     "الحالة",
-     "مذكر",
-     "مؤنث",
-     "محايد",
-     "جمع"
+     "الصيغة",
+     "المثال"
     ],
     "rows": [
      [
-      "Nominativ",
-      "der große Tisch",
-      "die neue Lampe",
-      "das kleine Zimmer",
-      "die alten Stühle"
+      "wenn …, …",
+      "Wenn es regnet, bleibe ich zu Hause."
      ],
      [
-      "Akkusativ",
-      "den großen Tisch",
-      "die neue Lampe",
-      "das kleine Zimmer",
-      "die alten Stühle"
+      "wenn …, dann …",
+      "Wenn es regnet, dann bleibe ich zu Hause."
      ],
      [
-      "Dativ",
-      "dem großen Tisch",
-      "der neuen Lampe",
-      "dem kleinen Zimmer",
-      "den alten Stühlen"
-     ]
-    ]
-   },
-   {
-    "type": "table",
-    "caption_ar": "مفردات السكن",
-    "head": [
-     "الألمانية",
-     "العربية"
-    ],
-    "rows": [
-     [
-      "die Miete",
-      "الإيجار"
-     ],
-     [
-      "die Nebenkosten",
-      "التكاليف الإضافية"
-     ],
-     [
-      "die Kaution",
-      "مبلغ التأمين"
-     ],
-     [
-      "der Vermieter",
-      "المؤجِّر"
-     ],
-     [
-      "der Mieter",
-      "المستأجر"
-     ],
-     [
-      "der Umzug",
-      "الانتقال"
-     ],
-     [
-      "umziehen",
-      "ينتقل إلى مسكن آخر"
-     ],
-     [
-      "einziehen",
-      "يدخل للسكن"
-     ],
-     [
-      "ausziehen",
-      "يغادر المسكن"
+      "الجملة الرئيسية أولاً",
+      "Ich bleibe zu Hause, wenn es regnet."
      ]
     ]
    },
@@ -358,307 +224,165 @@
     "caption_ar": "أمثلة",
     "items": [
      {
-      "de": "Die neue Wohnung liegt im dritten Stock.",
-      "ar": "تقع الشقة الجديدة في الطابق الثالث."
+      "de": "Wenn ich Zeit habe, gehe ich schwimmen.",
+      "ar": "إذا كان عندي وقت أذهب للسباحة."
      },
      {
-      "de": "Ich nehme den braunen Schrank mit.",
-      "ar": "سآخذ الخزانة البنية معي."
+      "de": "Wenn du müde bist, dann schlaf früher.",
+      "ar": "إذا كنت متعباً فنم أبكر."
      },
      {
-      "de": "Wir wohnen in dem gelben Haus, das neben der Schule steht.",
-      "ar": "نسكن في البيت الأصفر الذي يقع بجانب المدرسة."
-     },
-     {
-      "de": "Die netten Nachbarn haben uns beim Umzug geholfen.",
-      "ar": "ساعدنا الجيران اللطفاء في الانتقال."
+      "de": "Ich rufe dich an, wenn ich in Berlin bin.",
+      "ar": "سأتصل بك عندما أكون في برلين."
      }
     ]
    },
    {
     "type": "note",
-    "text_ar": "بعض الصفات تتغير قليلاً عند إضافة النهاية: teuer تصبح das teure Sofa، و dunkel تصبح der dunkle Flur، و hoch تصبح die hohe Miete."
+    "text_ar": "wenn للشرط والتكرار في الحاضر والمستقبل. أما als فتُستعمل لحدث واحد في الماضي (als ich Kind war)."
    }
   ],
   "exercises": [
    {
     "id": "2.1",
     "type": "fill",
-    "q": "Der neu___ Kühlschrank ist sehr leise.",
+    "q": "Wenn ich Zeit ___, komme ich mit. (haben)",
     "answers": [
-     "e"
+     "habe"
     ],
-    "sol_ar": "رفع مذكر بعد der، فالنهاية e."
+    "sol_ar": "الفعل في نهاية الجملة الثانوية مع ich: habe."
    },
    {
     "id": "2.2",
     "type": "fill",
-    "q": "Ich putze den schmutzig___ Boden.",
+    "q": "Wenn es morgen ___, bleiben wir zu Hause. (regnen)",
     "answers": [
-     "en"
+     "regnet"
     ],
-    "sol_ar": "نصب مذكر، فالنهاية en."
+    "sol_ar": "regnen مع es: regnet."
    },
    {
     "id": "2.3",
-    "type": "fill",
-    "q": "Die Katze schläft auf dem weich___ Sofa.",
-    "answers": [
-     "en"
+    "type": "choice",
+    "q": "أي جملة صحيحة؟",
+    "options": [
+     "Wenn ich krank bin, gehe ich nicht zur Arbeit.",
+     "Wenn ich krank bin, ich gehe nicht zur Arbeit.",
+     "Wenn ich bin krank, gehe ich nicht zur Arbeit."
     ],
-    "sol_ar": "جر (Wo?)، فالنهاية en."
+    "answer": 0,
+    "sol_ar": "بعد الفاصلة يأتي الفعل مباشرة، وفي الجملة الثانوية الفعل في النهاية."
    },
    {
     "id": "2.4",
-    "type": "choice",
-    "q": "Die ___ Miete ist ein großes Problem.",
-    "options": [
-     "hoche",
-     "hohe",
-     "hohen"
+    "type": "order",
+    "prompt_ar": "رتّب الكلمات",
+    "words": [
+     "das",
+     "Wenn",
+     "Wetter",
+     "gut",
+     "ist",
+     "gehen",
+     "wir",
+     "spazieren"
     ],
-    "answer": 1,
-    "sol_ar": "الصفة hoch تصبح hoh قبل النهاية، والمؤنث المرفوع يأخذ e."
+    "answer": "Wenn das Wetter gut ist, gehen wir spazieren.",
+    "sol_ar": "wenn + فاعل + ... + فعل في النهاية، ثم الفعل الرئيسي بعد الفاصلة."
    },
    {
     "id": "2.5",
-    "type": "choice",
-    "q": "Wir sind letzte Woche ___.",
-    "options": [
-     "umgezogen",
-     "geumzogen",
-     "umziehen"
+    "type": "write",
+    "prompt_ar": "اربط الجملتين بـ wenn: Ich habe Urlaub. Ich fahre ans Meer.",
+    "answer": "Wenn ich Urlaub habe, fahre ich ans Meer.",
+    "accept": [
+     "Wenn ich Urlaub habe, dann fahre ich ans Meer."
     ],
-    "answer": 0,
-    "sol_ar": "الفعل umziehen منفصل، فتقع ge بين البادئة والفعل."
+    "sol_ar": "الفعل haben في نهاية الجملة الثانوية، ثم الفعل fahren بعد الفاصلة."
    },
    {
     "id": "2.6",
+    "type": "write",
+    "prompt_ar": "أضف dann: Wenn du Hunger hast, mach dir ein Brot.",
+    "answer": "Wenn du Hunger hast, dann mach dir ein Brot.",
+    "sol_ar": "dann تأتي بعد الفاصلة مباشرة قبل الفعل."
+   },
+   {
+    "id": "2.7",
     "type": "match",
-    "prompt_ar": "صل الغرفة بمعناها",
+    "prompt_ar": "صل بداية الجملة بنهايتها",
     "pairs": [
      [
-      "das Wohnzimmer",
-      "غرفة الجلوس"
+      "Wenn es kalt ist,",
+      "ziehe ich eine Jacke an."
      ],
      [
-      "das Schlafzimmer",
-      "غرفة النوم"
+      "Wenn ich Ferien habe,",
+      "besuche ich meine Familie."
      ],
      [
-      "die Küche",
-      "المطبخ"
+      "Wenn du Hilfe brauchst,",
+      "ruf mich an."
      ],
      [
-      "der Flur",
-      "الممر"
-     ],
-     [
-      "der Keller",
-      "القبو"
+      "Wenn wir zu spät kommen,",
+      "verpassen wir den Zug."
      ]
     ]
    },
    {
-    "id": "2.7",
-    "type": "order",
-    "prompt_ar": "رتّب الكلمات، وابدأ بـ Der",
-    "words": [
-     "Vermieter",
-     "Der",
-     "nette",
-     "den",
-     "hat",
-     "Schlüssel",
-     "uns",
-     "gegeben"
-    ],
-    "answer": "Der nette Vermieter hat uns den Schlüssel gegeben.",
-    "sol_ar": "الضمير uns يأتي قبل الاسم den Schlüssel."
-   },
-   {
     "id": "2.8",
-    "type": "write",
-    "prompt_ar": "ضع الصفة قبل الاسم: Das Haus ist alt. Es gehört meinem Onkel. ابدأ بـ Das",
-    "answer": "Das alte Haus gehört meinem Onkel.",
-    "accept": [
-     "Das alte Haus gehört meinem Onkel"
-    ],
-    "sol_ar": "رفع محايد بعد das، فالنهاية e."
-   },
-   {
-    "id": "2.9",
-    "type": "write",
-    "prompt_ar": "ترجم: أبحث عن مسكن لأن الشقة القديمة صغيرة جداً.",
-    "answer": "Ich suche eine Wohnung, weil die alte Wohnung zu klein ist.",
-    "accept": [
-     "Ich suche eine Wohnung, weil die alte Wohnung sehr klein ist.",
-     "Ich suche eine Wohnung, weil die alte Wohnung zu klein ist"
-    ],
-    "sol_ar": "بعد weil يأتي الفعل في آخر الجملة."
-   },
-   {
-    "id": "2.10",
     "type": "reading",
-    "prompt_ar": "اقرأ النص ثم أجب",
-    "text_de": "Samira ist im Oktober nach Leipzig umgezogen. Die neue Wohnung hat zwei helle Zimmer und eine kleine Küche. Die Miete kostet 520 Euro, dazu kommen 130 Euro Nebenkosten. Das einzige Problem ist die laute Straße vor dem Haus. Trotzdem ist Samira zufrieden, weil die Universität ganz in der Nähe ist.",
+    "prompt_ar": "اقرأ ثم أجب",
+    "text_de": "Lina arbeitet im Supermarkt. Wenn sie Frühschicht hat, steht sie um fünf Uhr auf. Wenn der Bus pünktlich kommt, ist sie um sechs Uhr im Laden. Wenn sie aber zu spät kommt, dann ist ihr Chef nicht zufrieden. Deshalb fährt sie im Winter oft mit dem Fahrrad nicht, sondern nimmt die U-Bahn.",
     "questions": [
      {
-      "q_ar": "كم غرفة في الشقة؟",
-      "answer": "غرفتان مضيئتان إضافة إلى مطبخ صغير."
+      "q_ar": "متى تستيقظ لينا إذا كان عندها دوام صباحي؟",
+      "answer": "في الخامسة صباحاً."
      },
      {
-      "q_ar": "كم تدفع سميرة في الشهر مع التكاليف الإضافية؟",
-      "answer": "650 يورو."
+      "q_ar": "كيف تصل إلى المتجر عادة؟",
+      "answer": "بالباص."
      },
      {
-      "q_ar": "لماذا هي راضية؟",
-      "answer": "لأن الجامعة قريبة جداً."
+      "q_ar": "لماذا لا تركب الدراجة في الشتاء؟",
+      "answer": "لأنها قد تتأخر، فتأخذ مترو الأنفاق."
      }
     ]
    },
    {
-    "id": "2.11",
+    "id": "2.9",
     "type": "writing",
-    "prompt_ar": "صف مسكنك في خمس جمل، واستعمل ثلاث صفات على الأقل قبل الأسماء.",
-    "sample": "Ich wohne in einem Haus am Stadtrand. Das große Wohnzimmer ist mein Lieblingsraum. Auf dem grünen Sofa lese ich gern. Die moderne Küche ist nicht sehr groß. Hinter dem Haus liegt der schöne Garten, den mein Vater pflegt.",
-    "sol_ar": "انتبه إلى الحالة الإعرابية وجنس الاسم قبل اختيار النهاية."
+    "prompt_ar": "اكتب خمس جمل عمّا تفعله في يومك إذا كان عندك وقت فراغ، واستعمل wenn ثلاث مرات.",
+    "sample": "Wenn ich frei habe, schlafe ich lange. Wenn das Wetter schön ist, gehe ich mit Freunden in den Park. Wenn es regnet, bleibe ich zu Hause und lese ein Buch. Am Abend koche ich oft, wenn ich nicht müde bin.",
+    "sol_ar": "لاحظ تكرار wenn مع الفعل في النهاية."
    }
   ]
  },
  {
   "unit": 3,
-  "title_ar": "العمل والوظيفة",
-  "title_de": "Arbeit und Beruf",
-  "intro_ar": "نتعلم كيف نتحدث عن خبراتنا السابقة في العمل وكيف نكتب سيرة ذاتية بسيطة.\n\nأولاً: مع الفعلين sein و haben نفضّل في الماضي صيغة Präteritum على Perfekt. فنقول: ich war (كنت) و ich hatte (كان عندي).\n\nثانياً: الأفعال الناقصة Modalverben تأتي في الماضي بصيغة Präteritum أيضاً: konnte, musste, wollte, durfte, sollte. لاحظ أن النقطتين فوق الحرف تختفيان: können تصبح konnte، و müssen تصبح musste، و dürfen تصبح durfte.\n\nيكون الفعل الناقص المصرَّف في المكان الثاني، والفعل الأساسي بصيغة المصدر في آخر الجملة.",
+  "title_ar": "الفرق بين das و dass",
+  "title_de": "das oder dass?",
+  "intro_ar": "das (بفتح السين المشددة؟ لا) — نكتبها بحرف s واحد عندما تكون أداة تعريف أو ضمير إشارة: Das Buch ist neu. / Das ist mein Bruder.\n\nأما dass بحرفين s فتكون أداة ربط بمعنى «أنّ»، وتجعل الفعل في آخر الجملة: Ich glaube, dass er krank ist.\n\nاختبار سريع: إذا أمكن استبدالها بـ dieses أو welches فهي das. وإذا لم يمكن فهي dass.",
   "blocks": [
    {
     "type": "table",
-    "caption_ar": "الفعلان sein و haben في الماضي البسيط",
+    "caption_ar": "das أم dass؟",
     "head": [
-     "الضمير",
-     "sein",
-     "haben"
+     "الكلمة",
+     "الوظيفة",
+     "مثال"
     ],
     "rows": [
      [
-      "ich",
-      "war",
-      "hatte"
+      "das",
+      "أداة تعريف أو ضمير إشارة",
+      "Das Auto ist neu. / Ich nehme das."
      ],
      [
-      "du",
-      "warst",
-      "hattest"
-     ],
-     [
-      "er/sie/es",
-      "war",
-      "hatte"
-     ],
-     [
-      "wir",
-      "waren",
-      "hatten"
-     ],
-     [
-      "ihr",
-      "wart",
-      "hattet"
-     ],
-     [
-      "sie/Sie",
-      "waren",
-      "hatten"
-     ]
-    ]
-   },
-   {
-    "type": "table",
-    "caption_ar": "الأفعال الناقصة في الماضي",
-    "head": [
-     "الضمير",
-     "können",
-     "müssen",
-     "wollen",
-     "dürfen"
-    ],
-    "rows": [
-     [
-      "ich",
-      "konnte",
-      "musste",
-      "wollte",
-      "durfte"
-     ],
-     [
-      "du",
-      "konntest",
-      "musstest",
-      "wolltest",
-      "durftest"
-     ],
-     [
-      "er/sie/es",
-      "konnte",
-      "musste",
-      "wollte",
-      "durfte"
-     ],
-     [
-      "wir",
-      "konnten",
-      "mussten",
-      "wollten",
-      "durften"
-     ],
-     [
-      "ihr",
-      "konntet",
-      "musstet",
-      "wolltet",
-      "durftet"
-     ],
-     [
-      "sie/Sie",
-      "konnten",
-      "mussten",
-      "wollten",
-      "durften"
-     ]
-    ]
-   },
-   {
-    "type": "table",
-    "caption_ar": "أقسام السيرة الذاتية Lebenslauf",
-    "head": [
-     "الألمانية",
-     "العربية"
-    ],
-    "rows": [
-     [
-      "Persönliche Daten",
-      "البيانات الشخصية"
-     ],
-     [
-      "Schulbildung",
-      "التعليم المدرسي"
-     ],
-     [
-      "Ausbildung",
-      "التدريب المهني"
-     ],
-     [
-      "Berufserfahrung",
-      "الخبرة العملية"
-     ],
-     [
-      "Sprachkenntnisse",
-      "اللغات"
-     ],
-     [
-      "Hobbys",
-      "الهوايات"
+      "dass",
+      "أداة ربط + فعل في النهاية",
+      "Ich weiß, dass du kommst."
      ]
     ]
    },
@@ -667,234 +391,1723 @@
     "caption_ar": "أمثلة",
     "items": [
      {
-      "de": "Früher war ich Verkäufer in einem Supermarkt.",
-      "ar": "كنت سابقاً بائعاً في متجر كبير."
+      "de": "Ich hoffe, dass du bald kommst.",
+      "ar": "آمل أن تأتي قريباً."
      },
      {
-      "de": "Ich hatte einen Chef, der sehr freundlich war.",
-      "ar": "كان لي مدير لطيف جداً."
+      "de": "Das ist das Haus, das ich meine.",
+      "ar": "هذا هو البيت الذي أقصد."
      },
      {
-      "de": "Wir mussten jeden Tag um sechs Uhr anfangen.",
-      "ar": "كان علينا أن نبدأ كل يوم في السادسة."
-     },
-     {
-      "de": "Sie konnte schon gut Deutsch sprechen.",
-      "ar": "كانت تستطيع التحدث بالألمانية جيداً."
+      "de": "Sie sagt, dass sie keine Zeit hat.",
+      "ar": "تقول إنه ليس لديها وقت."
      }
     ]
    },
    {
     "type": "note",
-    "text_ar": "عند ذكر المهنة بعد sein أو arbeiten als لا نستعمل أداة: Ich bin Lehrerin. Ich arbeite als Koch."
+    "text_ar": "بعد dass يأتي الفعل في آخر الجملة، وإذا كانت الجملة الرئيسية أولاً فالفعل الثاني يأتي مباشرة بعد الفاصلة."
    }
   ],
   "exercises": [
    {
     "id": "3.1",
-    "type": "fill",
-    "q": "Gestern ___ ich nicht im Büro, ich hatte Fieber. (sein)",
-    "answers": [
-     "war"
+    "type": "choice",
+    "q": "اختر الصحيح: Ich glaube, ___ er Recht hat.",
+    "options": [
+     "das",
+     "dass"
     ],
-    "sol_ar": "الماضي البسيط من sein مع ich هو war."
+    "answer": 1,
+    "sol_ar": "هنا أداة ربط بمعنى «أنّ» فتُكتب dass بحرفين."
    },
    {
     "id": "3.2",
-    "type": "fill",
-    "q": "___ du früher eine andere Stelle? (haben)",
-    "answers": [
-     "Hattest"
+    "type": "choice",
+    "q": "اختر الصحيح: ___ ist mein neues Handy.",
+    "options": [
+     "Das",
+     "Dass"
     ],
-    "sol_ar": "مع du نقول hattest."
+    "answer": 0,
+    "sol_ar": "ضمير إشارة في بداية الجملة، فتُكتب das."
    },
    {
     "id": "3.3",
     "type": "fill",
-    "q": "Als Kind ___ ich Pilot werden. (wollen)",
+    "q": "Ich weiß, dass du morgen keine Zeit ___. (haben)",
     "answers": [
-     "wollte"
+     "hast"
     ],
-    "sol_ar": "الماضي من wollen مع ich هو wollte."
+    "sol_ar": "بعد dass الفعل في النهاية: du hast."
    },
    {
     "id": "3.4",
-    "type": "choice",
-    "q": "Letztes Wochenende ___ wir arbeiten.",
-    "options": [
-     "müssten",
-     "mussten",
-     "gemusst"
+    "type": "fill",
+    "q": "Sie sagt, dass sie in Berlin ___. (wohnen)",
+    "answers": [
+     "wohnt"
     ],
-    "answer": 1,
-    "sol_ar": "صيغة الماضي من müssen بلا نقطتين: mussten."
+    "sol_ar": "الفعل في نهاية الجملة الثانوية: sie wohnt."
    },
    {
     "id": "3.5",
-    "type": "choice",
-    "q": "Er arbeitet ___ Elektriker.",
-    "options": [
-     "wie",
-     "als",
-     "für ein"
+    "type": "order",
+    "prompt_ar": "رتّب الكلمات",
+    "words": [
+     "dass",
+     "Ich",
+     "heute",
+     "denke,",
+     "er",
+     "kommt"
     ],
-    "answer": 1,
-    "sol_ar": "نستعمل als قبل اسم المهنة."
+    "answer": "Ich denke, dass er heute kommt.",
+    "sol_ar": "بعد dass: فاعل ثم بقية الجملة ثم الفعل في النهاية."
    },
    {
     "id": "3.6",
+    "type": "write",
+    "prompt_ar": "اربط الجملتين بـ dass: Er ist krank. Ich glaube es.",
+    "answer": "Ich glaube, dass er krank ist.",
+    "sol_ar": "الجملة الرئيسية أولاً ثم dass والفعل ist في النهاية."
+   },
+   {
+    "id": "3.7",
+    "type": "write",
+    "prompt_ar": "اربط بـ dass: Sie kommt nicht. Ich weiß es.",
+    "answer": "Ich weiß, dass sie nicht kommt.",
+    "sol_ar": "nicht قبل الفعل في نهاية الجملة الثانوية."
+   },
+   {
+    "id": "3.8",
     "type": "match",
-    "prompt_ar": "صل الكلمة بمعناها",
+    "prompt_ar": "صل الجملة بمعناها",
     "pairs": [
      [
-      "die Bewerbung",
-      "طلب التوظيف"
+      "Ich hoffe, dass…",
+      "آمل أنّ…"
      ],
      [
-      "das Vorstellungsgespräch",
-      "مقابلة العمل"
+      "Ich glaube, dass…",
+      "أعتقد أنّ…"
      ],
      [
-      "das Gehalt",
-      "الراتب"
+      "Ich weiß, dass…",
+      "أعرف أنّ…"
      ],
      [
-      "der Kollege",
-      "الزميل"
-     ],
-     [
-      "die Teilzeit",
-      "الدوام الجزئي"
+      "Ich finde, dass…",
+      "أرى أنّ…"
      ]
     ]
    },
    {
-    "id": "3.7",
-    "type": "order",
-    "prompt_ar": "رتّب الكلمات، وابدأ بـ Ich",
-    "words": [
-     "durfte",
-     "Ich",
-     "im",
-     "Büro",
-     "nicht",
-     "rauchen"
-    ],
-    "answer": "Ich durfte im Büro nicht rauchen.",
-    "sol_ar": "الفعل الناقص ثانياً، والمصدر في آخر الجملة."
-   },
-   {
-    "id": "3.8",
-    "type": "write",
-    "prompt_ar": "حوّل إلى الماضي: Sie kann nicht kommen.",
-    "answer": "Sie konnte nicht kommen.",
-    "accept": [
-     "Sie konnte nicht kommen"
-    ],
-    "sol_ar": "können تصبح konnte."
-   },
-   {
     "id": "3.9",
-    "type": "write",
-    "prompt_ar": "ترجم: لم يكن لدي وقت لأنه كان علي أن أعمل.",
-    "answer": "Ich hatte keine Zeit, weil ich arbeiten musste.",
-    "accept": [
-     "Ich hatte keine Zeit, weil ich arbeiten musste"
-    ],
-    "sol_ar": "في جملة weil يأتي المصدر ثم الفعل الناقص المصرَّف في الآخر."
-   },
-   {
-    "id": "3.10",
     "type": "reading",
-    "prompt_ar": "اقرأ النص ثم أجب",
-    "text_de": "Karim ist 29 Jahre alt und arbeitet als Krankenpfleger. Nach der Schule wollte er eigentlich Informatik studieren, aber er hatte nicht genug Geld. Deshalb hat er eine Ausbildung im Krankenhaus gemacht. Am Anfang war die Arbeit schwer, weil er oft nachts arbeiten musste. Heute ist er froh, dass er diesen Beruf gewählt hat.",
+    "prompt_ar": "اقرأ ثم أجب",
+    "text_de": "Ali schreibt seiner Lehrerin: „Ich möchte Ihnen sagen, dass ich morgen nicht kommen kann. Das ist schade, denn wir schreiben eine Prüfung. Ich hoffe, dass ich die Prüfung später machen darf.“ Die Lehrerin antwortet: „Das ist in Ordnung. Ich glaube, dass du einen Termin am Freitag bekommst.“",
     "questions": [
      {
-      "q_ar": "ماذا يعمل كريم؟",
-      "answer": "ممرض."
+      "q_ar": "ماذا يقول علي لمعلمته؟",
+      "answer": "إنه لا يستطيع الحضور غداً."
      },
      {
-      "q_ar": "لماذا لم يدرس المعلوماتية؟",
-      "answer": "لأنه لم يكن لديه مال كافٍ."
+      "q_ar": "لماذا يعتبر ذلك مؤسفاً؟",
+      "answer": "لأنهم يكتبون امتحاناً."
      },
      {
-      "q_ar": "لماذا كان العمل صعباً في البداية؟",
-      "answer": "لأنه كان مضطراً إلى العمل ليلاً في أحيان كثيرة."
+      "q_ar": "ماذا تردّ المعلمة؟",
+      "answer": "تقول إن ذلك ممكن وتعتقد أنه سيحصل على موعد يوم الجمعة."
      }
     ]
    },
    {
-    "id": "3.11",
+    "id": "3.10",
     "type": "writing",
-    "prompt_ar": "اكتب فقرة قصيرة من خمس جمل عن دراستك وخبرتك، واستعمل war و hatte وفعلاً ناقصاً في الماضي.",
-    "sample": "Ich war von 2015 bis 2019 an der Universität. Danach hatte ich eine Stelle in einer kleinen Firma. Dort musste ich viel telefonieren. Am Anfang konnte ich das nicht gut. Jetzt arbeite ich als Verkäuferin und bin zufrieden.",
-    "sol_ar": "رتّب المعلومات ترتيباً زمنياً، وانتبه إلى موقع المصدر في آخر الجملة."
+    "prompt_ar": "اكتب أربع جمل عن رأيك في تعلّم اللغات، واستعمل dass مرتين و das مرة.",
+    "sample": "Ich finde, dass Sprachen lernen viel Zeit braucht. Das ist aber nicht schlimm. Ich glaube, dass man jeden Tag ein bisschen üben muss. Das Wichtigste ist, dass man Freude daran hat.",
+    "sol_ar": "لاحظ dass في الجمل الثانوية و das كضمير إشارة."
    }
   ]
  },
  {
   "unit": 4,
-  "title_ar": "الصحة عند الطبيب",
-  "title_de": "Gesundheit: Beim Arzt",
-  "intro_ar": "نتعلم في هذه الوحدة كيف نشكو من المرض، وكيف نفهم نصائح الطبيب وننقلها.\n\nأولاً: للشكوى نقول: Ich habe Kopfschmerzen (عندي صداع)، أو: Mein Rücken tut weh (ظهري يؤلمني). ومع الجمع نقول: Meine Füße tun weh.\n\nثانياً: الفعل müssen يدل على الضرورة، والفعل sollen يدل على نصيحة أو طلب صادر من شخص آخر. فإذا قال الطبيب لك: Bleiben Sie im Bett، قلت لغيرك: Ich soll im Bett bleiben.\n\nثالثاً: صيغة الأمر Imperativ لها ثلاثة أشكال. مع du نحذف الضمير ونهاية st: Du nimmst تصبح Nimm. ومع ihr نحذف الضمير فقط: Nehmt. ومع Sie يأتي الفعل أولاً ثم الضمير: Nehmen Sie.",
+  "title_ar": "التفضيل: Komparativ و Superlativ",
+  "title_de": "Komparativ und Superlativ",
+  "intro_ar": "للمقارنة بين شيئين نضيف er إلى الصفة: schnell → schneller، ثم نستعمل als بمعنى «من»: Der Zug ist schneller als der Bus.\n\nوللتفضيل المطلق نستعمل am + الصفة + sten: schnell → am schnellsten، أو الصفة مع أداة التعريف: der schnellste Zug.\n\nكثير من الصفات القصيرة تأخذ Umlaut: alt → älter → am ältesten، groß → größer → am größten، jung → jünger → am jüngsten.",
   "blocks": [
    {
     "type": "table",
-    "caption_ar": "صيغة الأمر",
+    "caption_ar": "أمثلة على المقارنة والتفضيل",
     "head": [
-     "المصدر",
-     "du",
-     "ihr",
-     "Sie"
+     "الصفة",
+     "المقارنة",
+     "التفضيل"
     ],
     "rows": [
      [
-      "kommen",
-      "Komm!",
-      "Kommt!",
-      "Kommen Sie!"
+      "schnell",
+      "schneller",
+      "am schnellsten"
      ],
      [
-      "nehmen",
-      "Nimm!",
-      "Nehmt!",
-      "Nehmen Sie!"
+      "alt",
+      "älter",
+      "am ältesten"
      ],
      [
-      "schlafen",
-      "Schlaf!",
-      "Schlaft!",
-      "Schlafen Sie!"
+      "groß",
+      "größer",
+      "am größten"
      ],
      [
-      "anrufen",
-      "Ruf an!",
-      "Ruft an!",
-      "Rufen Sie an!"
+      "gut",
+      "besser",
+      "am besten"
      ],
      [
-      "sein",
-      "Sei ruhig!",
-      "Seid ruhig!",
-      "Seien Sie ruhig!"
+      "gern",
+      "lieber",
+      "am liebsten"
+     ],
+     [
+      "viel",
+      "mehr",
+      "am meisten"
+     ],
+     [
+      "teuer",
+      "teurer",
+      "am teuersten"
+     ]
+    ]
+   },
+   {
+    "type": "examples",
+    "caption_ar": "أمثلة",
+    "items": [
+     {
+      "de": "Mein Bruder ist älter als ich.",
+      "ar": "أخي أكبر مني."
+     },
+     {
+      "de": "Berlin ist größer als Bonn.",
+      "ar": "برلين أكبر من بون."
+     },
+     {
+      "de": "Das ist das billigste Handy im Geschäft.",
+      "ar": "هذا أرخص هاتف في المتجر."
+     },
+     {
+      "de": "Am liebsten trinke ich Tee.",
+      "ar": "أكثر ما أحب شربه هو الشاي."
+     }
+    ]
+   },
+   {
+    "type": "note",
+    "text_ar": "الصفات المنتهية بـ -e بعد الحروف d/t/ß/z/sch تأخذ e قبل st: nett → am nettesten، heiß → am heißesten."
+   }
+  ],
+  "exercises": [
+   {
+    "id": "4.1",
+    "type": "fill",
+    "q": "Der Zug ist ___ als das Auto. (schnell)",
+    "answers": [
+     "schneller"
+    ],
+    "sol_ar": "المقارنة: الصفة + er، ثم als."
+   },
+   {
+    "id": "4.2",
+    "type": "fill",
+    "q": "Mein Vater ist ___ als meine Mutter. (alt)",
+    "answers": [
+     "älter"
+    ],
+    "sol_ar": "alt تأخذ Umlaut في المقارنة: älter."
+   },
+   {
+    "id": "4.3",
+    "type": "choice",
+    "q": "اختر الصحيح: Das ist der ___ Tag des Jahres.",
+    "options": [
+     "wärmste",
+     "wärmer",
+     "am wärmsten"
+    ],
+    "answer": 0,
+    "sol_ar": "مع أداة التعريف der نستعمل الصفة + ste: der wärmste Tag."
+   },
+   {
+    "id": "4.4",
+    "type": "choice",
+    "q": "اختر الصحيح: Ich trinke Kaffee ___.",
+    "options": [
+     "am liebsten",
+     "lieber",
+     "gern"
+    ],
+    "answer": 0,
+    "sol_ar": "التفضيل المطلق: am liebsten."
+   },
+   {
+    "id": "4.5",
+    "type": "fill",
+    "q": "Dieses Buch ist ___ als das andere. (gut)",
+    "answers": [
+     "besser"
+    ],
+    "sol_ar": "gut شاذة: gut → besser → am besten."
+   },
+   {
+    "id": "4.6",
+    "type": "write",
+    "prompt_ar": "قارن بين مدينتين باستعمال groß: Kairo ist sehr groß. Assuan ist kleiner.",
+    "answer": "Kairo ist größer als Assuan.",
+    "sol_ar": "groß → größer + als."
+   },
+   {
+    "id": "4.7",
+    "type": "write",
+    "prompt_ar": "عبّر عن التفضيل: Ich esse gern Fisch. (أكثر ما أحب)",
+    "answer": "Am liebsten esse ich Fisch.",
+    "accept": [
+     "Ich esse am liebsten Fisch."
+    ],
+    "sol_ar": "am liebsten في بداية الجملة ثم الفعل."
+   },
+   {
+    "id": "4.8",
+    "type": "match",
+    "prompt_ar": "صل الصفة بتفضيلها",
+    "pairs": [
+     [
+      "gut",
+      "am besten"
+     ],
+     [
+      "viel",
+      "am meisten"
+     ],
+     [
+      "gern",
+      "am liebsten"
+     ],
+     [
+      "hoch",
+      "am höchsten"
+     ],
+     [
+      "nah",
+      "am nächsten"
+     ]
+    ]
+   },
+   {
+    "id": "4.9",
+    "type": "reading",
+    "prompt_ar": "اقرأ ثم أجب",
+    "text_de": "Lena und Mia wollen ein Fahrrad kaufen. Im Geschäft A kostet das Rad 400 Euro, im Geschäft B nur 350 Euro. Aber das Rad in B ist schwerer und älter. Lena sagt: „Das Rad in A ist teurer, aber es ist auch besser.“ Mia findet das Rad in B am schönsten, weil es rot ist.",
+    "questions": [
+     {
+      "q_ar": "أي متجر أرخص؟",
+      "answer": "المتجر B."
+     },
+     {
+      "q_ar": "ما عيب الدراجة في المتجر B؟",
+      "answer": "أثقل وأقدم."
+     },
+     {
+      "q_ar": "ما رأي ميا؟",
+      "answer": "ترى أن دراجة B هي الأجمل لأنها حمراء."
+     }
+    ]
+   },
+   {
+    "id": "4.10",
+    "type": "writing",
+    "prompt_ar": "اكتب خمس جمل تقارن بين شيئين تعرفهما (مثلاً مدينتين أو مطعمين)، واستعمل als و am ...sten.",
+    "sample": "Mein Dorf ist kleiner als die Stadt. In der Stadt gibt es mehr Geschäfte, aber das Leben ist dort teurer. Auf dem Land ist es ruhiger und die Luft ist besser. Am besten finde ich die Nähe zur Natur. Am liebsten wohne ich aber in meinem Dorf.",
+    "sol_ar": "لاحظ المقارنة بـ als والتفضيل بـ am ...sten."
+   }
+  ]
+ },
+ {
+  "unit": 5,
+  "title_ar": "حالة الجر: Dativ",
+  "title_de": "Der Dativ",
+  "intro_ar": "حالة الجر (Dativ) هي حالة «المجرور». نستعملها مع أفعال مثل helfen و danken و gefallen و gehören و passen، ومع حروف الجر aus, bei, mit, nach, von, zu, seit, gegenüber.\n\nأدوات التعريف تتغير: der → dem، die → der، das → dem، الجمع die → den + n في نهاية الاسم.\n\nالضمائر: mir, dir, ihm, ihr, ihm, uns, euch, ihnen, Ihnen.",
+  "blocks": [
+   {
+    "type": "table",
+    "caption_ar": "أداة التعريف في الداتيف",
+    "head": [
+     "الجنس",
+     "Nominativ",
+     "Dativ"
+    ],
+    "rows": [
+     [
+      "مذكر",
+      "der Mann",
+      "dem Mann"
+     ],
+     [
+      "مؤنث",
+      "die Frau",
+      "der Frau"
+     ],
+     [
+      "محايد",
+      "das Kind",
+      "dem Kind"
+     ],
+     [
+      "جمع",
+      "die Kinder",
+      "den Kindern"
+     ]
+    ]
+   },
+   {
+    "type": "examples",
+    "caption_ar": "أمثلة",
+    "items": [
+     {
+      "de": "Ich helfe dem Vater.",
+      "ar": "أساعد أبي."
+     },
+     {
+      "de": "Das Buch gehört der Lehrerin.",
+      "ar": "الكتاب ملك للمعلمة."
+     },
+     {
+      "de": "Ich fahre mit dem Bus.",
+      "ar": "أذهب بالباص."
+     },
+     {
+      "de": "Der Mantel gefällt mir.",
+      "ar": "المعطف يعجبني."
+     }
+    ]
+   },
+   {
+    "type": "note",
+    "text_ar": "أفعال الداتيف الشائعة: helfen، danken، gefallen، gehören، passen، antworten، gratulieren، schmecken."
+   }
+  ],
+  "exercises": [
+   {
+    "id": "5.1",
+    "type": "fill",
+    "q": "Ich danke ___ Lehrerin. (die)",
+    "answers": [
+     "der"
+    ],
+    "sol_ar": "danken يأخذ الداتيف، و die في الداتيف تصبح der."
+   },
+   {
+    "id": "5.2",
+    "type": "fill",
+    "q": "Das Handy gehört ___ Bruder. (der)",
+    "answers": [
+     "dem"
+    ],
+    "sol_ar": "der مذكر في الداتيف: dem."
+   },
+   {
+    "id": "5.3",
+    "type": "choice",
+    "q": "اختر الصحيح: Ich fahre mit ___ Fahrrad.",
+    "options": [
+     "das",
+     "dem",
+     "den"
+    ],
+    "answer": 1,
+    "sol_ar": "mit يأخذ الداتيف دائماً، و das محايد في الداتيف: dem."
+   },
+   {
+    "id": "5.4",
+    "type": "choice",
+    "q": "اختر الصحيح: Wie geht es ___?",
+    "options": [
+     "dich",
+     "dir",
+     "du"
+    ],
+    "answer": 1,
+    "sol_ar": "الضمير في الداتيف: dir."
+   },
+   {
+    "id": "5.5",
+    "type": "fill",
+    "q": "Die Schuhe passen ___ Kindern nicht. (die)",
+    "answers": [
+     "den"
+    ],
+    "sol_ar": "الجمع في الداتيف: den + n في الاسم: den Kindern."
+   },
+   {
+    "id": "5.6",
+    "type": "write",
+    "prompt_ar": "أعد الكتابة في الداتيف: Ich helfe die Frau.",
+    "answer": "Ich helfe der Frau.",
+    "sol_ar": "helfen + داتيف، و die تصبح der."
+   },
+   {
+    "id": "5.7",
+    "type": "write",
+    "prompt_ar": "ترجم: الكعكة تعجبني. استعمل schmecken.",
+    "answer": "Die Torte schmeckt mir.",
+    "accept": [
+     "Der Kuchen schmeckt mir."
+    ],
+    "sol_ar": "schmecken + داتيف: mir."
+   },
+   {
+    "id": "5.8",
+    "type": "order",
+    "prompt_ar": "رتّب الكلمات",
+    "words": [
+     "dem",
+     "Ich",
+     "seit",
+     "Monaten",
+     "lerne",
+     "Deutsch",
+     "drei"
+    ],
+    "answer": "Ich lerne seit drei Monaten Deutsch.",
+    "sol_ar": "seit يأخذ الداتيف: seit drei Monaten."
+   },
+   {
+    "id": "5.9",
+    "type": "reading",
+    "prompt_ar": "اقرأ ثم أجب",
+    "text_de": "Frau Klein ist neu im Haus. Sie braucht Hilfe, denn sie hat viele Kisten. Herr Bauer hilft ihr und trägt die Kisten in den dritten Stock. Danach trinken sie zusammen Kaffee. Frau Klein dankt ihm und sagt: „Die Wohnung gefällt mir sehr.“",
+    "questions": [
+     {
+      "q_ar": "لماذا تحتاج السيدة كلاين مساعدة؟",
+      "answer": "لأن عندها صناديق كثيرة."
+     },
+     {
+      "q_ar": "من ساعدها وماذا فعل؟",
+      "answer": "السيد باور، وحمل الصناديق إلى الطابق الثالث."
+     },
+     {
+      "q_ar": "بماذا شكرته؟",
+      "answer": "شكرته وقالت إن الشقة تعجبها كثيراً."
+     }
+    ]
+   },
+   {
+    "id": "5.10",
+    "type": "writing",
+    "prompt_ar": "اكتب أربع جمل عمّن تساعدهم وكيف، واستعمل الداتيف.",
+    "sample": "Ich helfe meiner Mutter im Haushalt. Am Wochenende helfe ich meinem Bruder mit den Hausaufgaben. Meine Nachbarin dankt mir oft. Ich gebe ihr auch manchmal Obst aus dem Garten.",
+    "sol_ar": "لاحظ: meiner Mutter، meinem Bruder، mir، ihr — كلها داتيف."
+   }
+  ]
+ },
+ {
+  "unit": 6,
+  "title_ar": "الطعام: الفواكه والخضار والمواد الغذائية",
+  "title_de": "Obst, Gemüse und Nahrungsmittel",
+  "intro_ar": "في هذا الدرس نتعلّم أسماء الطعام والشراب والكميات، وكيف نتحدّث عن عادات الأكل.\n\nفي ألمانيا يأكل الناس ثلاث مرات في اليوم: das Frühstück، das Mittagessen، das Abendessen. والفعل essen يأخذ حالة النصب: Ich esse einen Apfel.\n\nللشراء نستعمل einkaufen و kaufen، وللسؤال عن السعر: Wie viel kostet das? / Was kostet ein Kilo Tomaten?",
+  "blocks": [
+   {
+    "type": "table",
+    "caption_ar": "الفواكه والخضار",
+    "head": [
+     "الألمانية",
+     "العربية",
+     "الألمانية",
+     "العربية"
+    ],
+    "rows": [
+     [
+      "der Apfel",
+      "التفاحة",
+      "die Tomate",
+      "البندورة"
+     ],
+     [
+      "die Banane",
+      "الموزة",
+      "die Kartoffel",
+      "البطاطا"
+     ],
+     [
+      "die Orange",
+      "البرتقالة",
+      "die Zwiebel",
+      "البصلة"
+     ],
+     [
+      "die Traube",
+      "العنب",
+      "die Gurke",
+      "الخيار"
+     ],
+     [
+      "die Erdbeere",
+      "الفراولة",
+      "der Salat",
+      "الخس"
+     ],
+     [
+      "die Zitrone",
+      "الليمون",
+      "die Karotte",
+      "الجزر"
      ]
     ]
    },
    {
     "type": "table",
-    "caption_ar": "أجزاء الجسم والشكاوى",
+    "caption_ar": "المواد الغذائية والكميات",
     "head": [
      "الألمانية",
      "العربية"
     ],
     "rows": [
      [
+      "das Brot",
+      "الخبز"
+     ],
+     [
+      "die Milch",
+      "الحليب"
+     ],
+     [
+      "der Käse",
+      "الجبن"
+     ],
+     [
+      "das Fleisch",
+      "اللحم"
+     ],
+     [
+      "der Reis",
+      "الأرز"
+     ],
+     [
+      "das Mehl",
+      "الطحين"
+     ],
+     [
+      "ein Kilo",
+      "كيلو"
+     ],
+     [
+      "ein Liter",
+      "ليتر"
+     ],
+     [
+      "eine Flasche",
+      "قنينة"
+     ],
+     [
+      "ein Stück",
+      "قطعة"
+     ]
+    ]
+   },
+   {
+    "type": "examples",
+    "caption_ar": "أمثلة",
+    "items": [
+     {
+      "de": "Ich kaufe ein Kilo Tomaten und zwei Flaschen Wasser.",
+      "ar": "أشتري كيلو بندورة وقنينتي ماء."
+     },
+     {
+      "de": "Zum Frühstück esse ich Brot mit Käse.",
+      "ar": "على الفطور آكل خبزاً مع جبن."
+     },
+     {
+      "de": "Was kostet das Kilo Äpfel?",
+      "ar": "كم سعر كيلو التفاح؟"
+     },
+     {
+      "de": "Ich trinke jeden Tag viel Wasser.",
+      "ar": "أشرب كثيراً من الماء كل يوم."
+     }
+    ]
+   },
+   {
+    "type": "note",
+    "text_ar": "بعد mit يأتي الداتيف: mit dem Käse، وبعد essen/trinken/kaufen يأتي النصب: einen Apfel، eine Banane، ein Brot."
+   }
+  ],
+  "exercises": [
+   {
+    "id": "6.1",
+    "type": "match",
+    "prompt_ar": "صل الكلمة بمعناها",
+    "pairs": [
+     [
+      "der Apfel",
+      "التفاحة"
+     ],
+     [
+      "die Kartoffel",
+      "البطاطا"
+     ],
+     [
+      "die Milch",
+      "الحليب"
+     ],
+     [
+      "das Fleisch",
+      "اللحم"
+     ],
+     [
+      "der Reis",
+      "الأرز"
+     ]
+    ]
+   },
+   {
+    "id": "6.2",
+    "type": "fill",
+    "q": "Ich kaufe ___ Kilo Tomaten. (ein)",
+    "answers": [
+     "ein"
+    ],
+    "sol_ar": "ein Kilo: الكلمة محايدة (das Kilo) فالنصب يبقى ein."
+   },
+   {
+    "id": "6.3",
+    "type": "choice",
+    "q": "اختر الصحيح: Ich esse ___ Apfel.",
+    "options": [
+     "ein",
+     "einen",
+     "einem"
+    ],
+    "answer": 1,
+    "sol_ar": "Apfel مذكر، والفعل essen يأخذ النصب: einen Apfel."
+   },
+   {
+    "id": "6.4",
+    "type": "choice",
+    "q": "Ich trinke Kaffee mit ___ Milch. (die)",
+    "options": [
+     "der",
+     "dem",
+     "die"
+    ],
+    "answer": 0,
+    "sol_ar": "mit يأخذ الداتيف، و die Milch تصبح der Milch."
+   },
+   {
+    "id": "6.5",
+    "type": "fill",
+    "q": "Was ___ ein Kilo Äpfel? (kosten)",
+    "answers": [
+     "kostet"
+    ],
+    "sol_ar": "ein Kilo مفرد، فالفعل kostet."
+   },
+   {
+    "id": "6.6",
+    "type": "write",
+    "prompt_ar": "اكتب ما تشتريه عادة من السوبرماركت في ثلاث جمل.",
+    "answer": "Ich kaufe Brot, Milch und Käse. Manchmal kaufe ich auch Obst und Gemüse. Ich trinke viel Wasser, deshalb kaufe ich sechs Flaschen.",
+    "sol_ar": "لاحظ النصب بعد kaufen: Brot، Milch، Käse (بدون أداة)."
+   },
+   {
+    "id": "6.7",
+    "type": "order",
+    "prompt_ar": "رتّب الكلمات",
+    "words": [
+     "mit",
+     "esse",
+     "Brot",
+     "Ich",
+     "Käse",
+     "gern"
+    ],
+    "answer": "Ich esse gern Brot mit Käse.",
+    "sol_ar": "mit يأخذ الداتيف، و Käse هنا بدون أداة."
+   },
+   {
+    "id": "6.8",
+    "type": "reading",
+    "prompt_ar": "اقرأ ثم أجب",
+    "text_de": "In Deutschland isst man dreimal am Tag. Zum Frühstück gibt es oft Brot mit Butter und Marmelade, dazu Kaffee oder Tee. Mittags essen viele Leute in der Kantine. Am Abend isst die Familie zusammen: oft Brot, Käse, Wurst und Salat. Warmes Essen gibt es meistens mittags.",
+    "questions": [
+     {
+      "q_ar": "كم مرة يأكل الناس في ألمانيا؟",
+      "answer": "ثلاث مرات في اليوم."
+     },
+     {
+      "q_ar": "ماذا يأكلون عادة على الفطور؟",
+      "answer": "خبزاً مع زبدة ومربى، مع قهوة أو شاي."
+     },
+     {
+      "q_ar": "متى تؤكل الوجبة الساخنة غالباً؟",
+      "answer": "في منتصف النهار."
+     }
+    ]
+   },
+   {
+    "id": "6.9",
+    "type": "writing",
+    "prompt_ar": "اكتب خمس جمل عن طعامك المفضّل وعن وجباتك في اليوم.",
+    "sample": "Zum Frühstück esse ich meistens Brot mit Käse und trinke Tee. Mittags esse ich Reis mit Hähnchen und Salat. Ich esse gern Obst, besonders Bananen und Äpfel. Am Abend esse ich nur etwas Leichtes. Am liebsten trinke ich Wasser, weil es gesund ist.",
+    "sol_ar": "لاحظ تنوّع الأفعال: essen، trinken، kaufen، وكلها تأخذ النصب."
+   }
+  ]
+ },
+ {
+  "unit": 7,
+  "title_ar": "الجملة النسبية: Der Relativsatz",
+  "title_de": "Der Relativsatz",
+  "intro_ar": "الجملة النسبية تصف اسماً وتُعرَّف بـ der, die, das. وهي جملة ثانوية، فالفعل يكون في آخرها.\n\nمثال: Der Mann, der dort steht, ist mein Lehrer. (الرجل الذي يقف هناك هو معلمي)\n\nضمير الوصل يأخذ جنس الاسم الذي يعود عليه، وحالته تعتمد على وظيفته داخل الجملة النسبية: فاعل (Nominativ)، مفعول (Akkusativ)، أو مجرور (Dativ).",
+  "blocks": [
+   {
+    "type": "table",
+    "caption_ar": "ضمائر الوصل",
+    "head": [
+     "الجنس",
+     "Nominativ",
+     "Akkusativ",
+     "Dativ"
+    ],
+    "rows": [
+     [
+      "مذكر",
+      "der",
+      "den",
+      "dem"
+     ],
+     [
+      "مؤنث",
+      "die",
+      "die",
+      "der"
+     ],
+     [
+      "محايد",
+      "das",
+      "das",
+      "dem"
+     ],
+     [
+      "جمع",
+      "die",
+      "die",
+      "denen"
+     ]
+    ]
+   },
+   {
+    "type": "examples",
+    "caption_ar": "أمثلة",
+    "items": [
+     {
+      "de": "Das ist der Mann, der im Büro arbeitet.",
+      "ar": "هذا هو الرجل الذي يعمل في المكتب."
+     },
+     {
+      "de": "Die Frau, die ich sehe, ist meine Nachbarin.",
+      "ar": "المرأة التي أراها هي جارتي."
+     },
+     {
+      "de": "Das Buch, das auf dem Tisch liegt, gehört mir.",
+      "ar": "الكتاب الذي على الطاولة لي."
+     },
+     {
+      "de": "Der Kollege, dem ich helfe, ist neu.",
+      "ar": "الزميل الذي أساعده جديد."
+     }
+    ]
+   },
+   {
+    "type": "note",
+    "text_ar": "لا نستعمل dass في الجملة النسبية؛ نستعمل ضمير الوصل. الفعل في النهاية دائماً."
+   }
+  ],
+  "exercises": [
+   {
+    "id": "7.1",
+    "type": "fill",
+    "q": "Das ist der Lehrer, ___ sehr gut erklärt.",
+    "answers": [
+     "der"
+    ],
+    "sol_ar": "الاسم مذكر وهو فاعل في الجملة النسبية: der."
+   },
+   {
+    "id": "7.2",
+    "type": "fill",
+    "q": "Die Tasche, ___ ich gekauft habe, ist schön.",
+    "answers": [
+     "die"
+    ],
+    "sol_ar": "الاسم مؤنث وهو مفعول: die."
+   },
+   {
+    "id": "7.3",
+    "type": "choice",
+    "q": "اختر الصحيح: Der Film, ___ wir gestern gesehen haben, war langweilig.",
+    "options": [
+     "der",
+     "den",
+     "dem"
+    ],
+    "answer": 1,
+    "sol_ar": "Film مذكر ومفعول به في الجملة النسبية: den."
+   },
+   {
+    "id": "7.4",
+    "type": "choice",
+    "q": "اختر الصحيح: Die Kollegin, ___ ich danke, ist neu.",
+    "options": [
+     "die",
+     "der",
+     "den"
+    ],
+    "answer": 1,
+    "sol_ar": "danken يأخذ الداتيف، والمؤنث في الداتيف: der."
+   },
+   {
+    "id": "7.5",
+    "type": "order",
+    "prompt_ar": "رتّب الكلمات",
+    "words": [
+     "das",
+     "Das",
+     "ist",
+     "mir",
+     "gehört",
+     "Buch,"
+    ],
+    "answer": "Das ist das Buch, das mir gehört.",
+    "sol_ar": "das اسم محايد فاعل في الجملة النسبية: das ... gehört."
+   },
+   {
+    "id": "7.6",
+    "type": "write",
+    "prompt_ar": "اربط بجملة نسبية: Das ist mein Freund. Er wohnt in Bonn.",
+    "answer": "Das ist mein Freund, der in Bonn wohnt.",
+    "sol_ar": "der يعود على Freund، والفعل wohnen في النهاية."
+   },
+   {
+    "id": "7.7",
+    "type": "write",
+    "prompt_ar": "اربط: Ich habe einen Bruder. Ich besuche ihn oft.",
+    "answer": "Ich habe einen Bruder, den ich oft besuche.",
+    "accept": [
+     "Ich habe einen Bruder, den ich oft besuche."
+    ],
+    "sol_ar": "Bruder مذكر مفعول في الجملة الثانية: den ... besuche."
+   },
+   {
+    "id": "7.8",
+    "type": "match",
+    "prompt_ar": "صل الجزء الأول بالثاني",
+    "pairs": [
+     [
+      "Der Zug, der um acht fährt,",
+      "ist immer pünktlich."
+     ],
+     [
+      "Die Suppe, die du gekocht hast,",
+      "schmeckt sehr gut."
+     ],
+     [
+      "Das Handy, das ich habe,",
+      "ist schon alt."
+     ],
+     [
+      "Die Freunde, denen ich helfe,",
+      "wohnen nebenan."
+     ]
+    ]
+   },
+   {
+    "id": "7.9",
+    "type": "reading",
+    "prompt_ar": "اقرأ ثم أجب",
+    "text_de": "Jonas hat eine neue Nachbarin, die aus Spanien kommt. Sie hat einen Sohn, der in die gleiche Klasse wie Jonas geht. Die Wohnung, die sie gemietet hat, ist im dritten Stock. Jonas hilft ihr oft, weil sie noch kein Deutsch spricht. Er hat auch einen Freund, der Spanisch kann.",
+    "questions": [
+     {
+      "q_ar": "من هي الجارة الجديدة؟",
+      "answer": "امرأة من إسبانيا."
+     },
+     {
+      "q_ar": "أين تسكن؟",
+      "answer": "في الطابق الثالث."
+     },
+     {
+      "q_ar": "لماذا يساعدها يوناس؟",
+      "answer": "لأنها لا تتكلم الألمانية بعد."
+     }
+    ]
+   },
+   {
+    "id": "7.10",
+    "type": "writing",
+    "prompt_ar": "اكتب أربع جمل تصف فيها أشخاصاً أو أشياء في حياتك، واستعمل الجملة النسبية ثلاث مرات.",
+    "sample": "Ich habe einen Freund, der in Hamburg studiert. Das ist der Park, den ich am liebsten besuche. Meine Schwester, die in Berlin wohnt, kommt bald zu Besuch. Ich habe ein Fahrrad, das schon zehn Jahre alt ist.",
+    "sol_ar": "لاحظ اختلاف ضمير الوصل حسب الجنس والحالة."
+   }
+  ]
+ },
+ {
+  "unit": 8,
+  "title_ar": "الفعل lassen وأفعال الحواس",
+  "title_de": "lassen und Verben der Wahrnehmung",
+  "intro_ar": "الفعل lassen يعني «يدع، يترك، يجعل شخصاً يفعل شيئاً». تصريفه مع ich: lasse، مع du: lässt، مع er/sie/es: lässt.\n\nIch lasse mein Auto reparieren. = أُعطي سيارتي لتُصلَّح (أجعل شخصاً يصلحها).\n\nأفعال الحواس (sehen, hören, fühlen) تأتي مع مفعول ثم فعل في المصدر أو اسم مفعول في آخر الجملة: Ich sehe ihn kommen. / Ich habe ihn kommen sehen.",
+  "blocks": [
+   {
+    "type": "table",
+    "caption_ar": "تصريف lassen",
+    "head": [
+     "الضمير",
+     "lassen"
+    ],
+    "rows": [
+     [
+      "ich",
+      "lasse"
+     ],
+     [
+      "du",
+      "lässt"
+     ],
+     [
+      "er/sie/es",
+      "lässt"
+     ],
+     [
+      "wir",
+      "lassen"
+     ],
+     [
+      "ihr",
+      "lasst"
+     ],
+     [
+      "sie/Sie",
+      "lassen"
+     ]
+    ]
+   },
+   {
+    "type": "examples",
+    "caption_ar": "أمثلة",
+    "items": [
+     {
+      "de": "Ich lasse mein Handy reparieren.",
+      "ar": "أُعطي هاتفي ليُصلَّح."
+     },
+     {
+      "de": "Lass mich in Ruhe!",
+      "ar": "اتركني في حالي!"
+     },
+     {
+      "de": "Wir lassen die Kinder spielen.",
+      "ar": "ندع الأطفال يلعبون."
+     },
+     {
+      "de": "Ich höre die Nachbarn streiten.",
+      "ar": "أسمع الجيران يتشاجرون."
+     }
+    ]
+   },
+   {
+    "type": "note",
+    "text_ar": "في الماضي مع أفعال الحواس يأتي فعلان في نهاية الجملة: Ich habe ihn kommen sehen."
+   }
+  ],
+  "exercises": [
+   {
+    "id": "8.1",
+    "type": "fill",
+    "q": "Ich ___ mein Fahrrad reparieren. (lassen)",
+    "answers": [
+     "lasse"
+    ],
+    "sol_ar": "مع ich: lasse."
+   },
+   {
+    "id": "8.2",
+    "type": "fill",
+    "q": "Du ___ immer alles liegen. (lassen)",
+    "answers": [
+     "lässt"
+    ],
+    "sol_ar": "مع du: lässt (بـ ä)."
+   },
+   {
+    "id": "8.3",
+    "type": "choice",
+    "q": "اختر الصحيح: Wir ___ die Kinder ins Bett gehen.",
+    "options": [
+     "lässt",
+     "lassen",
+     "lasst"
+    ],
+    "answer": 1,
+    "sol_ar": "مع wir: lassen."
+   },
+   {
+    "id": "8.4",
+    "type": "choice",
+    "q": "اختر الصحيح: Ich sehe den Bus ___.",
+    "options": [
+     "kommen",
+     "kommt",
+     "gekommen"
+    ],
+    "answer": 0,
+    "sol_ar": "بعد أفعال الحواس يأتي المصدر في النهاية: kommen."
+   },
+   {
+    "id": "8.5",
+    "type": "order",
+    "prompt_ar": "رتّب الكلمات",
+    "words": [
+     "mein",
+     "Ich",
+     "reparieren",
+     "lasse",
+     "Auto"
+    ],
+    "answer": "Ich lasse mein Auto reparieren.",
+    "sol_ar": "lassen في الموقع الثاني، والفعل الأصلي في النهاية."
+   },
+   {
+    "id": "8.6",
+    "type": "write",
+    "prompt_ar": "أعد الصياغة بـ lassen: Der Friseur schneidet meine Haare.",
+    "answer": "Ich lasse meine Haare schneiden.",
+    "sol_ar": "lassen + مفعول + مصدر في النهاية."
+   },
+   {
+    "id": "8.7",
+    "type": "write",
+    "prompt_ar": "ترجم: أسمع الطفل يبكي.",
+    "answer": "Ich höre das Kind weinen.",
+    "sol_ar": "hören + مفعول + مصدر."
+   },
+   {
+    "id": "8.8",
+    "type": "match",
+    "prompt_ar": "صل الجملة بمعناها",
+    "pairs": [
+     [
+      "Lass mich in Ruhe!",
+      "اتركني في حالي!"
+     ],
+     [
+      "Ich lasse das reparieren.",
+      "أُعطي هذا ليُصلَّح."
+     ],
+     [
+      "Ich sehe ihn kommen.",
+      "أراه قادماً."
+     ],
+     [
+      "Wir hören sie singen.",
+      "نسمعها تغني."
+     ]
+    ]
+   },
+   {
+    "id": "8.9",
+    "type": "reading",
+    "prompt_ar": "اقرأ ثم أجب",
+    "text_de": "Familie Roth lässt am Samstag das Wohnzimmer streichen. Herr Roth kann das nicht selbst machen, deshalb lässt er einen Maler kommen. Die Kinder lassen ihre Fahrräder reparieren. Frau Roth hört die Nachbarn im Garten sprechen und lässt die Fenster offen.",
+    "questions": [
+     {
+      "q_ar": "ماذا تفعل العائلة يوم السبت؟",
+      "answer": "تُعطي غرفة الجلوس لتُطلى."
+     },
+     {
+      "q_ar": "لماذا يستدعي السيد روت دهاناً؟",
+      "answer": "لأنه لا يستطيع القيام بذلك بنفسه."
+     },
+     {
+      "q_ar": "ماذا يحدث مع نوافذ السيدة روت؟",
+      "answer": "تتركها مفتوحة."
+     }
+    ]
+   },
+   {
+    "id": "8.10",
+    "type": "writing",
+    "prompt_ar": "اكتب أربع جمل عمّا تجعله غيرك يفعل، أو عمّا تسمعه وتراه، واستعمل lassen وفعلاً من أفعال الحواس.",
+    "sample": "Ich lasse meine Schuhe reparieren. Am Wochenende lasse ich meine Kinder lange schlafen. Ich höre die Vögel singen. Ich sehe meinen Nachbarn jeden Morgen zur Arbeit gehen.",
+    "sol_ar": "لاحظ تركيب lassen + مصدر في النهاية، وأفعال الحواس مع المصدر."
+   }
+  ]
+ },
+ {
+  "unit": 9,
+  "title_ar": "الملابس 1: ماذا أرتدي؟",
+  "title_de": "Die Kleidung 1",
+  "intro_ar": "نتعلّم أسماء الملابس، والفعل tragen (يرتدي) الذي يأخذ النصب: Ich trage einen Mantel.\n\nومع الظروف الزمنية: Zum Fest trage ich manchmal einen Anzug. (في العيد أرتدي أحياناً بذلة)\n\nالفعل anziehen يعني «يلبس»: Ich ziehe eine Jacke an. (فعل منفصل)\n\nونسأل عن اللون: Welche Farbe hat das Hemd? — Es ist blau.",
+  "blocks": [
+   {
+    "type": "table",
+    "caption_ar": "أسماء الملابس",
+    "head": [
+     "الألمانية",
+     "العربية",
+     "الألمانية",
+     "العربية"
+    ],
+    "rows": [
+     [
+      "das Hemd",
+      "القميص",
+      "die Hose",
+      "البنطال"
+     ],
+     [
+      "die Bluse",
+      "البلوزة",
+      "der Rock",
+      "التنورة"
+     ],
+     [
+      "die Jacke",
+      "الجاكيت",
+      "der Mantel",
+      "المعطف"
+     ],
+     [
+      "das Kleid",
+      "الفستان",
+      "der Pullover",
+      "الكنزة"
+     ],
+     [
+      "die Schuhe",
+      "الحذاء",
+      "die Socken",
+      "الجوارب"
+     ],
+     [
+      "der Schal",
+      "الوشاح",
+      "die Mütze",
+      "القبعة الصوفية"
+     ]
+    ]
+   },
+   {
+    "type": "table",
+    "caption_ar": "الألوان",
+    "head": [
+     "الألمانية",
+     "العربية"
+    ],
+    "rows": [
+     [
+      "rot",
+      "أحمر"
+     ],
+     [
+      "blau",
+      "أزرق"
+     ],
+     [
+      "grün",
+      "أخضر"
+     ],
+     [
+      "schwarz",
+      "أسود"
+     ],
+     [
+      "weiß",
+      "أبيض"
+     ],
+     [
+      "braun",
+      "بني"
+     ],
+     [
+      "grau",
+      "رمادي"
+     ],
+     [
+      "gelb",
+      "أصفر"
+     ]
+    ]
+   },
+   {
+    "type": "examples",
+    "caption_ar": "أمثلة",
+    "items": [
+     {
+      "de": "Ich trage heute eine blaue Hose.",
+      "ar": "أرتدي اليوم بنطالاً أزرق."
+     },
+     {
+      "de": "Zum Fest trage ich manchmal einen Anzug.",
+      "ar": "في المناسبات أرتدي أحياناً بذلة."
+     },
+     {
+      "de": "Zieh die Jacke an, es ist kalt!",
+      "ar": "ألبس الجاكيت، الجو بارد!"
+     },
+     {
+      "de": "Welche Farbe hat dein Mantel?",
+      "ar": "ما لون معطفك؟"
+     }
+    ]
+   },
+   {
+    "type": "note",
+    "text_ar": "tragen و anziehen يأخذان النصب: einen Mantel، eine Jacke، ein Hemd. والصفة قبل الاسم تأخذ نهاية: einen blauen Mantel."
+   }
+  ],
+  "exercises": [
+   {
+    "id": "9.1",
+    "type": "match",
+    "prompt_ar": "صل الكلمة بمعناها",
+    "pairs": [
+     [
+      "das Hemd",
+      "القميص"
+     ],
+     [
+      "die Hose",
+      "البنطال"
+     ],
+     [
+      "der Mantel",
+      "المعطف"
+     ],
+     [
+      "die Schuhe",
+      "الحذاء"
+     ],
+     [
+      "der Rock",
+      "التنورة"
+     ]
+    ]
+   },
+   {
+    "id": "9.2",
+    "type": "fill",
+    "q": "Ich trage ___ Mantel. (ein)",
+    "answers": [
+     "einen"
+    ],
+    "sol_ar": "Mantel مذكر، و tragen يأخذ النصب: einen Mantel."
+   },
+   {
+    "id": "9.3",
+    "type": "choice",
+    "q": "اختر الصحيح: Sie trägt ___ Bluse.",
+    "options": [
+     "ein",
+     "eine",
+     "einen"
+    ],
+    "answer": 1,
+    "sol_ar": "Bluse مؤنث، والنصب يبقى eine."
+   },
+   {
+    "id": "9.4",
+    "type": "choice",
+    "q": "اختر الصحيح: ___ Sie im Winter einen Mantel?",
+    "options": [
+     "Trägst",
+     "Tragen",
+     "Trägt"
+    ],
+    "answer": 1,
+    "sol_ar": "مع Sie نستعمل صيغة المصدر: Tragen Sie…؟"
+   },
+   {
+    "id": "9.5",
+    "type": "fill",
+    "q": "Ich ziehe meine Jacke ___. (anziehen، فعل منفصل)",
+    "answers": [
+     "an"
+    ],
+    "sol_ar": "السابقة an تذهب إلى نهاية الجملة."
+   },
+   {
+    "id": "9.6",
+    "type": "write",
+    "prompt_ar": "ترجم: أرتدي قميصاً أبيض وبنطالاً أسود.",
+    "answer": "Ich trage ein weißes Hemd und eine schwarze Hose.",
+    "sol_ar": "بعد النكرة تأخذ الصفة en للجنس المذكر والمؤنث في النصب: ein weißes Hemd، eine schwarze Hose."
+   },
+   {
+    "id": "9.7",
+    "type": "order",
+    "prompt_ar": "رتّب الكلمات",
+    "words": [
+     "einen",
+     "Zum",
+     "trage",
+     "Fest",
+     "Anzug",
+     "ich"
+    ],
+    "answer": "Zum Fest trage ich einen Anzug.",
+    "sol_ar": "Zum Fest في البداية، ثم الفعل، ثم الفاعل."
+   },
+   {
+    "id": "9.8",
+    "type": "reading",
+    "prompt_ar": "اقرأ ثم أجب",
+    "text_de": "Am Wochenende gehen Sara und Tim auf eine Hochzeit. Sara trägt ein langes Kleid und rote Schuhe. Tim möchte einen Anzug tragen, aber er findet seine Hose nicht. Er sucht überall. Endlich findet Sara sie im Schrank. Tim zieht den Anzug an und sagt: „Ich bin fertig!“",
+    "questions": [
+     {
+      "q_ar": "إلى أين يذهب سارة وتيم في نهاية الأسبوع؟",
+      "answer": "إلى حفل زفاف."
+     },
+     {
+      "q_ar": "ماذا تلبس سارة؟",
+      "answer": "فستاناً طويلاً وحذاءً أحمر."
+     },
+     {
+      "q_ar": "ما مشكلة تيم؟",
+      "answer": "لا يجد بنطاله."
+     }
+    ]
+   },
+   {
+    "id": "9.9",
+    "type": "writing",
+    "prompt_ar": "اكتب أربع جمل عمّا ترتديه في الصيف وفي الشتاء.",
+    "sample": "Im Sommer trage ich ein T-Shirt und eine kurze Hose. Ich trage auch gern Sandalen. Im Winter ziehe ich einen warmen Mantel an. Dazu trage ich eine Mütze und Handschuhe.",
+    "sol_ar": "لاحظ النصب بعد tragen و anziehen."
+   }
+  ]
+ },
+ {
+  "unit": 10,
+  "title_ar": "الملابس 2: في المتجر",
+  "title_de": "Die Kleidung 2: Im Geschäft",
+  "intro_ar": "في هذا الدرس نتعلّم كيف نتسوّق للملابس: نسأل عن القياس والمقاس، ونجرّب الملابس، ونسأل عن الرأي.\n\nWie gefällt dir das Hemd? — Es gefällt mir gut.\nDas steht dir sehr gut. = هذا يناسبك جداً.\nWelche Größe brauchen Sie? = أي مقاس تحتاج؟\nKann ich das anprobieren? = هل أستطيع تجربته؟",
+  "blocks": [
+   {
+    "type": "table",
+    "caption_ar": "عبارات المتجر",
+    "head": [
+     "الألمانية",
+     "العربية"
+    ],
+    "rows": [
+     [
+      "Was kostet das?",
+      "كم سعر هذا؟"
+     ],
+     [
+      "Welche Größe haben Sie?",
+      "ما مقاسك؟"
+     ],
+     [
+      "Kann ich das anprobieren?",
+      "هل أستطيع تجربته؟"
+     ],
+     [
+      "Das ist zu klein / zu groß.",
+      "هذا صغير جداً / كبير جداً."
+     ],
+     [
+      "Ich möchte das umtauschen.",
+      "أريد استبدال هذا."
+     ],
+     [
+      "Das steht Ihnen gut.",
+      "هذا يناسبك."
+     ]
+    ]
+   },
+   {
+    "type": "examples",
+    "caption_ar": "أمثلة",
+    "items": [
+     {
+      "de": "Wie gefällt dir die Jacke? — Sie gefällt mir sehr gut.",
+      "ar": "كيف تعجبك الجاكيت؟ — تعجبني جداً."
+     },
+     {
+      "de": "Die Hose ist mir zu eng.",
+      "ar": "البنطال ضيق عليّ."
+     },
+     {
+      "de": "Ich nehme das Hemd in Größe 40.",
+      "ar": "آخذ القميص بمقاس 40."
+     },
+     {
+      "de": "Kann ich das Kleid anprobieren?",
+      "ar": "هل أستطيع تجربة الفستان؟"
+     }
+    ]
+   },
+   {
+    "type": "note",
+    "text_ar": "الفعل gefallen يأخذ الداتيف: Das gefällt mir / dir / ihm. والفعل stehen (يناسب) أيضاً يأخذ الداتيف: Die Farbe steht dir gut."
+   }
+  ],
+  "exercises": [
+   {
+    "id": "10.1",
+    "type": "fill",
+    "q": "Wie gefällt ___ die Jacke? (du)",
+    "answers": [
+     "dir"
+    ],
+    "sol_ar": "gefallen + داتيف: dir."
+   },
+   {
+    "id": "10.2",
+    "type": "fill",
+    "q": "Die Schuhe sind ___ zu klein. (ich)",
+    "answers": [
+     "mir"
+    ],
+    "sol_ar": "mir في الداتيف بمعنى «بالنسبة لي»."
+   },
+   {
+    "id": "10.3",
+    "type": "choice",
+    "q": "Das Hemd ___ dir sehr gut.",
+    "options": [
+     "steht",
+     "stehst",
+     "stehen"
+    ],
+    "answer": 0,
+    "sol_ar": "stehen (يناسب) يأخذ الداتيف: Das Hemd steht dir gut."
+   },
+   {
+    "id": "10.4",
+    "type": "choice",
+    "q": "اختر الصحيح: Ich möchte das Kleid ___.",
+    "options": [
+     "anprobieren",
+     "anziehen",
+     "umtauschen"
+    ],
+    "answer": 0,
+    "sol_ar": "«تجربة» الملابس في المتجر: anprobieren."
+   },
+   {
+    "id": "10.5",
+    "type": "order",
+    "prompt_ar": "رتّب الكلمات",
+    "words": [
+     "Größe",
+     "Welche",
+     "Sie",
+     "brauchen"
+    ],
+    "answer": "Welche Größe brauchen Sie?",
+    "sol_ar": "سؤال: أداة الاستفهام ثم الفعل ثم الفاعل."
+   },
+   {
+    "id": "10.6",
+    "type": "write",
+    "prompt_ar": "اطلب تجربة بنطال وقل إنه ضيق عليك.",
+    "answer": "Kann ich die Hose anprobieren? Sie ist mir zu eng.",
+    "sol_ar": "anprobieren فعل منفصل: an في النهاية؛ و mir zu eng."
+   },
+   {
+    "id": "10.7",
+    "type": "write",
+    "prompt_ar": "ترجم: القميص يعجبني لكنه كبير جداً.",
+    "answer": "Das Hemd gefällt mir, aber es ist zu groß.",
+    "sol_ar": "gefallen + داتيف mir، و aber لا تغيّر الترتيب."
+   },
+   {
+    "id": "10.8",
+    "type": "match",
+    "prompt_ar": "صل العبارة بمعناها",
+    "pairs": [
+     [
+      "Kann ich das anprobieren?",
+      "هل أستطيع تجربته؟"
+     ],
+     [
+      "Das ist zu teuer.",
+      "هذا غالٍ جداً."
+     ],
+     [
+      "Ich nehme es.",
+      "سآخذه."
+     ],
+     [
+      "Ich möchte das umtauschen.",
+      "أريد استبداله."
+     ]
+    ]
+   },
+   {
+    "id": "10.9",
+    "type": "reading",
+    "prompt_ar": "اقرأ ثم أجب",
+    "text_de": "Frau Sommer ist im Geschäft. Sie sucht eine Bluse für eine Hochzeit. Die Verkäuferin zeigt ihr eine blaue Bluse. Frau Sommer probiert sie an, aber sie ist zu klein. Dann bringt die Verkäuferin Größe 42. Diese Bluse passt gut und steht ihr sehr gut. Frau Sommer kauft sie.",
+    "questions": [
+     {
+      "q_ar": "ماذا تبحث عنه السيدة زومر؟",
+      "answer": "بلوزة لحفل زفاف."
+     },
+     {
+      "q_ar": "لماذا لم تناسبها البلوزة الأولى؟",
+      "answer": "لأنها كانت صغيرة جداً."
+     },
+     {
+      "q_ar": "ماذا فعلت في النهاية؟",
+      "answer": "اشترت البلوزة بمقاس 42."
+     }
+    ]
+   },
+   {
+    "id": "10.10",
+    "type": "writing",
+    "prompt_ar": "اكتب حواراً قصيراً (أربع جمل) في متجر ملابس.",
+    "sample": "Guten Tag, kann ich Ihnen helfen? — Ja, ich suche eine Jacke für den Winter. — Welche Größe brauchen Sie? — Größe 50, und kann ich sie anprobieren?",
+    "sol_ar": "لاحظ صيغ المجاملة و Fragen."
+   }
+  ]
+ },
+ {
+  "unit": 11,
+  "title_ar": "عند الطبيب: الجسم والأعراض",
+  "title_de": "Beim Arzt 1: Körperteile und Beschwerden",
+  "intro_ar": "عند الطبيب نسأل: Was fehlt Ihnen? (ماذا يؤلمك؟) ونجيب: Ich habe Kopfschmerzen. / Mir ist schlecht. / Ich fühle mich nicht gut.\n\nأجزاء الجسم تأتي مع ضمير الملكية في النصب: Mein Kopf tut weh. / Meine Augen tun weh.\n\nللموعد: Ich möchte einen Termin machen. / Ich habe einen Termin am Montag um zehn Uhr.",
+  "blocks": [
+   {
+    "type": "table",
+    "caption_ar": "أجزاء الجسم",
+    "head": [
+     "الألمانية",
+     "العربية",
+     "الألمانية",
+     "العربية"
+    ],
+    "rows": [
+     [
       "der Kopf",
-      "الرأس"
+      "الرأس",
+      "der Bauch",
+      "البطن"
+     ],
+     [
+      "das Auge",
+      "العين",
+      "der Rücken",
+      "الظهر"
      ],
      [
       "der Hals",
-      "الحلق، الرقبة"
+      "الرقبة/الحلق",
+      "das Bein",
+      "الساق"
+     ],
+     [
+      "der Zahn",
+      "السن",
+      "der Arm",
+      "الذراع"
+     ],
+     [
+      "das Ohr",
+      "الأذن",
+      "die Hand",
+      "اليد"
+     ],
+     [
+      "die Nase",
+      "الأنف",
+      "der Fuß",
+      "القدم"
+     ]
+    ]
+   },
+   {
+    "type": "table",
+    "caption_ar": "الأعراض",
+    "head": [
+     "الألمانية",
+     "العربية"
+    ],
+    "rows": [
+     [
+      "Ich habe Kopfschmerzen.",
+      "عندي صداع"
+     ],
+     [
+      "Ich habe Fieber.",
+      "عندي حمى"
+     ],
+     [
+      "Ich habe Husten.",
+      "عندي سعال"
+     ],
+     [
+      "Mir ist schlecht.",
+      "أشعر بالغثيان"
+     ],
+     [
+      "Mein Hals tut weh.",
+      "حلقي يؤلمني"
+     ],
+     [
+      "Ich fühle mich schwach.",
+      "أشعر بضعف"
+     ]
+    ]
+   },
+   {
+    "type": "examples",
+    "caption_ar": "حوار قصير",
+    "items": [
+     {
+      "de": "Was fehlt Ihnen?",
+      "ar": "ماذا يؤلمك؟"
+     },
+     {
+      "de": "Ich habe seit gestern starke Bauchschmerzen.",
+      "ar": "عندي ألم شديد في البطن منذ أمس."
+     },
+     {
+      "de": "Nehmen Sie diese Tabletten zweimal am Tag.",
+      "ar": "خذ هذه الحبوب مرتين في اليوم."
+     },
+     {
+      "de": "Kommen Sie in einer Woche wieder.",
+      "ar": "تعال بعد أسبوع."
+     }
+    ]
+   },
+   {
+    "type": "note",
+    "text_ar": "Schmerzen تأتي في الجمع: Kopfschmerzen، Bauchschmerzen، Zahnschmerzen. ونقول: Ich habe Schmerzen im Rücken."
+   }
+  ],
+  "exercises": [
+   {
+    "id": "11.1",
+    "type": "match",
+    "prompt_ar": "صل الجزء بمعناه",
+    "pairs": [
+     [
+      "der Kopf",
+      "الرأس"
      ],
      [
       "der Bauch",
@@ -905,2081 +2118,145 @@
       "الظهر"
      ],
      [
-      "das Knie",
-      "الركبة"
+      "der Hals",
+      "الحلق"
      ],
      [
-      "die Kopfschmerzen",
-      "الصداع"
-     ],
-     [
-      "das Fieber",
-      "الحمّى"
-     ],
-     [
-      "der Husten",
-      "السعال"
-     ],
-     [
-      "der Schnupfen",
-      "الزكام"
+      "der Fuß",
+      "القدم"
      ]
     ]
    },
    {
-    "type": "examples",
-    "caption_ar": "حوار عند الطبيب",
-    "items": [
-     {
-      "de": "Guten Tag, was fehlt Ihnen?",
-      "ar": "نهارك سعيد، مم تشكو؟"
-     },
-     {
-      "de": "Ich habe seit drei Tagen Husten und Fieber.",
-      "ar": "عندي سعال وحمّى منذ ثلاثة أيام."
-     },
-     {
-      "de": "Machen Sie bitte den Mund auf.",
-      "ar": "افتح فمك من فضلك."
-     },
-     {
-      "de": "Sie haben eine Erkältung. Sie müssen viel trinken.",
-      "ar": "أنت مصاب بنزلة برد. عليك أن تشرب كثيراً."
-     },
-     {
-      "de": "Brauche ich eine Krankschreibung?",
-      "ar": "هل أحتاج إلى تقرير إجازة مرضية؟"
-     }
-    ]
-   },
-   {
-    "type": "note",
-    "text_ar": "النفي nicht müssen معناه: ليس من الضروري. أما المنع فنعبّر عنه بـ nicht dürfen: Sie dürfen nicht rauchen."
-   }
-  ],
-  "exercises": [
-   {
-    "id": "4.1",
-    "type": "fill",
-    "q": "Der Arzt sagt, ich ___ keinen Kaffee trinken. (sollen)",
-    "answers": [
-     "soll"
-    ],
-    "sol_ar": "نستعمل soll لنقل طلب الطبيب."
-   },
-   {
-    "id": "4.2",
-    "type": "fill",
-    "q": "___ bitte diese Tablette, Paul! (nehmen، صيغة du)",
-    "answers": [
-     "Nimm"
-    ],
-    "sol_ar": "يتغير حرف العلة من e إلى i، ونحذف نهاية st."
-   },
-   {
-    "id": "4.3",
+    "id": "11.2",
     "type": "fill",
     "q": "Meine Augen ___ weh. (tun)",
     "answers": [
      "tun"
     ],
-    "sol_ar": "الفاعل جمع، فنقول tun."
-   },
-   {
-    "id": "4.4",
-    "type": "choice",
-    "q": "Morgen ist Sonntag. Ich ___ nicht früh aufstehen.",
-    "options": [
-     "darf",
-     "muss",
-     "soll"
-    ],
-    "answer": 1,
-    "sol_ar": "المعنى: لست مضطراً، فنقول muss nicht."
-   },
-   {
-    "id": "4.5",
-    "type": "choice",
-    "q": "Kinder, ___ bitte leise!",
-    "options": [
-     "seid",
-     "sei",
-     "seien"
-    ],
-    "answer": 0,
-    "sol_ar": "صيغة ihr من sein هي seid."
-   },
-   {
-    "id": "4.6",
-    "type": "match",
-    "prompt_ar": "صل الكلمة بمعناها",
-    "pairs": [
-     [
-      "die Praxis",
-      "العيادة"
-     ],
-     [
-      "das Rezept",
-      "الوصفة الطبية"
-     ],
-     [
-      "die Apotheke",
-      "الصيدلية"
-     ],
-     [
-      "die Versichertenkarte",
-      "بطاقة التأمين الصحي"
-     ],
-     [
-      "die Spritze",
-      "الحقنة"
-     ]
-    ]
-   },
-   {
-    "id": "4.7",
-    "type": "order",
-    "prompt_ar": "رتّب الكلمات، وابدأ بـ Sie",
-    "words": [
-     "müssen",
-     "Sie",
-     "drei",
-     "Tage",
-     "im",
-     "Bett",
-     "bleiben"
-    ],
-    "answer": "Sie müssen drei Tage im Bett bleiben.",
-    "sol_ar": "الفعل الناقص ثانياً والمصدر في الآخر."
-   },
-   {
-    "id": "4.8",
-    "type": "write",
-    "prompt_ar": "حوّل إلى أمر بصيغة Sie: Sie rufen morgen an.",
-    "answer": "Rufen Sie morgen an!",
-    "accept": [
-     "Rufen Sie morgen an.",
-     "Rufen Sie morgen an"
-    ],
-    "sol_ar": "الفعل anrufen منفصل، فتذهب البادئة an إلى الآخر."
-   },
-   {
-    "id": "4.9",
-    "type": "write",
-    "prompt_ar": "ترجم: عندي ألم في الحلق منذ أمس.",
-    "answer": "Ich habe seit gestern Halsschmerzen.",
-    "accept": [
-     "Ich habe seit gestern Halsschmerzen",
-     "Seit gestern habe ich Halsschmerzen."
-    ],
-    "sol_ar": "مع seit نستعمل المضارع ما دامت الحالة مستمرة."
-   },
-   {
-    "id": "4.10",
-    "type": "reading",
-    "prompt_ar": "اقرأ الحوار ثم أجب",
-    "text_de": "Ärztin: Was fehlt Ihnen, Herr Nasser? Herr Nasser: Ich habe starke Bauchschmerzen und mir ist schlecht. Ärztin: Seit wann? Herr Nasser: Seit gestern Abend. Ärztin: Sie sollen heute nur Tee trinken und leichtes Essen essen. Ich schreibe Ihnen ein Rezept. Kommen Sie am Freitag wieder, wenn es nicht besser ist.",
-    "questions": [
-     {
-      "q_ar": "مم يشكو السيد ناصر؟",
-      "answer": "من ألم شديد في البطن ومن الغثيان."
-     },
-     {
-      "q_ar": "بم نصحته الطبيبة؟",
-      "answer": "بأن يشرب الشاي فقط ويأكل طعاماً خفيفاً."
-     },
-     {
-      "q_ar": "متى عليه أن يعود؟",
-      "answer": "يوم الجمعة إذا لم تتحسن حالته."
-     }
-    ]
-   },
-   {
-    "id": "4.11",
-    "type": "writing",
-    "prompt_ar": "أنت مريض. اكتب رسالة قصيرة إلى مديرك تعتذر فيها عن عدم الحضور.",
-    "sample": "Sehr geehrte Frau Weber, ich kann heute leider nicht zur Arbeit kommen. Ich habe Fieber und Husten. Um 10 Uhr gehe ich zum Arzt, und danach rufe ich Sie an. Viele Grüße, Omar",
-    "sol_ar": "اذكر السبب وما ستفعله، واختم بتحية."
-   }
-  ]
- },
- {
-  "unit": 5,
-  "title_ar": "الدوائر والبيروقراطية",
-  "title_de": "Ämter und Behörden",
-  "intro_ar": "في الدوائر الرسمية يكثر استعمال المبني للمجهول، لأن المهم هو الإجراء لا من يقوم به.\n\nنصوغ Passiv Präsens من الفعل werden مصرَّفاً في المكان الثاني، ومعه Partizip II في آخر الجملة: Der Antrag wird geprüft (يُدرَس الطلب).\n\nالمفعول به المنصوب في الجملة المبنية للمعلوم يصير فاعلاً مرفوعاً: Man prüft den Antrag تصبح Der Antrag wird geprüft. ومع الأفعال الناقصة يأتي في الآخر Partizip II ثم werden: Das Formular muss unterschrieben werden.\n\nأما الرسالة الرسمية فنبدؤها بتحية رسمية، ثم نضع فاصلة ونبدأ السطر التالي بحرف صغير، ونستعمل ضمير الاحترام Sie.",
-  "blocks": [
-   {
-    "type": "table",
-    "caption_ar": "تصريف werden في المبني للمجهول",
-    "head": [
-     "الضمير",
-     "werden",
-     "مثال"
-    ],
-    "rows": [
-     [
-      "ich",
-      "werde",
-      "ich werde angerufen"
-     ],
-     [
-      "du",
-      "wirst",
-      "du wirst abgeholt"
-     ],
-     [
-      "er/sie/es",
-      "wird",
-      "er wird informiert"
-     ],
-     [
-      "wir",
-      "werden",
-      "wir werden eingeladen"
-     ],
-     [
-      "ihr",
-      "werdet",
-      "ihr werdet gefragt"
-     ],
-     [
-      "sie/Sie",
-      "werden",
-      "Sie werden beraten"
-     ]
-    ]
-   },
-   {
-    "type": "table",
-    "caption_ar": "أجزاء الرسالة الرسمية",
-    "head": [
-     "الجزء",
-     "الألمانية"
-    ],
-    "rows": [
-     [
-      "الموضوع",
-      "Antrag auf einen Termin"
-     ],
-     [
-      "التحية لمجهول",
-      "Sehr geehrte Damen und Herren,"
-     ],
-     [
-      "التحية لرجل",
-      "Sehr geehrter Herr Braun,"
-     ],
-     [
-      "التحية لامرأة",
-      "Sehr geehrte Frau Braun,"
-     ],
-     [
-      "الخاتمة",
-      "Mit freundlichen Grüßen"
-     ]
-    ]
-   },
-   {
-    "type": "examples",
-    "caption_ar": "أمثلة",
-    "items": [
-     {
-      "de": "Die Unterlagen werden per Post geschickt.",
-      "ar": "تُرسَل الأوراق بالبريد."
-     },
-     {
-      "de": "Hier wird nur mit Termin gearbeitet.",
-      "ar": "العمل هنا بموعد مسبق فقط."
-     },
-     {
-      "de": "Das Formular muss vollständig ausgefüllt werden.",
-      "ar": "يجب أن تُملأ الاستمارة كاملة."
-     },
-     {
-      "de": "Ich möchte einen Termin vereinbaren.",
-      "ar": "أريد أن أحدد موعداً."
-     }
-    ]
-   },
-   {
-    "type": "note",
-    "text_ar": "لذكر من يقوم بالفعل نستعمل von مع الجر: Der Ausweis wird von der Beamtin kontrolliert."
-   }
-  ],
-  "exercises": [
-   {
-    "id": "5.1",
-    "type": "fill",
-    "q": "Der Pass ___ kontrolliert.",
-    "answers": [
-     "wird"
-    ],
-    "sol_ar": "الفاعل مفرد مذكر، فنقول wird."
-   },
-   {
-    "id": "5.2",
-    "type": "fill",
-    "q": "Die Anträge ___ am Montag bearbeitet.",
-    "answers": [
-     "werden"
-    ],
-    "sol_ar": "الفاعل جمع، فنقول werden."
-   },
-   {
-    "id": "5.3",
-    "type": "fill",
-    "q": "Die Gebühr wird bar ___. (bezahlen)",
-    "answers": [
-     "bezahlt"
-    ],
-    "sol_ar": "الأفعال التي تبدأ بـ be لا تأخذ ge."
-   },
-   {
-    "id": "5.4",
-    "type": "choice",
-    "q": "Das Formular muss ___ werden.",
-    "options": [
-     "unterschreiben",
-     "unterschrieben",
-     "untergeschrieben"
-    ],
-    "answer": 1,
-    "sol_ar": "الفعل unterschreiben غير منفصل، فلا نضيف ge."
-   },
-   {
-    "id": "5.5",
-    "type": "choice",
-    "q": "Sehr ___ Herr Schulz,",
-    "options": [
-     "geehrte",
-     "geehrter",
-     "geehrten"
-    ],
-    "answer": 1,
-    "sol_ar": "مع المذكر في التحية تنتهي الصفة بـ er."
-   },
-   {
-    "id": "5.6",
-    "type": "match",
-    "prompt_ar": "صل الكلمة بمعناها",
-    "pairs": [
-     [
-      "das Amt",
-      "الدائرة الحكومية"
-     ],
-     [
-      "die Anmeldung",
-      "التسجيل"
-     ],
-     [
-      "der Ausweis",
-      "بطاقة الهوية"
-     ],
-     [
-      "die Frist",
-      "المهلة"
-     ],
-     [
-      "die Unterschrift",
-      "التوقيع"
-     ]
-    ]
-   },
-   {
-    "id": "5.7",
-    "type": "order",
-    "prompt_ar": "رتّب الكلمات، وابدأ بـ Die",
-    "words": [
-     "Bescheinigung",
-     "Die",
-     "wird",
-     "morgen",
-     "abgeholt"
-    ],
-    "answer": "Die Bescheinigung wird morgen abgeholt.",
-    "sol_ar": "الفعل wird ثانياً، و Partizip II في الآخر."
-   },
-   {
-    "id": "5.8",
-    "type": "write",
-    "prompt_ar": "حوّل إلى المبني للمجهول: Man öffnet das Büro um acht Uhr. ابدأ بـ Das Büro",
-    "answer": "Das Büro wird um acht Uhr geöffnet.",
-    "accept": [
-     "Das Büro wird um acht Uhr geöffnet",
-     "Das Büro wird um 8 Uhr geöffnet."
-    ],
-    "sol_ar": "المفعول das Büro صار فاعلاً، وحُذف man."
-   },
-   {
-    "id": "5.9",
-    "type": "write",
-    "prompt_ar": "حوّل إلى المبني للمجهول: Man muss den Ausweis mitbringen. ابدأ بـ Der Ausweis",
-    "answer": "Der Ausweis muss mitgebracht werden.",
-    "accept": [
-     "Der Ausweis muss mitgebracht werden"
-    ],
-    "sol_ar": "المفعول المنصوب den Ausweis صار مرفوعاً der Ausweis."
-   },
-   {
-    "id": "5.10",
-    "type": "reading",
-    "prompt_ar": "اقرأ الرسالة ثم أجب",
-    "text_de": "Sehr geehrte Frau Ali, Ihr Antrag ist bei uns angekommen. Er wird zurzeit geprüft. Leider fehlt noch eine Kopie von Ihrem Mietvertrag. Bitte schicken Sie uns die Kopie bis zum 15. März. Ohne dieses Dokument kann der Antrag nicht bearbeitet werden. Mit freundlichen Grüßen, T. Becker",
-    "questions": [
-     {
-      "q_ar": "ما وضع الطلب الآن؟",
-      "answer": "يجري فحصه."
-     },
-     {
-      "q_ar": "ما الوثيقة الناقصة؟",
-      "answer": "نسخة من عقد الإيجار."
-     },
-     {
-      "q_ar": "ما آخر موعد لإرسالها؟",
-      "answer": "الخامس عشر من آذار/مارس."
-     }
-    ]
-   },
-   {
-    "id": "5.11",
-    "type": "writing",
-    "prompt_ar": "اكتب رسالة رسمية تطلب فيها موعداً لتسجيل عنوانك الجديد.",
-    "sample": "Sehr geehrte Damen und Herren,\nich bin vor einer Woche umgezogen und möchte meine neue Adresse anmelden. Könnten Sie mir bitte einen Termin geben? Am besten passt mir ein Vormittag. Welche Unterlagen muss ich mitbringen?\nMit freundlichen Grüßen\nSami Khalil",
-    "sol_ar": "ابدأ بالتحية الرسمية، ثم اذكر السبب والطلب، ثم الخاتمة."
-   }
-  ]
- },
- {
-  "unit": 6,
-  "title_ar": "التسوق والمال",
-  "title_de": "Einkaufen und Geld",
-  "intro_ar": "نتعلم كيف نقارن بين الأشياء وكيف نتعامل في المتجر والمصرف.\n\nللمقارنة بين شيئين Komparativ نضيف er إلى الصفة ونستعمل als: Das Brot ist billiger als der Kuchen. وكثير من الصفات القصيرة يأخذ نقطتين: alt تصبح älter، و groß تصبح größer.\n\nللتفضيل المطلق Superlativ نقول: am ... sten بعد الفعل، أو نستعمل أداة التعريف قبل الاسم: der billigste Laden.\n\nوعند التساوي نستعمل so ... wie مع الصفة بلا تغيير: Der Apfel ist so teuer wie die Birne.",
-  "blocks": [
-   {
-    "type": "table",
-    "caption_ar": "المقارنة والتفضيل",
-    "head": [
-     "الصفة",
-     "Komparativ",
-     "Superlativ"
-    ],
-    "rows": [
-     [
-      "billig",
-      "billiger",
-      "am billigsten"
-     ],
-     [
-      "klein",
-      "kleiner",
-      "am kleinsten"
-     ],
-     [
-      "teuer",
-      "teurer",
-      "am teuersten"
-     ],
-     [
-      "groß",
-      "größer",
-      "am größten"
-     ],
-     [
-      "alt",
-      "älter",
-      "am ältesten"
-     ],
-     [
-      "gut",
-      "besser",
-      "am besten"
-     ],
-     [
-      "viel",
-      "mehr",
-      "am meisten"
-     ],
-     [
-      "gern",
-      "lieber",
-      "am liebsten"
-     ],
-     [
-      "hoch",
-      "höher",
-      "am höchsten"
-     ]
-    ]
-   },
-   {
-    "type": "table",
-    "caption_ar": "مفردات المصرف",
-    "head": [
-     "الألمانية",
-     "العربية"
-    ],
-    "rows": [
-     [
-      "das Konto",
-      "الحساب"
-     ],
-     [
-      "ein Konto eröffnen",
-      "يفتح حساباً"
-     ],
-     [
-      "Geld abheben",
-      "يسحب مالاً"
-     ],
-     [
-      "Geld einzahlen",
-      "يودع مالاً"
-     ],
-     [
-      "überweisen",
-      "يحوّل مالاً"
-     ],
-     [
-      "der Geldautomat",
-      "الصراف الآلي"
-     ],
-     [
-      "die EC-Karte",
-      "بطاقة المصرف"
-     ]
-    ]
-   },
-   {
-    "type": "examples",
-    "caption_ar": "أمثلة",
-    "items": [
-     {
-      "de": "Diese Jacke ist wärmer als die andere.",
-      "ar": "هذه السترة أدفأ من الأخرى."
-     },
-     {
-      "de": "Im Supermarkt ist das Gemüse nicht so frisch wie auf dem Markt.",
-      "ar": "الخضار في المتجر ليست طازجة كما في السوق."
-     },
-     {
-      "de": "Welches Handy ist am günstigsten?",
-      "ar": "أي هاتف هو الأرخص؟"
-     },
-     {
-      "de": "Ich möchte ein Konto eröffnen.",
-      "ar": "أريد أن أفتح حساباً."
-     },
-     {
-      "de": "Kann ich mit Karte zahlen?",
-      "ar": "هل يمكنني الدفع بالبطاقة؟"
-     }
-    ]
-   },
-   {
-    "type": "note",
-    "text_ar": "انتبه: نستعمل als مع المقارنة غير المتساوية، و wie مع التساوي. فلا يقال: größer wie، بل: größer als."
-   }
-  ],
-  "exercises": [
-   {
-    "id": "6.1",
-    "type": "fill",
-    "q": "Der Zug ist ___ als der Bus. (schnell)",
-    "answers": [
-     "schneller"
-    ],
-    "sol_ar": "نضيف er للمقارنة."
-   },
-   {
-    "id": "6.2",
-    "type": "fill",
-    "q": "Meine Tasche ist so groß ___ deine.",
-    "answers": [
-     "wie"
-    ],
-    "sol_ar": "التساوي مع so ... wie."
-   },
-   {
-    "id": "6.3",
-    "type": "fill",
-    "q": "Von allen Früchten esse ich Erdbeeren am ___. (gern)",
-    "answers": [
-     "liebsten"
-    ],
-    "sol_ar": "تفضيل gern شاذ: am liebsten."
-   },
-   {
-    "id": "6.4",
-    "type": "choice",
-    "q": "Dieser Laden ist ___ als der andere.",
-    "options": [
-     "teuerer als",
-     "teurer",
-     "am teuersten"
-    ],
-    "answer": 1,
-    "sol_ar": "تسقط e من teuer عند المقارنة: teurer."
-   },
-   {
-    "id": "6.5",
-    "type": "choice",
-    "q": "Das ist der ___ Kühlschrank im Geschäft.",
-    "options": [
-     "größte",
-     "am größten",
-     "größer"
-    ],
-    "answer": 0,
-    "sol_ar": "قبل الاسم نستعمل أداة التعريف مع صيغة التفضيل ونهاية الصفة."
-   },
-   {
-    "id": "6.6",
-    "type": "match",
-    "prompt_ar": "صل الكلمة بمعناها",
-    "pairs": [
-     [
-      "das Angebot",
-      "العرض"
-     ],
-     [
-      "der Rabatt",
-      "الخصم"
-     ],
-     [
-      "die Quittung",
-      "الإيصال"
-     ],
-     [
-      "umtauschen",
-      "يستبدل"
-     ],
-     [
-      "das Bargeld",
-      "النقد"
-     ]
-    ]
-   },
-   {
-    "id": "6.7",
-    "type": "order",
-    "prompt_ar": "رتّب الكلمات، وابدأ بـ Ich",
-    "words": [
-     "möchte",
-     "Ich",
-     "Geld",
-     "von",
-     "meinem",
-     "Konto",
-     "abheben"
-    ],
-    "answer": "Ich möchte Geld von meinem Konto abheben.",
-    "sol_ar": "المصدر abheben في آخر الجملة."
-   },
-   {
-    "id": "6.8",
-    "type": "write",
-    "prompt_ar": "قارن باستعمال alt: Ali ist 30. Omar ist 25. ابدأ بـ Ali",
-    "answer": "Ali ist älter als Omar.",
-    "accept": [
-     "Ali ist älter als Omar"
-    ],
-    "sol_ar": "alt تصبح älter، ونستعمل als."
-   },
-   {
-    "id": "6.9",
-    "type": "write",
-    "prompt_ar": "ترجم: القطار أغلى من الحافلة.",
-    "answer": "Der Zug ist teurer als der Bus.",
-    "accept": [
-     "Der Zug ist teurer als der Bus"
-    ],
-    "sol_ar": "المقارنة بين شيئين تكون بـ als."
-   },
-   {
-    "id": "6.10",
-    "type": "reading",
-    "prompt_ar": "اقرأ النص ثم أجب",
-    "text_de": "Lina braucht ein neues Fahrrad. Im ersten Geschäft kostet ein Rad 450 Euro. Im zweiten Geschäft gibt es ein ähnliches Rad für 390 Euro, aber es ist schwerer. Im Internet findet sie ein gebrauchtes Rad für 180 Euro. Es ist am billigsten, doch die Bremsen sind kaputt. Am Ende kauft Lina das Rad für 390 Euro.",
-    "questions": [
-     {
-      "q_ar": "ما سعر الدراجة في المتجر الأول؟",
-      "answer": "450 يورو."
-     },
-     {
-      "q_ar": "ما عيب الدراجة المستعملة؟",
-      "answer": "مكابحها معطلة."
-     },
-     {
-      "q_ar": "أي دراجة اشترت لينا؟",
-      "answer": "دراجة المتجر الثاني بسعر 390 يورو."
-     }
-    ]
-   },
-   {
-    "id": "6.11",
-    "type": "writing",
-    "prompt_ar": "قارن بين مدينتين تعرفهما في خمس جمل.",
-    "sample": "Berlin ist viel größer als Bonn. In Berlin sind die Mieten höher. Bonn ist nicht so laut wie Berlin. In Berlin gibt es mehr Museen. Am liebsten wohne ich aber in Bonn, weil es dort ruhiger ist.",
-    "sol_ar": "نوّع بين als و so ... wie وصيغة التفضيل."
-   }
-  ]
- },
- {
-  "unit": 7,
-  "title_ar": "الطعام والمطعم",
-  "title_de": "Essen und Restaurant",
-  "intro_ar": "نتعلم في هذه الوحدة كيف نحجز طاولة، ونطلب الطعام، وندفع الحساب بأسلوب مهذب.\n\nقول Ich will ein Wasser يبدو فظاً في المطعم. والأفضل استعمال صيغة التمني Konjunktiv II: Ich hätte gern ein Wasser (أود الحصول على ماء).\n\nنستعمل hätte gern قبل الاسم الذي نطلبه، ونستعمل würde gern مع فعل بصيغة المصدر في آخر الجملة: Ich würde gern bezahlen. أما könnte فنستعمله للطلب المهذب على شكل سؤال: Könnten Sie mir bitte die Karte bringen?\n\nوبما أن المطلوب مفعول به، فهو في حالة النصب: einen Salat, eine Suppe, ein Eis.",
-  "blocks": [
-   {
-    "type": "table",
-    "caption_ar": "صيغ الطلب المهذب",
-    "head": [
-     "الضمير",
-     "haben",
-     "werden",
-     "können"
-    ],
-    "rows": [
-     [
-      "ich",
-      "hätte",
-      "würde",
-      "könnte"
-     ],
-     [
-      "du",
-      "hättest",
-      "würdest",
-      "könntest"
-     ],
-     [
-      "er/sie/es",
-      "hätte",
-      "würde",
-      "könnte"
-     ],
-     [
-      "wir",
-      "hätten",
-      "würden",
-      "könnten"
-     ],
-     [
-      "ihr",
-      "hättet",
-      "würdet",
-      "könntet"
-     ],
-     [
-      "sie/Sie",
-      "hätten",
-      "würden",
-      "könnten"
-     ]
-    ]
-   },
-   {
-    "type": "table",
-    "caption_ar": "مفردات المطعم",
-    "head": [
-     "الألمانية",
-     "العربية"
-    ],
-    "rows": [
-     [
-      "die Speisekarte",
-      "قائمة الطعام"
-     ],
-     [
-      "die Vorspeise",
-      "المقبلات"
-     ],
-     [
-      "die Hauptspeise",
-      "الطبق الرئيسي"
-     ],
-     [
-      "die Nachspeise",
-      "التحلية"
-     ],
-     [
-      "die Rechnung",
-      "الحساب"
-     ],
-     [
-      "das Trinkgeld",
-      "البقشيش"
-     ],
-     [
-      "reservieren",
-      "يحجز"
-     ],
-     [
-      "bestellen",
-      "يطلب"
-     ]
-    ]
-   },
-   {
-    "type": "examples",
-    "caption_ar": "أمثلة",
-    "items": [
-     {
-      "de": "Ich würde gern einen Tisch für vier Personen reservieren.",
-      "ar": "أود أن أحجز طاولة لأربعة أشخاص."
-     },
-     {
-      "de": "Ich hätte gern die Linsensuppe.",
-      "ar": "أود حساء العدس."
-     },
-     {
-      "de": "Könnten Sie uns bitte noch etwas Brot bringen?",
-      "ar": "هل يمكنكم أن تحضروا لنا مزيداً من الخبز من فضلكم؟"
-     },
-     {
-      "de": "Zusammen oder getrennt?",
-      "ar": "الحساب معاً أم كل على حدة؟"
-     },
-     {
-      "de": "Das stimmt so.",
-      "ar": "احتفظ بالباقي."
-     }
-    ]
-   },
-   {
-    "type": "note",
-    "text_ar": "للسؤال عن مكونات الطعام نقول: Ist in der Soße Fleisch? وإذا كنت لا تأكل شيئاً فقل: Ich esse kein Schweinefleisch."
-   }
-  ],
-  "exercises": [
-   {
-    "id": "7.1",
-    "type": "fill",
-    "q": "Ich ___ gern einen Kaffee. (haben، بأسلوب مهذب)",
-    "answers": [
-     "hätte"
-    ],
-    "sol_ar": "صيغة التمني من haben مع ich هي hätte."
-   },
-   {
-    "id": "7.2",
-    "type": "fill",
-    "q": "___ Sie mir bitte das Salz geben? (können)",
-    "answers": [
-     "Könnten"
-    ],
-    "sol_ar": "مع Sie نقول Könnten."
-   },
-   {
-    "id": "7.3",
-    "type": "fill",
-    "q": "Wir würden gern draußen ___. (sitzen)",
-    "answers": [
-     "sitzen"
-    ],
-    "sol_ar": "بعد würden يأتي المصدر في آخر الجملة."
-   },
-   {
-    "id": "7.4",
-    "type": "choice",
-    "q": "Ich hätte gern ___ Salat.",
-    "options": [
-     "ein",
-     "einen",
-     "einem"
-    ],
-    "answer": 1,
-    "sol_ar": "Salat مذكر، والمفعول به منصوب."
-   },
-   {
-    "id": "7.5",
-    "type": "choice",
-    "q": "Die Gäste möchten zahlen. Was sagen sie?",
-    "options": [
-     "Die Rechnung, bitte.",
-     "Die Speisekarte, bitte.",
-     "Guten Appetit."
-    ],
-    "answer": 0,
-    "sol_ar": "Rechnung معناها الحساب."
-   },
-   {
-    "id": "7.6",
-    "type": "match",
-    "prompt_ar": "صل الكلمة بمعناها",
-    "pairs": [
-     [
-      "der Kellner",
-      "النادل"
-     ],
-     [
-      "die Gabel",
-      "الشوكة"
-     ],
-     [
-      "der Löffel",
-      "الملعقة"
-     ],
-     [
-      "das Messer",
-      "السكين"
-     ],
-     [
-      "die Serviette",
-      "منديل المائدة"
-     ]
-    ]
-   },
-   {
-    "id": "7.7",
-    "type": "order",
-    "prompt_ar": "رتّب الكلمات، وابدأ بـ Ich",
-    "words": [
-     "würde",
-     "Ich",
-     "gern",
-     "die",
-     "Fischsuppe",
-     "probieren"
-    ],
-    "answer": "Ich würde gern die Fischsuppe probieren.",
-    "sol_ar": "würde ثانياً، والمصدر probieren في الآخر."
-   },
-   {
-    "id": "7.8",
-    "type": "write",
-    "prompt_ar": "اجعل الطلب مهذباً باستعمال hätte gern: Ich will ein Eis.",
-    "answer": "Ich hätte gern ein Eis.",
-    "accept": [
-     "Ich hätte gern ein Eis",
-     "Ich hätte gerne ein Eis."
-    ],
-    "sol_ar": "Eis محايد، فتبقى الأداة ein في النصب."
-   },
-   {
-    "id": "7.9",
-    "type": "write",
-    "prompt_ar": "ترجم: هل يمكنكم أن تحضروا لنا الحساب من فضلكم؟ استعمل könnten و bringen.",
-    "answer": "Könnten Sie uns bitte die Rechnung bringen?",
-    "accept": [
-     "Könnten Sie uns bitte die Rechnung bringen",
-     "Könnten Sie uns die Rechnung bitte bringen?"
-    ],
-    "sol_ar": "يبدأ السؤال بالفعل könnten، وينتهي بالمصدر."
-   },
-   {
-    "id": "7.10",
-    "type": "reading",
-    "prompt_ar": "اقرأ الحوار ثم أجب",
-    "text_de": "Kellner: Guten Abend, haben Sie reserviert? Frau Kaya: Ja, auf den Namen Kaya, für zwei Personen. Kellner: Was hätten Sie gern? Frau Kaya: Ich hätte gern die Gemüsesuppe und danach den Fisch mit Reis. Herr Kaya: Für mich bitte das Hähnchen und ein großes Wasser. Kellner: Sehr gern.",
-    "questions": [
-     {
-      "q_ar": "كم شخصاً شمل الحجز؟",
-      "answer": "شخصين."
-     },
-     {
-      "q_ar": "ماذا طلبت السيدة كايا؟",
-      "answer": "حساء الخضار ثم السمك مع الأرز."
-     },
-     {
-      "q_ar": "ماذا طلب السيد كايا ليشرب؟",
-      "answer": "كأساً كبيرة من الماء."
-     }
-    ]
-   },
-   {
-    "id": "7.11",
-    "type": "writing",
-    "prompt_ar": "اكتب رسالة قصيرة تحجز فيها طاولة في مطعم.",
-    "sample": "Guten Tag, ich würde gern für Samstagabend einen Tisch reservieren. Wir sind sechs Personen und kommen um 19 Uhr. Wir hätten gern einen Tisch am Fenster. Könnten Sie mir die Reservierung bitte bestätigen? Viele Grüße, Nadia Saleh",
-    "sol_ar": "اذكر اليوم والساعة وعدد الأشخاص، واطلب التأكيد بأسلوب مهذب."
-   }
-  ]
- },
- {
-  "unit": 8,
-  "title_ar": "العائلة والعلاقات",
-  "title_de": "Familie und Beziehungen",
-  "intro_ar": "نتعلم كيف نتحدث عن الأقارب وعلاقاتنا بهم، وكيف نعبّر عن الملكية.\n\nضمائر الملكية هي: mein, dein, sein, ihr, unser, euer, ihr, Ihr. وتأخذ نهايات مثل نهايات أداة النكرة ein. ففي النصب تظهر النهاية en مع المذكر: Ich besuche meinen Onkel. وفي الجر: meinem للمذكر والمحايد، و meiner للمؤنث، و meinen للجمع مع إضافة n إلى الاسم.\n\nأما الإضافة Genitiv فتشبه المضاف إليه في العربية: das Auto meines Vaters (سيارة أبي). يأخذ الاسم المذكر والمحايد s أو es، ولا يتغير المؤنث والجمع.",
-  "blocks": [
-   {
-    "type": "table",
-    "caption_ar": "ضمير الملكية mein في الحالات الأربع",
-    "head": [
-     "الحالة",
-     "مذكر",
-     "مؤنث",
-     "محايد",
-     "جمع"
-    ],
-    "rows": [
-     [
-      "Nominativ",
-      "mein Bruder",
-      "meine Schwester",
-      "mein Kind",
-      "meine Eltern"
-     ],
-     [
-      "Akkusativ",
-      "meinen Bruder",
-      "meine Schwester",
-      "mein Kind",
-      "meine Eltern"
-     ],
-     [
-      "Dativ",
-      "meinem Bruder",
-      "meiner Schwester",
-      "meinem Kind",
-      "meinen Eltern"
-     ],
-     [
-      "Genitiv",
-      "meines Bruders",
-      "meiner Schwester",
-      "meines Kindes",
-      "meiner Eltern"
-     ]
-    ]
-   },
-   {
-    "type": "table",
-    "caption_ar": "مفردات العائلة",
-    "head": [
-     "الألمانية",
-     "العربية"
-    ],
-    "rows": [
-     [
-      "die Geschwister",
-      "الإخوة والأخوات"
-     ],
-     [
-      "der Neffe",
-      "ابن الأخ أو الأخت"
-     ],
-     [
-      "die Nichte",
-      "بنت الأخ أو الأخت"
-     ],
-     [
-      "die Schwiegereltern",
-      "والدا الزوج أو الزوجة"
-     ],
-     [
-      "verheiratet",
-      "متزوج"
-     ],
-     [
-      "ledig",
-      "أعزب"
-     ],
-     [
-      "sich verstehen",
-      "يتفاهم"
-     ]
-    ]
-   },
-   {
-    "type": "examples",
-    "caption_ar": "أمثلة",
-    "items": [
-     {
-      "de": "Ich rufe jeden Freitag meinen Großvater an.",
-      "ar": "أتصل بجدي كل يوم جمعة."
-     },
-     {
-      "de": "Sie hilft ihrer Mutter in der Küche.",
-      "ar": "تساعد أمها في المطبخ."
-     },
-     {
-      "de": "Die Wohnung meiner Tante ist sehr gemütlich.",
-      "ar": "شقة خالتي مريحة جداً."
-     },
-     {
-      "de": "Er versteht sich gut mit seinen Geschwistern.",
-      "ar": "هو على وفاق مع إخوته."
-     }
-    ]
-   },
-   {
-    "type": "note",
-    "text_ar": "الأفعال helfen و danken و gratulieren تأخذ الجر، وكذلك حرف الجر mit. ومع أسماء الأعلام نكتفي بإضافة s بلا فاصلة عليا: Saras Bruder."
-   }
-  ],
-  "exercises": [
-   {
-    "id": "8.1",
-    "type": "fill",
-    "q": "Ich besuche morgen mein___ Onkel.",
-    "answers": [
-     "en"
-    ],
-    "sol_ar": "Onkel مذكر منصوب."
-   },
-   {
-    "id": "8.2",
-    "type": "fill",
-    "q": "Er wohnt noch bei sein___ Eltern.",
-    "answers": [
-     "en"
-    ],
-    "sol_ar": "بعد bei يأتي الجر، ومع الجمع en."
-   },
-   {
-    "id": "8.3",
-    "type": "fill",
-    "q": "Das ist das Fahrrad mein___ Schwester.",
-    "answers": [
-     "er"
-    ],
-    "sol_ar": "إضافة مع اسم مؤنث: meiner."
-   },
-   {
-    "id": "8.4",
-    "type": "choice",
-    "q": "Wir gratulieren ___ Tante zum Geburtstag.",
-    "options": [
-     "unsere",
-     "unserer",
-     "unseren"
-    ],
-    "answer": 1,
-    "sol_ar": "الفعل gratulieren يأخذ الجر، و Tante مؤنثة."
-   },
-   {
-    "id": "8.5",
-    "type": "choice",
-    "q": "Das Büro ___ ist in der Stadtmitte.",
-    "options": [
-     "meinem Vater",
-     "meines Vaters",
-     "meinen Vater"
-    ],
-    "answer": 1,
-    "sol_ar": "الإضافة مع المذكر: meines مع s في آخر الاسم."
-   },
-   {
-    "id": "8.6",
-    "type": "match",
-    "prompt_ar": "صل الكلمة بمعناها",
-    "pairs": [
-     [
-      "die Hochzeit",
-      "حفل الزفاف"
-     ],
-     [
-      "die Verwandten",
-      "الأقارب"
-     ],
-     [
-      "der Enkel",
-      "الحفيد"
-     ],
-     [
-      "die Schwägerin",
-      "أخت الزوج أو زوجة الأخ"
-     ],
-     [
-      "die Freundschaft",
-      "الصداقة"
-     ]
-    ]
-   },
-   {
-    "id": "8.7",
-    "type": "order",
-    "prompt_ar": "رتّب الكلمات، وابدأ بـ Der",
-    "words": [
-     "Bruder",
-     "Der",
-     "meiner",
-     "Mutter",
-     "lebt",
-     "in",
-     "Kanada"
-    ],
-    "answer": "Der Bruder meiner Mutter lebt in Kanada.",
-    "sol_ar": "المضاف إليه meiner Mutter يأتي بعد المضاف مباشرة."
-   },
-   {
-    "id": "8.8",
-    "type": "write",
-    "prompt_ar": "استعمل الإضافة: Mein Freund hat ein Haus. Das Haus ist neu. ابدأ بـ Das Haus",
-    "answer": "Das Haus meines Freundes ist neu.",
-    "accept": [
-     "Das Haus meines Freundes ist neu",
-     "Das Haus meines Freunds ist neu."
-    ],
-    "sol_ar": "Freund مذكر، فنقول meines Freundes."
-   },
-   {
-    "id": "8.9",
-    "type": "write",
-    "prompt_ar": "ترجم: أساعد أخي. استعمل helfen.",
-    "answer": "Ich helfe meinem Bruder.",
-    "accept": [
-     "Ich helfe meinem Bruder"
-    ],
-    "sol_ar": "الفعل helfen يأخذ الجر."
-   },
-   {
-    "id": "8.10",
-    "type": "reading",
-    "prompt_ar": "اقرأ النص ثم أجب",
-    "text_de": "Meine Familie ist ziemlich groß. Ich habe zwei Brüder und eine Schwester. Der Mann meiner Schwester heißt Jonas und kocht sehr gern. Jeden Sonntag essen wir bei meinen Eltern. Meinen ältesten Bruder sehe ich leider selten, weil er in Schweden arbeitet. Aber wir telefonieren oft.",
-    "questions": [
-     {
-      "q_ar": "كم أخاً وأختاً للمتحدث؟",
-      "answer": "أخوان وأخت واحدة."
-     },
-     {
-      "q_ar": "من هو يوناس؟",
-      "answer": "زوج الأخت."
-     },
-     {
-      "q_ar": "لماذا يرى المتحدث أخاه الأكبر نادراً؟",
-      "answer": "لأنه يعمل في السويد."
-     }
-    ]
-   },
-   {
-    "id": "8.11",
-    "type": "writing",
-    "prompt_ar": "صف عائلتك في خمس جمل، واستعمل ضمائر الملكية والإضافة.",
-    "sample": "Ich habe eine kleine Familie. Mein Vater ist Lehrer und meine Mutter arbeitet in einer Apotheke. Der Beruf meiner Mutter ist anstrengend. Am Wochenende besuche ich oft meinen Großvater. Mit meiner Schwester verstehe ich mich sehr gut.",
-    "sol_ar": "حدد الحالة الإعرابية أولاً، ثم اختر نهاية ضمير الملكية."
-   }
-  ]
- },
- {
-  "unit": 9,
-  "title_ar": "المدرسة والتعليم",
-  "title_de": "Schule und Ausbildung",
-  "intro_ar": "نتعلم كيف نتحدث عن الدراسة وكيف نبدي رأينا ونعلله.\n\nالجملة التي تبدأ بـ dass (أنّ) أو weil (لأنّ) جملة جانبية Nebensatz. يُفصل بينها وبين الجملة الرئيسية بفاصلة، ويذهب الفعل المصرَّف فيها إلى آخر الجملة: Ich lerne Deutsch, weil ich hier studieren möchte.\n\nإذا كان فيها فعل ناقص جاء المصرَّف بعد المصدر. وإذا كانت في Perfekt جاء الفعل المساعد بعد Partizip II. أما الفعل المنفصل فيلتصق ببادئته: weil der Kurs heute anfängt.\n\nوإذا بدأنا بالجملة الجانبية بدأت الجملة الرئيسية بعد الفاصلة بالفعل مباشرة.",
-  "blocks": [
-   {
-    "type": "table",
-    "caption_ar": "موقع الفعل في الجملة الجانبية",
-    "head": [
-     "الجملة الرئيسية",
-     "بعد weil"
-    ],
-    "rows": [
-     [
-      "Er ist müde.",
-      "..., weil er müde ist."
-     ],
-     [
-      "Sie muss lernen.",
-      "..., weil sie lernen muss."
-     ],
-     [
-      "Er hat viel gelernt.",
-      "..., weil er viel gelernt hat."
-     ],
-     [
-      "Der Kurs fängt an.",
-      "..., weil der Kurs anfängt."
-     ]
-    ]
-   },
-   {
-    "type": "table",
-    "caption_ar": "نظام التعليم في ألمانيا",
-    "head": [
-     "الألمانية",
-     "العربية"
-    ],
-    "rows": [
-     [
-      "der Kindergarten",
-      "روضة الأطفال"
-     ],
-     [
-      "die Grundschule",
-      "المدرسة الابتدائية"
-     ],
-     [
-      "die Realschule",
-      "المدرسة المتوسطة المهنية التوجه"
-     ],
-     [
-      "das Gymnasium",
-      "المدرسة الثانوية المؤهلة للجامعة"
-     ],
-     [
-      "das Abitur",
-      "الشهادة الثانوية العامة"
-     ],
-     [
-      "die Ausbildung",
-      "التدريب المهني"
-     ],
-     [
-      "das Zeugnis",
-      "الشهادة المدرسية"
-     ],
-     [
-      "die Prüfung bestehen",
-      "ينجح في الامتحان"
-     ]
-    ]
-   },
-   {
-    "type": "examples",
-    "caption_ar": "أمثلة",
-    "items": [
-     {
-      "de": "Ich finde, dass Mathe nicht so schwer ist.",
-      "ar": "أرى أن الرياضيات ليست صعبة جداً."
-     },
-     {
-      "de": "Sie hofft, dass sie die Prüfung besteht.",
-      "ar": "تأمل أن تنجح في الامتحان."
-     },
-     {
-      "de": "Er macht eine Ausbildung, weil er früh Geld verdienen möchte.",
-      "ar": "يلتحق بتدريب مهني لأنه يريد أن يكسب المال مبكراً."
-     },
-     {
-      "de": "Weil ich krank war, habe ich den Unterricht verpasst.",
-      "ar": "لأنني كنت مريضاً فاتني الدرس."
-     }
-    ]
-   },
-   {
-    "type": "note",
-    "text_ar": "الدرجات في المدارس الألمانية من 1 إلى 6، والدرجة 1 هي الأفضل. وتستمر المدرسة الابتدائية أربع سنوات في معظم الولايات."
-   }
-  ],
-  "exercises": [
-   {
-    "id": "9.1",
-    "type": "fill",
-    "q": "Ich glaube, dass der Lehrer heute krank ___. (sein)",
-    "answers": [
-     "ist"
-    ],
-    "sol_ar": "الفعل المصرَّف في آخر جملة dass."
-   },
-   {
-    "id": "9.2",
-    "type": "fill",
-    "q": "Sie ist froh, ___ sie die Prüfung bestanden hat.",
-    "answers": [
-     "dass",
-     "weil"
-    ],
-    "sol_ar": "كلا الرابطين صحيح هنا."
-   },
-   {
-    "id": "9.3",
-    "type": "fill",
-    "q": "Er lernt viel, weil er das Abitur machen ___. (wollen)",
-    "answers": [
-     "will"
-    ],
-    "sol_ar": "الفعل الناقص المصرَّف يأتي بعد المصدر."
-   },
-   {
-    "id": "9.4",
-    "type": "choice",
-    "q": "Ich bleibe zu Hause, ...",
-    "options": [
-     "weil ich muss lernen.",
-     "weil ich lernen muss.",
-     "weil muss ich lernen."
-    ],
-    "answer": 1,
-    "sol_ar": "الترتيب: المصدر ثم الفعل الناقص."
-   },
-   {
-    "id": "9.5",
-    "type": "choice",
-    "q": "Weil der Bus Verspätung hatte, ...",
-    "options": [
-     "ich bin zu spät gekommen.",
-     "bin ich zu spät gekommen.",
-     "ich zu spät gekommen bin."
-    ],
-    "answer": 1,
-    "sol_ar": "بعد الجملة الجانبية يأتي الفعل أولاً."
-   },
-   {
-    "id": "9.6",
-    "type": "match",
-    "prompt_ar": "صل الكلمة بمعناها",
-    "pairs": [
-     [
-      "das Fach",
-      "المادة الدراسية"
-     ],
-     [
-      "die Note",
-      "الدرجة"
-     ],
-     [
-      "die Hausaufgabe",
-      "الواجب المنزلي"
-     ],
-     [
-      "der Stundenplan",
-      "جدول الحصص"
-     ],
-     [
-      "die Pause",
-      "الاستراحة"
-     ]
-    ]
-   },
-   {
-    "id": "9.7",
-    "type": "order",
-    "prompt_ar": "رتّب الكلمات، وابدأ بـ Ich",
-    "words": [
-     "weiß,",
-     "Ich",
-     "dass",
-     "die",
-     "Prüfung",
-     "am",
-     "Montag",
-     "beginnt"
-    ],
-    "answer": "Ich weiß, dass die Prüfung am Montag beginnt.",
-    "sol_ar": "الفعل beginnt في آخر جملة dass."
-   },
-   {
-    "id": "9.8",
-    "type": "write",
-    "prompt_ar": "اربط الجملتين بـ weil: Ali geht in die Bibliothek. Er braucht Ruhe.",
-    "answer": "Ali geht in die Bibliothek, weil er Ruhe braucht.",
-    "accept": [
-     "Ali geht in die Bibliothek, weil er Ruhe braucht",
-     "Weil er Ruhe braucht, geht Ali in die Bibliothek."
-    ],
-    "sol_ar": "الفعل braucht يذهب إلى آخر الجملة."
-   },
-   {
-    "id": "9.9",
-    "type": "write",
-    "prompt_ar": "ابدأ بـ Sie sagt, dass: Der Unterricht fängt um acht Uhr an.",
-    "answer": "Sie sagt, dass der Unterricht um acht Uhr anfängt.",
-    "accept": [
-     "Sie sagt, dass der Unterricht um acht Uhr anfängt",
-     "Sie sagt, dass der Unterricht um 8 Uhr anfängt."
-    ],
-    "sol_ar": "الفعل المنفصل يُكتب متصلاً في آخر الجملة الجانبية."
-   },
-   {
-    "id": "9.10",
-    "type": "reading",
-    "prompt_ar": "اقرأ النص ثم أجب",
-    "text_de": "Yara ist 16 Jahre alt und besucht ein Gymnasium in Köln. Ihr Lieblingsfach ist Biologie, weil sie Tiere sehr interessant findet. Sie sagt, dass Französisch für sie am schwierigsten ist. Deshalb bekommt sie einmal in der Woche Nachhilfe. Nach dem Abitur möchte sie Medizin studieren. Sie weiß, dass sie dafür sehr gute Noten braucht.",
-    "questions": [
-     {
-      "q_ar": "ما المادة المفضلة ليارا ولماذا؟",
-      "answer": "الأحياء، لأنها ترى الحيوانات مثيرة جداً للاهتمام."
-     },
-     {
-      "q_ar": "ما أصعب مادة عندها؟",
-      "answer": "الفرنسية."
-     },
-     {
-      "q_ar": "ماذا تريد أن تدرس بعد الثانوية؟",
-      "answer": "الطب."
-     }
-    ]
-   },
-   {
-    "id": "9.11",
-    "type": "writing",
-    "prompt_ar": "اكتب خمس جمل عن أيام دراستك ورأيك فيها، واستعمل weil مرتين و dass مرة على الأقل.",
-    "sample": "Ich bin gern zur Schule gegangen, weil ich dort viele Freunde hatte. Mein Lieblingsfach war Geschichte. Ich fand, dass unser Lehrer sehr gut erklärt hat. Mathe mochte ich nicht, weil ich oft schlechte Noten hatte. Heute denke ich gern an diese Zeit zurück.",
-    "sol_ar": "تحقق من وجود الفاصلة ومن موقع الفعل في آخر كل جملة جانبية."
-   }
-  ]
- },
- {
-  "unit": 10,
-  "title_ar": "الوقت والمواعيد",
-  "title_de": "Zeit und Termine",
-  "intro_ar": "نتعلم كيف نربط الأحداث بعضها ببعض من حيث الزمن.\n\nنستعمل als لحدث وقع مرة واحدة أو لفترة واحدة في الماضي: Als ich klein war (حين كنت صغيراً). ونستعمل wenn لما يتكرر، أو لما سيقع في الحاضر والمستقبل: Wenn ich Zeit habe, rufe ich an.\n\nأما während فمعناها بينما، و bevor قبل أن، و nachdem بعد أن، و seit منذ أن. وكلها تبدأ جملة جانبية يذهب فعلها المصرَّف إلى الآخر.\n\nومع nachdem يكون حدث الجملة الجانبية أسبق، فإذا كانت الجملة الرئيسية في الماضي جاءت الجانبية في الماضي الأسبق Plusquamperfekt، وهو war أو hatte مع Partizip II.",
-  "blocks": [
-   {
-    "type": "table",
-    "caption_ar": "الروابط الزمنية",
-    "head": [
-     "الرابط",
-     "المعنى",
-     "مثال"
-    ],
-    "rows": [
-     [
-      "als",
-      "حين، مرة في الماضي",
-      "Als er ankam, war es dunkel."
-     ],
-     [
-      "wenn",
-      "كلما، عندما",
-      "Wenn es regnet, bleibe ich zu Hause."
-     ],
-     [
-      "bevor",
-      "قبل أن",
-      "Bevor ich gehe, esse ich etwas."
-     ],
-     [
-      "nachdem",
-      "بعد أن",
-      "Nachdem er gegessen hatte, ging er."
-     ],
-     [
-      "während",
-      "بينما",
-      "Während sie kocht, hört sie Radio."
-     ],
-     [
-      "seit",
-      "منذ أن",
-      "Seit ich hier wohne, fahre ich Rad."
-     ]
-    ]
-   },
-   {
-    "type": "table",
-    "caption_ar": "قراءة الساعة",
-    "head": [
-     "الساعة",
-     "بالألمانية"
-    ],
-    "rows": [
-     [
-      "8:00",
-      "acht Uhr"
-     ],
-     [
-      "8:15",
-      "Viertel nach acht"
-     ],
-     [
-      "8:30",
-      "halb neun"
-     ],
-     [
-      "8:45",
-      "Viertel vor neun"
-     ],
-     [
-      "8:10",
-      "zehn nach acht"
-     ]
-    ]
-   },
-   {
-    "type": "examples",
-    "caption_ar": "أمثلة",
-    "items": [
-     {
-      "de": "Als ich zehn Jahre alt war, sind wir umgezogen.",
-      "ar": "حين كان عمري عشر سنوات انتقلنا."
-     },
-     {
-      "de": "Immer wenn er uns besuchte, brachte er Kuchen mit.",
-      "ar": "كلما زارنا أحضر معه كعكاً."
-     },
-     {
-      "de": "Nachdem wir gefrühstückt hatten, sind wir losgefahren.",
-      "ar": "بعد أن تناولنا الفطور انطلقنا."
-     },
-     {
-      "de": "Können wir den Termin auf Dienstag verschieben?",
-      "ar": "هل يمكننا تأجيل الموعد إلى الثلاثاء؟"
-     }
-    ]
-   },
-   {
-    "type": "note",
-    "text_ar": "انتبه: halb neun تعني الثامنة والنصف لا التاسعة والنصف."
-   }
-  ],
-  "exercises": [
-   {
-    "id": "10.1",
-    "type": "fill",
-    "q": "___ ich gestern nach Hause kam, war niemand da.",
-    "answers": [
-     "Als"
-    ],
-    "sol_ar": "حدث واحد في الماضي."
-   },
-   {
-    "id": "10.2",
-    "type": "fill",
-    "q": "___ ich morgen Zeit habe, helfe ich dir.",
-    "answers": [
-     "Wenn"
-    ],
-    "sol_ar": "الحديث عن المستقبل."
-   },
-   {
-    "id": "10.3",
-    "type": "fill",
-    "q": "Nachdem sie die Arbeit beendet ___, ist sie nach Hause gegangen.",
-    "answers": [
-     "hatte"
-    ],
-    "sol_ar": "الماضي الأسبق مع beenden يكون بـ hatte."
-   },
-   {
-    "id": "10.4",
-    "type": "choice",
-    "q": "Putz dir die Zähne, ___ du ins Bett gehst.",
-    "options": [
-     "bevor",
-     "nachdem",
-     "als"
-    ],
-    "answer": 0,
-    "sol_ar": "المعنى: قبل أن تذهب إلى السرير."
-   },
-   {
-    "id": "10.5",
-    "type": "choice",
-    "q": "Es ist halb drei. Welche Uhrzeit ist das?",
-    "options": [
-     "3:30",
-     "2:30",
-     "2:15"
-    ],
-    "answer": 1,
-    "sol_ar": "halb drei نصف ساعة قبل الثالثة."
-   },
-   {
-    "id": "10.6",
-    "type": "match",
-    "prompt_ar": "صل العبارة بمعناها",
-    "pairs": [
-     [
-      "vorgestern",
-      "أول أمس"
-     ],
-     [
-      "übermorgen",
-      "بعد غد"
-     ],
-     [
-      "pünktlich",
-      "في الموعد تماماً"
-     ],
-     [
-      "absagen",
-      "يلغي"
-     ],
-     [
-      "verschieben",
-      "يؤجل"
-     ]
-    ]
-   },
-   {
-    "id": "10.7",
-    "type": "order",
-    "prompt_ar": "رتّب الكلمات، وابدأ بـ Während",
-    "words": [
-     "ich",
-     "Während",
-     "schläft",
-     "arbeite,",
-     "das",
-     "Baby"
-    ],
-    "answer": "Während ich arbeite, schläft das Baby.",
-    "sol_ar": "بعد الجملة الجانبية يأتي فعل الجملة الرئيسية مباشرة."
-   },
-   {
-    "id": "10.8",
-    "type": "write",
-    "prompt_ar": "اربط بـ seit، وابدأ بـ Seit: Er treibt Sport. Er schläft besser.",
-    "answer": "Seit er Sport treibt, schläft er besser.",
-    "accept": [
-     "Seit er Sport treibt, schläft er besser"
-    ],
-    "sol_ar": "يلتقي الفعلان حول الفاصلة."
-   },
-   {
-    "id": "10.9",
-    "type": "write",
-    "prompt_ar": "ترجم: قبل أن أسافر، أزور أمي.",
-    "answer": "Bevor ich verreise, besuche ich meine Mutter.",
-    "accept": [
-     "Bevor ich verreise, besuche ich meine Mutter",
-     "Bevor ich reise, besuche ich meine Mutter."
-    ],
-    "sol_ar": "الفعل في آخر جملة bevor."
-   },
-   {
-    "id": "10.10",
-    "type": "reading",
-    "prompt_ar": "اقرأ النص ثم أجب",
-    "text_de": "Als Tarek neu in Deutschland war, hat er oft Termine vergessen. Einmal ist er eine Stunde zu spät zum Arzt gekommen. Seit er einen Kalender auf dem Handy benutzt, passiert das nicht mehr. Bevor er schlafen geht, schaut er immer auf seine Termine für den nächsten Tag. Wenn er nicht kommen kann, sagt er rechtzeitig ab.",
-    "questions": [
-     {
-      "q_ar": "ما مشكلة طارق في البداية؟",
-      "answer": "كان ينسى المواعيد كثيراً."
-     },
-     {
-      "q_ar": "ما الذي حلّ المشكلة؟",
-      "answer": "استعمال التقويم في الهاتف."
-     },
-     {
-      "q_ar": "ماذا يفعل إذا لم يستطع الحضور؟",
-      "answer": "يلغي الموعد في وقت مناسب."
-     }
-    ]
-   },
-   {
-    "id": "10.11",
-    "type": "writing",
-    "prompt_ar": "صف صباحك في خمس جمل، واستعمل bevor و nachdem و während.",
-    "sample": "Bevor ich aufstehe, schaue ich auf die Uhr. Nachdem ich geduscht habe, frühstücke ich. Während ich Kaffee trinke, lese ich die Nachrichten. Dann packe ich meine Tasche. Wenn das Wetter schön ist, gehe ich zu Fuß.",
-    "sol_ar": "مع المضارع في الجملة الرئيسية تأتي جملة nachdem في Perfekt."
-   }
-  ]
- },
- {
-  "unit": 11,
-  "title_ar": "المدينة والتنقل",
-  "title_de": "Stadt und Verkehr",
-  "intro_ar": "نتعلم كيف نسأل عن الطريق ونصفه، وكيف نتحدث عن وسائل النقل.\n\nللسؤال نقول: Entschuldigung, wie komme ich zum Bahnhof? وللإجابة نستعمل صيغة الأمر: Gehen Sie geradeaus.\n\nمع وسائل النقل نستعمل mit وبعدها الجر: mit dem Bus, mit der U-Bahn. أما السير على الأقدام فنقول: zu Fuß.\n\nبعض حروف المكان يأتي بعدها الجر دائماً: zu, nach, aus, bei, von, gegenüber. وبعضها يأتي بعده النصب دائماً: durch, um, gegen. أما entlang في معنى «على طول» فيأتي غالباً بعد الاسم المنصوب: die Straße entlang.",
-  "blocks": [
-   {
-    "type": "table",
-    "caption_ar": "عبارات وصف الطريق",
-    "head": [
-     "الألمانية",
-     "العربية"
-    ],
-    "rows": [
-     [
-      "geradeaus",
-      "إلى الأمام مباشرة"
-     ],
-     [
-      "links",
-      "يساراً"
-     ],
-     [
-      "rechts",
-      "يميناً"
-     ],
-     [
-      "abbiegen",
-      "ينعطف"
-     ],
-     [
-      "über die Kreuzung",
-      "عبر التقاطع"
-     ],
-     [
-      "bis zur Ampel",
-      "حتى إشارة المرور"
-     ],
-     [
-      "die erste Straße links",
-      "أول شارع على اليسار"
-     ]
-    ]
-   },
-   {
-    "type": "table",
-    "caption_ar": "حروف المكان وحالاتها",
-    "head": [
-     "مع الجر دائماً",
-     "مع النصب دائماً"
-    ],
-    "rows": [
-     [
-      "zu",
-      "durch"
-     ],
-     [
-      "nach",
-      "um"
-     ],
-     [
-      "aus",
-      "gegen"
-     ],
-     [
-      "von",
-      "entlang (بعد الاسم)"
-     ]
-    ]
-   },
-   {
-    "type": "examples",
-    "caption_ar": "أمثلة",
-    "items": [
-     {
-      "de": "Gehen Sie die Goethestraße entlang.",
-      "ar": "سر على طول شارع غوته."
-     },
-     {
-      "de": "Biegen Sie an der Ampel rechts ab.",
-      "ar": "انعطف يميناً عند الإشارة."
-     },
-     {
-      "de": "Die Post ist gegenüber dem Rathaus.",
-      "ar": "البريد مقابل دار البلدية."
-     },
-     {
-      "de": "Sie müssen am Hauptbahnhof umsteigen.",
-      "ar": "عليك أن تبدّل القطار في المحطة الرئيسية."
-     },
-     {
-      "de": "Wir fahren durch den Tunnel.",
-      "ar": "نمر بالسيارة عبر النفق."
-     }
-    ]
-   },
-   {
-    "type": "note",
-    "text_ar": "الاختصارات: zu dem = zum، و zu der = zur."
-   }
-  ],
-  "exercises": [
-   {
-    "id": "11.1",
-    "type": "fill",
-    "q": "Ich fahre mit ___ U-Bahn zur Arbeit.",
-    "answers": [
-     "der"
-    ],
-    "sol_ar": "بعد mit يأتي الجر، و U-Bahn مؤنثة."
-   },
-   {
-    "id": "11.2",
-    "type": "fill",
-    "q": "Wie komme ich ___ Bahnhof?",
-    "answers": [
-     "zum"
-    ],
-    "sol_ar": "zu dem تصبح zum."
+    "sol_ar": "الفاعل جمع (Augen) فالفعل tun."
    },
    {
     "id": "11.3",
     "type": "fill",
-    "q": "Wir spazieren durch ___ Park. (der)",
+    "q": "Ich habe ___ (حمى)",
     "answers": [
-     "den"
+     "Fieber"
     ],
-    "sol_ar": "بعد durch يأتي النصب."
+    "sol_ar": "Fieber بمعنى حمى: Ich habe Fieber."
    },
    {
     "id": "11.4",
     "type": "choice",
-    "q": "Gehen Sie den Fluss ___.",
+    "q": "اختر الصحيح: Ich möchte einen Termin ___.",
     "options": [
-     "entlang",
-     "gegenüber",
-     "zu"
+     "machen",
+     "nehmen",
+     "geben"
     ],
     "answer": 0,
-    "sol_ar": "المعنى: على طول النهر."
+    "sol_ar": "التعبير الشائع: einen Termin machen."
    },
    {
     "id": "11.5",
     "type": "choice",
-    "q": "Ich gehe ___ Fuß.",
+    "q": "اختر الصحيح: ___ fehlt Ihnen?",
     "options": [
-     "mit",
-     "zu",
-     "bei"
+     "Was",
+     "Wer",
+     "Wie"
     ],
-    "answer": 1,
-    "sol_ar": "العبارة الثابتة zu Fuß."
+    "answer": 0,
+    "sol_ar": "سؤال الطبيب المعتاد: Was fehlt Ihnen?"
    },
    {
     "id": "11.6",
-    "type": "match",
-    "prompt_ar": "صل الكلمة بمعناها",
-    "pairs": [
-     [
-      "die Haltestelle",
-      "الموقف"
-     ],
-     [
-      "der Stau",
-      "الازدحام المروري"
-     ],
-     [
-      "die Kreuzung",
-      "التقاطع"
-     ],
-     [
-      "einsteigen",
-      "يصعد إلى المركبة"
-     ],
-     [
-      "aussteigen",
-      "ينزل من المركبة"
-     ]
-    ]
+    "type": "write",
+    "prompt_ar": "ترجم: عندي صداع منذ ثلاثة أيام.",
+    "answer": "Ich habe seit drei Tagen Kopfschmerzen.",
+    "sol_ar": "seit + داتيف: seit drei Tagen."
    },
    {
     "id": "11.7",
     "type": "order",
-    "prompt_ar": "رتّب الكلمات، وابدأ بـ Nehmen",
+    "prompt_ar": "رتّب الكلمات",
     "words": [
+     "Tabletten",
      "Sie",
+     "dreimal",
      "Nehmen",
-     "die",
-     "zweite",
-     "Straße",
-     "links"
+     "am",
+     "Tag"
     ],
-    "answer": "Nehmen Sie die zweite Straße links.",
-    "sol_ar": "في الأمر مع Sie يأتي الفعل أولاً."
+    "answer": "Nehmen Sie die Tabletten dreimal am Tag.",
+    "sol_ar": "صيغة الأمر مع Sie: الفعل أولاً ثم Sie."
    },
    {
     "id": "11.8",
-    "type": "write",
-    "prompt_ar": "حوّل إلى أمر بصيغة Sie: Sie steigen am Markt aus.",
-    "answer": "Steigen Sie am Markt aus!",
-    "accept": [
-     "Steigen Sie am Markt aus.",
-     "Steigen Sie am Markt aus"
-    ],
-    "sol_ar": "البادئة aus في آخر الجملة."
-   },
-   {
-    "id": "11.9",
-    "type": "write",
-    "prompt_ar": "ترجم: المصرف مقابل المحطة. ابدأ بـ Die Bank",
-    "answer": "Die Bank ist gegenüber dem Bahnhof.",
-    "accept": [
-     "Die Bank ist gegenüber dem Bahnhof",
-     "Die Bank liegt gegenüber dem Bahnhof.",
-     "Die Bank ist gegenüber vom Bahnhof."
-    ],
-    "sol_ar": "بعد gegenüber يأتي الجر."
-   },
-   {
-    "id": "11.10",
     "type": "reading",
-    "prompt_ar": "اقرأ النص ثم أجب",
-    "text_de": "Hallo Mona, so kommst du zu mir: Nimm am Hauptbahnhof die Straßenbahn Nummer 4 und fahr drei Stationen bis zum Stadtpark. Dort steigst du aus. Geh geradeaus durch den Park. Am Ende biegst du links ab. Mein Haus ist das zweite auf der rechten Seite, gegenüber der Bäckerei. Bis bald, Hanna",
+    "prompt_ar": "اقرأ ثم أجب",
+    "text_de": "Herr Omar hat seit zwei Tagen Fieber und Husten. Er ruft in der Praxis an und bekommt einen Termin um neun Uhr. Die Ärztin fragt: „Was fehlt Ihnen?“ Er sagt: „Ich habe Fieber, Husten und mein Hals tut weh.“ Sie untersucht ihn und sagt: „Sie haben eine Erkältung. Bleiben Sie drei Tage im Bett und trinken Sie viel Tee.“",
     "questions": [
      {
-      "q_ar": "أي ترام تأخذ منى؟",
-      "answer": "الترام رقم 4."
+      "q_ar": "ماذا يؤلم السيد عمر؟",
+      "answer": "عنده حمى وسعال وحلقه يؤلمه."
      },
      {
-      "q_ar": "أين تنزل؟",
-      "answer": "عند حديقة المدينة، بعد ثلاث محطات."
+      "q_ar": "ماذا تقول الطبيبة؟",
+      "answer": "عنده زكام، وعليه أن يبقى في السرير ثلاثة أيام ويشرب كثيراً من الشاي."
      },
      {
-      "q_ar": "ماذا يوجد مقابل البيت؟",
-      "answer": "مخبز."
+      "q_ar": "متى حصل على الموعد؟",
+      "answer": "في الساعة التاسعة."
      }
     ]
    },
    {
-    "id": "11.11",
+    "id": "11.9",
     "type": "writing",
-    "prompt_ar": "صف لصديقك الطريق من أقرب محطة إلى بيتك.",
-    "sample": "Steig an der Haltestelle Schillerplatz aus. Geh die Hauptstraße entlang bis zur Ampel. Dort biegst du rechts ab. Dann gehst du an der Apotheke vorbei. Mein Haus ist gleich neben der Schule.",
-    "sol_ar": "رتّب الخطوات، واستعمل صيغة du."
+    "prompt_ar": "اكتب أربع جمل تشكو فيها من مرضك لطبيب.",
+    "sample": "Guten Tag, ich fühle mich seit drei Tagen nicht gut. Ich habe Kopfschmerzen und Fieber. Mein Hals tut weh und ich huste viel. Ich kann nachts nicht schlafen.",
+    "sol_ar": "لاحظ: Ich habe … / Mein … tut weh / ich fühle mich …"
    }
   ]
  },
  {
   "unit": 12,
-  "title_ar": "الرياضة والهوايات",
-  "title_de": "Sport und Freizeit",
-  "intro_ar": "نتحدث في هذه الوحدة عن أوقات الفراغ والنوادي الرياضية.\n\nتأتي seit حرف جر مع الجر: seit einem Jahr (منذ سنة)، وتأتي رابطاً لجملة جانبية: seit ich Fußball spiele. ومع seit يبقى الفعل في المضارع ما دام الحدث مستمراً، بخلاف العربية التي قد تستعمل الماضي.\n\nوتأتي wenn بمعنى كلما أو إذا: Wenn ich frei habe, gehe ich schwimmen.\n\nأما الأفعال المركبة مثل spazieren gehen و Rad fahren و kennenlernen، ففي Perfekt يأتي اسم المفعول من الجزء الثاني في آخر الجملة: Ich bin Rad gefahren.",
+  "title_ar": "حروف الجر المتغيرة: Wechselpräpositionen",
+  "title_de": "Wechselpräpositionen",
+  "intro_ar": "هذه الحروف تأخذ النصب مع الحركة (Wohin? إلى أين؟) والجر مع المكان الثابت (Wo? أين؟):\n\nin, an, auf, unter, über, neben, vor, hinter, zwischen\n\nWohin? + Akkusativ: Ich gehe in die Stadt. (أذهب إلى المدينة)\nWo? + Dativ: Ich bin in der Stadt. (أنا في المدينة)\n\nالاختصارات: in + dem = im، in + das = ins، an + dem = am، an + das = ans، zu + der = zur، zu + dem = zum.",
   "blocks": [
    {
     "type": "table",
-    "caption_ar": "أفعال مركبة في الماضي",
+    "caption_ar": "الفرق بين أين وإلى أين",
     "head": [
-     "المصدر",
-     "Perfekt",
-     "المعنى"
+     "Wohin? (Akkusativ)",
+     "Wo? (Dativ)"
     ],
     "rows": [
      [
-      "spazieren gehen",
-      "ist spazieren gegangen",
-      "يتنزه"
+      "in die Schule",
+      "in der Schule"
      ],
      [
-      "Rad fahren",
-      "ist Rad gefahren",
-      "يركب الدراجة"
+      "auf den Tisch",
+      "auf dem Tisch"
      ],
      [
-      "Ski fahren",
-      "ist Ski gefahren",
-      "يتزلج"
+      "an die Wand",
+      "an der Wand"
      ],
      [
-      "kennenlernen",
-      "hat kennengelernt",
-      "يتعرف على"
+      "unter das Bett",
+      "unter dem Bett"
      ],
      [
-      "teilnehmen",
-      "hat teilgenommen",
-      "يشارك"
+      "vor das Haus",
+      "vor dem Haus"
      ],
      [
-      "fernsehen",
-      "hat ferngesehen",
-      "يشاهد التلفاز"
-     ]
-    ]
-   },
-   {
-    "type": "table",
-    "caption_ar": "مفردات النادي",
-    "head": [
-     "الألمانية",
-     "العربية"
-    ],
-    "rows": [
-     [
-      "der Verein",
-      "النادي، الجمعية"
-     ],
-     [
-      "das Mitglied",
-      "العضو"
-     ],
-     [
-      "der Beitrag",
-      "الاشتراك"
-     ],
-     [
-      "die Mannschaft",
-      "الفريق"
-     ],
-     [
-      "der Trainer",
-      "المدرب"
-     ],
-     [
-      "gewinnen",
-      "يفوز"
-     ],
-     [
-      "verlieren",
-      "يخسر"
+      "hinter den Schrank",
+      "hinter dem Schrank"
      ]
     ]
    },
@@ -2988,493 +2265,385 @@
     "caption_ar": "أمثلة",
     "items": [
      {
-      "de": "Ich spiele seit zwei Jahren in einem Verein.",
-      "ar": "ألعب في نادٍ منذ سنتين."
+      "de": "Ich hänge das Bild an die Wand.",
+      "ar": "أعلّق الصورة على الحائط (حركة)."
      },
      {
-      "de": "Seit sie joggt, fühlt sie sich fitter.",
-      "ar": "منذ أن بدأت الجري تشعر بلياقة أفضل."
+      "de": "Das Bild hängt an der Wand.",
+      "ar": "الصورة معلّقة على الحائط (مكان)."
      },
      {
-      "de": "Wenn die Sonne scheint, fahren wir Rad.",
-      "ar": "إذا أشرقت الشمس ركبنا الدراجات."
+      "de": "Die Katze liegt unter dem Bett.",
+      "ar": "القطة نائمة تحت السرير."
      },
      {
-      "de": "Am Wochenende haben wir an einem Turnier teilgenommen.",
-      "ar": "شاركنا في بطولة في عطلة نهاية الأسبوع."
+      "de": "Wir gehen ins Kino.",
+      "ar": "نذهب إلى السينما."
      }
     ]
    },
    {
     "type": "note",
-    "text_ar": "للتعبير عن الاهتمام نقول: Ich interessiere mich für Fußball. وللتعبير عن التفضيل: Ich spiele lieber Tennis."
+    "text_ar": "أفعال الحركة مثل gehen, fahren, stellen, legen, hängen (بمعنى يعلّق) تأخذ النصب. وأفعال المكان مثل sein, liegen, stehen, sitzen, hängen (بمعنى معلّق) تأخذ الجر."
    }
   ],
   "exercises": [
    {
     "id": "12.1",
     "type": "fill",
-    "q": "Er ist seit ein___ Monat Mitglied im Verein.",
+    "q": "Ich gehe in ___ Schule. (die)",
     "answers": [
-     "em"
+     "die"
     ],
-    "sol_ar": "بعد seit يأتي الجر، و Monat مذكر."
+    "sol_ar": "حركة (Wohin) فتأخذ النصب: in die Schule."
    },
    {
     "id": "12.2",
     "type": "fill",
-    "q": "Gestern sind wir im Wald spazieren ___.",
+    "q": "Ich bin in ___ Schule. (die)",
     "answers": [
-     "gegangen"
+     "der"
     ],
-    "sol_ar": "اسم المفعول من gehen هو gegangen."
+    "sol_ar": "مكان (Wo) فيأخذ الجر: in der Schule."
    },
    {
     "id": "12.3",
-    "type": "fill",
-    "q": "Ich habe im Urlaub nette Leute ___. (kennenlernen)",
-    "answers": [
-     "kennengelernt"
+    "type": "choice",
+    "q": "اختر الصحيح: Die Katze schläft ___ dem Sofa.",
+    "options": [
+     "auf",
+     "in",
+     "an"
     ],
-    "sol_ar": "تقع ge بين الجزأين."
+    "answer": 0,
+    "sol_ar": "فوق الأريكة: auf dem Sofa."
    },
    {
     "id": "12.4",
     "type": "choice",
-    "q": "___ ich Stress habe, gehe ich laufen.",
+    "q": "اختر الصحيح: Ich stelle die Flasche ___ den Tisch.",
     "options": [
-     "Als",
-     "Wenn",
-     "Seit dem"
+     "auf",
+     "auf dem",
+     "an dem"
     ],
-    "answer": 1,
-    "sol_ar": "حدث متكرر، فنستعمل wenn."
+    "answer": 0,
+    "sol_ar": "حركة مع وضع الشيء: auf den Tisch (نصب)."
    },
    {
     "id": "12.5",
-    "type": "choice",
-    "q": "Ich ___ seit drei Jahren Gitarre.",
-    "options": [
-     "spiele",
-     "habe gespielt werden",
-     "spielte"
+    "type": "fill",
+    "q": "Wir gehen ___ Kino. (in + das)",
+    "answers": [
+     "ins"
     ],
-    "answer": 0,
-    "sol_ar": "الحدث مستمر، فنستعمل المضارع."
+    "sol_ar": "in + das = ins."
    },
    {
     "id": "12.6",
+    "type": "write",
+    "prompt_ar": "أجب: Wohin gehst du am Abend? (إلى المطعم)",
+    "answer": "Ich gehe ins Restaurant.",
+    "accept": [
+     "Am Abend gehe ich ins Restaurant."
+    ],
+    "sol_ar": "in + das = ins Restaurant."
+   },
+   {
+    "id": "12.7",
+    "type": "write",
+    "prompt_ar": "أعد الكتابة بحيث يكون مكاناً ثابتاً: Ich lege das Buch auf den Tisch.",
+    "answer": "Das Buch liegt auf dem Tisch.",
+    "sol_ar": "من الحركة (legen + نصب) إلى المكان (liegen + جر)."
+   },
+   {
+    "id": "12.8",
     "type": "match",
-    "prompt_ar": "صل الكلمة بمعناها",
+    "prompt_ar": "صل الحرف بمعناه",
     "pairs": [
      [
-      "wandern",
-      "يسير مسافات في الطبيعة"
+      "unter",
+      "تحت"
      ],
      [
-      "malen",
-      "يرسم"
+      "über",
+      "فوق (بلا لمس)"
      ],
      [
-      "klettern",
-      "يتسلق"
+      "neben",
+      "بجانب"
      ],
      [
-      "sammeln",
-      "يجمع"
+      "zwischen",
+      "بين"
      ],
      [
-      "basteln",
-      "يصنع أشياء يدوية"
+      "hinter",
+      "خلف"
+     ],
+     [
+      "vor",
+      "أمام"
      ]
     ]
    },
    {
-    "id": "12.7",
-    "type": "order",
-    "prompt_ar": "رتّب الكلمات، وابدأ بـ Unsere",
-    "words": [
-     "Mannschaft",
-     "Unsere",
-     "hat",
-     "gestern",
-     "das",
-     "Spiel",
-     "gewonnen"
-    ],
-    "answer": "Unsere Mannschaft hat gestern das Spiel gewonnen.",
-    "sol_ar": "الفعل المساعد ثانياً و Partizip II في الآخر."
-   },
-   {
-    "id": "12.8",
-    "type": "write",
-    "prompt_ar": "حوّل إلى Perfekt: Wir fahren Rad.",
-    "answer": "Wir sind Rad gefahren.",
-    "accept": [
-     "Wir sind Rad gefahren"
-    ],
-    "sol_ar": "الفعل Rad fahren يأخذ sein."
-   },
-   {
     "id": "12.9",
-    "type": "write",
-    "prompt_ar": "ترجم: أتعلم السباحة منذ شهرين. ابدأ بـ Ich lerne",
-    "answer": "Ich lerne seit zwei Monaten schwimmen.",
-    "accept": [
-     "Ich lerne seit zwei Monaten schwimmen"
-    ],
-    "sol_ar": "الجمع بعد seit في حالة الجر: Monaten."
-   },
-   {
-    "id": "12.10",
     "type": "reading",
-    "prompt_ar": "اقرأ النص ثم أجب",
-    "text_de": "Bilal wohnt seit einem Jahr in Bremen. Am Anfang hatte er wenige Freunde. Dann ist er Mitglied in einem Fußballverein geworden. Zweimal in der Woche trainiert er mit seiner Mannschaft. Der Beitrag kostet zwölf Euro im Monat. Seit er dort spielt, hat er viele Leute kennengelernt und spricht besser Deutsch.",
+    "prompt_ar": "اقرأ ثم أجب",
+    "text_de": "In Alis Zimmer steht ein Schreibtisch vor dem Fenster. Über dem Tisch hängt eine Lampe, und neben dem Bett steht ein kleiner Schrank. Die Bücher liegen auf dem Regal. Alis Tasche steht unter dem Schreibtisch. Am Abend legt er seine Uhr auf den Nachttisch.",
     "questions": [
      {
-      "q_ar": "منذ متى يسكن بلال في بريمن؟",
-      "answer": "منذ سنة."
+      "q_ar": "أين المكتب؟",
+      "answer": "أمام النافذة."
      },
      {
-      "q_ar": "كم مرة يتدرب في الأسبوع؟",
-      "answer": "مرتين."
+      "q_ar": "ماذا يوجد فوق المكتب؟",
+      "answer": "مصباح."
      },
      {
-      "q_ar": "ما الفائدة التي حصل عليها من النادي؟",
-      "answer": "تعرف على أناس كثيرين وتحسنت لغته الألمانية."
+      "q_ar": "أين حقيبته؟",
+      "answer": "تحت المكتب."
      }
     ]
    },
    {
-    "id": "12.11",
+    "id": "12.10",
     "type": "writing",
-    "prompt_ar": "اكتب خمس جمل عن هوايتك، واستعمل seit و wenn.",
-    "sample": "Mein Hobby ist Fotografieren. Ich fotografiere seit vier Jahren. Wenn ich frei habe, gehe ich mit der Kamera durch die Stadt. Letzten Monat habe ich an einem Wettbewerb teilgenommen. Seit ich dieses Hobby habe, sehe ich viele Dinge anders.",
-    "sol_ar": "استعمل المضارع مع الحدث المستمر، و Perfekt مع الحدث المنتهي."
+    "prompt_ar": "اكتب خمس جمل تصف فيها غرفتك، واستعمل حرفَي جر متغيرين على الأقل.",
+    "sample": "In meinem Zimmer steht ein Bett an der Wand. Über dem Bett hängt ein Bild. Mein Schreibtisch steht vor dem Fenster. Die Bücher liegen auf dem Regal. Meine Tasche steht neben dem Schrank.",
+    "sol_ar": "لاحظ: an der Wand، über dem Bett (جر) و auf das Regal (نصب) عند الحركة."
    }
   ]
  },
  {
   "unit": 13,
-  "title_ar": "الإعلام والتقنية",
-  "title_de": "Medien und Technik",
-  "intro_ar": "نتعلم في هذه الوحدة الجملة النسبية، وهي التي تصف اسماً وتقابل في العربية جملة «الذي» و«التي».\n\nيأخذ الاسم الموصول جنسه وعدده من الاسم الموصوف، أما حالته الإعرابية فمن وظيفته داخل الجملة النسبية. فإذا كان فاعلاً جاء مرفوعاً، وإذا كان مفعولاً به جاء منصوباً.\n\nالجملة النسبية جملة جانبية، فيذهب فعلها المصرَّف إلى آخرها، وتُحصر بين فاصلتين إذا جاءت في وسط الجملة: Der Mann, der dort sitzt, ist mein Lehrer.",
+  "title_ar": "كتابة الإيميل",
+  "title_de": "Eine E-Mail schreiben",
+  "intro_ar": "الإيميل في الألمانية له شكل ثابت: تحية، سبب الكتابة، الطلب أو الخبر، خاتمة، تحية نهائية، ثم الاسم.\n\nالتحية الرسمية: Sehr geehrte Damen und Herren / Sehr geehrte Frau Weber / Sehr geehrter Herr Schulz.\nالتحية الشخصية: Liebe Sara / Lieber Omar.\nالخاتمة الرسمية: Mit freundlichen Grüßen. الشخصية: Viele Grüße / Liebe Grüße.",
   "blocks": [
    {
     "type": "table",
-    "caption_ar": "الأسماء الموصولة",
-    "head": [
-     "الحالة",
-     "مذكر",
-     "مؤنث",
-     "محايد",
-     "جمع"
-    ],
-    "rows": [
-     [
-      "Nominativ",
-      "der",
-      "die",
-      "das",
-      "die"
-     ],
-     [
-      "Akkusativ",
-      "den",
-      "die",
-      "das",
-      "die"
-     ],
-     [
-      "Dativ",
-      "dem",
-      "der",
-      "dem",
-      "denen"
-     ]
-    ]
-   },
-   {
-    "type": "table",
-    "caption_ar": "مفردات التقنية",
+    "caption_ar": "عبارات جاهزة للإيميل",
     "head": [
      "الألمانية",
      "العربية"
     ],
     "rows": [
      [
-      "der Bildschirm",
-      "الشاشة"
+      "Sehr geehrte Damen und Herren,",
+      "السادة المحترمون،"
      ],
      [
-      "die Tastatur",
-      "لوحة المفاتيح"
+      "ich schreibe Ihnen wegen …",
+      "أكتب إليكم بخصوص…"
      ],
      [
-      "das Passwort",
-      "كلمة المرور"
+      "ich möchte mich für … bedanken",
+      "أريد أن أشكركم على…"
      ],
      [
-      "die Datei",
-      "الملف"
+      "Könnten Sie mir bitte … ?",
+      "هل يمكنكم أن…؟"
      ],
      [
-      "herunterladen",
-      "ينزّل"
+      "Ich freue mich auf Ihre Antwort.",
+      "أنتظر ردكم بفارغ الصبر."
      ],
      [
-      "speichern",
-      "يحفظ"
+      "Mit freundlichen Grüßen",
+      "مع تحياتي"
      ],
      [
-      "löschen",
-      "يحذف"
-     ],
-     [
-      "der Akku",
-      "البطارية"
+      "Viele Grüße",
+      "تحياتي"
      ]
     ]
    },
    {
     "type": "examples",
-    "caption_ar": "أمثلة",
+    "caption_ar": "نموذج",
     "items": [
      {
-      "de": "Das ist die App, die ich jeden Tag benutze.",
-      "ar": "هذا هو التطبيق الذي أستعمله كل يوم."
+      "de": "Sehr geehrte Frau Weber,",
+      "ar": "عزيزتي السيدة فيبر، (رسمي)"
      },
      {
-      "de": "Der Computer, den ich gekauft habe, ist sehr schnell.",
-      "ar": "الحاسوب الذي اشتريته سريع جداً."
+      "de": "ich kann morgen leider nicht zur Arbeit kommen, weil ich krank bin.",
+      "ar": "لا أستطيع الحضور غداً للأسف لأنني مريض."
      },
      {
-      "de": "Die Freunde, denen ich schreibe, wohnen in Jordanien.",
-      "ar": "الأصدقاء الذين أكتب إليهم يسكنون في الأردن."
-     },
-     {
-      "de": "Ich suche ein Handy, das eine gute Kamera hat.",
-      "ar": "أبحث عن هاتف فيه آلة تصوير جيدة."
+      "de": "Mit freundlichen Grüßen, Omar Nasser",
+      "ar": "مع تحياتي، عمر ناصر"
      }
     ]
    },
    {
     "type": "note",
-    "text_ar": "كلمة die App مؤنثة في الألمانية، مع أن «التطبيق» مذكر في العربية. فالعبرة بجنس الكلمة الألمانية."
+    "text_ar": "بعد التحية نبدأ بسطر جديد ونكتب بحرف صغير (ich, wir…)، لأن التحية ليست نهاية الجملة. والخاتمة Mit freundlichen Grüßen بدون نقطة."
    }
   ],
   "exercises": [
    {
     "id": "13.1",
-    "type": "fill",
-    "q": "Der Techniker, ___ mein Internet repariert, ist sehr nett.",
-    "answers": [
-     "der"
+    "type": "choice",
+    "q": "ما التحية الصحيحة لإيميل رسمي إلى شركة؟",
+    "options": [
+     "Hallo Leute,",
+     "Sehr geehrte Damen und Herren,",
+     "Liebe Firma,"
     ],
-    "sol_ar": "مذكر، وهو فاعل في الجملة النسبية."
+    "answer": 1,
+    "sol_ar": "التحية الرسمية للشركات: Sehr geehrte Damen und Herren."
    },
    {
     "id": "13.2",
-    "type": "fill",
-    "q": "Das Gerät, ___ auf dem Tisch steht, ist ein Drucker.",
-    "answers": [
-     "das",
-     "welches"
+    "type": "choice",
+    "q": "ما الخاتمة الصحيحة لإيميل رسمي؟",
+    "options": [
+     "Tschüss",
+     "Mit freundlichen Grüßen",
+     "Bis bald"
     ],
-    "sol_ar": "محايد مرفوع."
+    "answer": 1,
+    "sol_ar": "الخاتمة الرسمية: Mit freundlichen Grüßen."
    },
    {
     "id": "13.3",
     "type": "fill",
-    "q": "Der Film, ___ wir gestern gesehen haben, war spannend.",
+    "q": "Sehr ___ Frau Klein, (geehrte)",
     "answers": [
-     "den",
-     "welchen"
+     "geehrte"
     ],
-    "sol_ar": "مذكر، وهو مفعول به."
+    "sol_ar": "مع Frau نستعمل geehrte."
    },
    {
     "id": "13.4",
-    "type": "choice",
-    "q": "Die Kollegin, ___ ich helfe, hat ein neues Tablet.",
-    "options": [
-     "die",
-     "der",
-     "den"
+    "type": "fill",
+    "q": "Sehr ___ Herr Bauer, (geehrter)",
+    "answers": [
+     "geehrter"
     ],
-    "answer": 1,
-    "sol_ar": "الفعل helfen يأخذ الجر، و Kollegin مؤنثة."
+    "sol_ar": "مع Herr نستعمل geehrter."
    },
    {
     "id": "13.5",
-    "type": "choice",
-    "q": "Die E-Mails, die du geschickt ___, sind angekommen.",
-    "options": [
-     "hast",
-     "hat",
-     "haben"
+    "type": "order",
+    "prompt_ar": "رتّب جملة الطلب",
+    "words": [
+     "mir",
+     "Könnten",
+     "einen",
+     "Sie",
+     "Termin",
+     "geben"
     ],
-    "answer": 0,
-    "sol_ar": "الفاعل في الجملة النسبية du."
+    "answer": "Könnten Sie mir einen Termin geben?",
+    "sol_ar": "Könnten في البداية، ثم Sie، ثم mir، ثم المفعول."
    },
    {
     "id": "13.6",
+    "type": "write",
+    "prompt_ar": "اكتب سطراً واحداً تعتذر فيه عن عدم الحضور بسبب المرض.",
+    "answer": "Ich kann leider nicht kommen, weil ich krank bin.",
+    "accept": [
+     "Leider kann ich nicht kommen, weil ich krank bin."
+    ],
+    "sol_ar": "weil + الفعل في النهاية."
+   },
+   {
+    "id": "13.7",
+    "type": "write",
+    "prompt_ar": "اكتب إيميلاً رسمياً قصيراً (٤ أسطر) تطلب فيه موعداً.",
+    "answer": "Sehr geehrte Damen und Herren,\nich möchte einen Termin machen. Könnten Sie mir bitte einen Termin am Vormittag geben?\nMit freundlichen Grüßen\nAli Hassan",
+    "sol_ar": "تحية رسمية + طلب + خاتمة رسمية."
+   },
+   {
+    "id": "13.8",
     "type": "match",
-    "prompt_ar": "صل الكلمة بمعناها",
+    "prompt_ar": "صل العبارة بمعناها",
     "pairs": [
      [
-      "die Nachricht",
-      "الرسالة أو الخبر"
+      "ich schreibe Ihnen wegen …",
+      "أكتب إليكم بخصوص…"
      ],
      [
-      "die Sendung",
-      "البرنامج المبثوث"
+      "Vielen Dank im Voraus.",
+      "شكراً مسبقاً."
      ],
      [
-      "die Zeitung",
-      "الصحيفة"
+      "Ich freue mich auf Ihre Antwort.",
+      "أنتظر ردكم."
      ],
      [
-      "der Drucker",
-      "الطابعة"
-     ],
-     [
-      "das Netz",
-      "الشبكة"
+      "Mit freundlichen Grüßen",
+      "مع تحياتي"
      ]
     ]
    },
    {
-    "id": "13.7",
-    "type": "order",
-    "prompt_ar": "رتّب الكلمات، وابدأ بـ Ich",
-    "words": [
-     "habe",
-     "Ich",
-     "ein",
-     "Passwort,",
-     "das",
-     "sehr",
-     "lang",
-     "ist"
-    ],
-    "answer": "Ich habe ein Passwort, das sehr lang ist.",
-    "sol_ar": "الفعل ist في آخر الجملة النسبية."
-   },
-   {
-    "id": "13.8",
-    "type": "write",
-    "prompt_ar": "اربط بجملة نسبية: Das ist mein Handy. Ich habe es verloren.",
-    "answer": "Das ist mein Handy, das ich verloren habe.",
-    "accept": [
-     "Das ist mein Handy, das ich verloren habe"
-    ],
-    "sol_ar": "الضمير es صار الاسم الموصول das."
-   },
-   {
     "id": "13.9",
-    "type": "write",
-    "prompt_ar": "ترجم: المرأة التي تعمل هنا هي أختي. ابدأ بـ Die Frau",
-    "answer": "Die Frau, die hier arbeitet, ist meine Schwester.",
-    "accept": [
-     "Die Frau, die hier arbeitet, ist meine Schwester"
-    ],
-    "sol_ar": "الجملة النسبية بين فاصلتين."
-   },
-   {
-    "id": "13.10",
     "type": "reading",
-    "prompt_ar": "اقرأ النص ثم أجب",
-    "text_de": "Rana benutzt ihr Smartphone für fast alles. Es gibt eine App, die ihr jeden Morgen zehn neue Wörter zeigt. Die Nachrichten, die sie liest, sind in einfachem Deutsch. Am Abend schaltet sie das Handy aus, weil sie sonst schlecht schläft. Ihr Bruder, der Informatik studiert, hilft ihr bei Problemen mit dem Computer.",
+    "prompt_ar": "اقرأ ثم أجب",
+    "text_de": "Sehr geehrte Frau Sommer, ich schreibe Ihnen wegen meines Kurses. Leider kann ich am Montag nicht kommen, weil ich zum Arzt muss. Könnten Sie mir bitte sagen, was ich nachholen soll? Vielen Dank im Voraus. Mit freundlichen Grüßen, Nadia Saleh",
     "questions": [
      {
-      "q_ar": "ماذا تعرض التطبيقة على رنا؟",
-      "answer": "عشر كلمات جديدة كل صباح."
+      "q_ar": "لماذا كتبت نادية؟",
+      "answer": "بخصوص دورة لها."
      },
      {
-      "q_ar": "لماذا تطفئ هاتفها مساءً؟",
-      "answer": "لأنها تنام نوماً سيئاً إن لم تفعل."
+      "q_ar": "لماذا لا تستطيع الحضور يوم الاثنين؟",
+      "answer": "لأنها يجب أن تذهب إلى الطبيب."
      },
      {
-      "q_ar": "من يساعدها في مشكلات الحاسوب؟",
-      "answer": "أخوها الذي يدرس المعلوماتية."
+      "q_ar": "ماذا تطلب؟",
+      "answer": "أن يخبروها بما يجب أن تعوّضه."
      }
     ]
    },
    {
-    "id": "13.11",
+    "id": "13.10",
     "type": "writing",
-    "prompt_ar": "صف جهازاً أو تطبيقاً تستعمله، واستعمل جملتين نسبيتين على الأقل.",
-    "sample": "Ich habe einen Laptop, den ich sehr mag. Er ist ein Gerät, das ich jeden Tag brauche. Die Programme, die ich benutze, sind einfach. Der Bildschirm ist groß und hell. Nur der Akku, der schon alt ist, macht manchmal Probleme.",
-    "sol_ar": "حدد جنس الاسم ثم وظيفة الموصول في جملته."
+    "prompt_ar": "اكتب إيميلاً شخصياً لصديق تدعوه فيه إلى العشاء.",
+    "sample": "Liebe Sara,\nwie geht es dir? Ich möchte dich am Samstag zum Essen einladen. Ich koche Reis mit Hähnchen. Kommst du um sieben Uhr?\nViele Grüße\nLina",
+    "sol_ar": "التحية الشخصية Liebe + الاسم، والخاتمة Viele Grüße."
    }
   ]
  },
  {
   "unit": 14,
-  "title_ar": "الطقس والفصول",
-  "title_de": "Wetter und Jahreszeiten",
-  "intro_ar": "نتعلم كيف نصف الطقس ونضع الشروط.\n\nجملة الشرط تبدأ بـ wenn، ويذهب فعلها المصرَّف إلى الآخر. وإذا تقدمت على الجملة الرئيسية بدأت الرئيسية بالفعل، ويمكن أن نضيف dann: Wenn es regnet, (dann) bleiben wir zu Hause.\n\nكثير من أفعال الطقس فاعلها es: es regnet, es schneit.\n\nوللحديث عن طقس مضى نقول: Es war kalt (كان الجو بارداً)، و Es hat geregnet (أمطرت).",
+  "title_ar": "النفي: kein و nicht",
+  "title_de": "kein und nicht",
+  "intro_ar": "ننفي بالألمانية بطريقتين:\n\nkein قبل الأسماء النكرة: Ich habe kein Auto. / Ich habe keine Zeit. / Ich habe keine Kinder.\n\nnicht لبقية الحالات: مع الأفعال، والصفات، والأسماء المعرفة، والظروف: Ich arbeite nicht. / Das Auto ist nicht neu. / Ich kenne den Mann nicht.\n\nkein يتصرّف مثل ein: kein, keine, kein، والجمع keine. وفي النصب: keinen (مذكر).",
   "blocks": [
    {
     "type": "table",
-    "caption_ar": "الفصول",
+    "caption_ar": "تصريف kein",
     "head": [
-     "الألمانية",
-     "العربية"
+     "الجنس",
+     "Nominativ",
+     "Akkusativ"
     ],
     "rows": [
      [
-      "der Frühling",
-      "الربيع"
+      "مذكر",
+      "kein",
+      "keinen"
      ],
      [
-      "der Sommer",
-      "الصيف"
+      "مؤنث",
+      "keine",
+      "keine"
      ],
      [
-      "der Herbst",
-      "الخريف"
+      "محايد",
+      "kein",
+      "kein"
      ],
      [
-      "der Winter",
-      "الشتاء"
-     ]
-    ]
-   },
-   {
-    "type": "table",
-    "caption_ar": "وصف الطقس",
-    "head": [
-     "الحاضر",
-     "الماضي",
-     "المعنى"
-    ],
-    "rows": [
-     [
-      "Es ist sonnig.",
-      "Es war sonnig.",
-      "مشمس"
-     ],
-     [
-      "Es ist bewölkt.",
-      "Es war bewölkt.",
-      "غائم"
-     ],
-     [
-      "Es regnet.",
-      "Es hat geregnet.",
-      "ممطر"
-     ],
-     [
-      "Es schneit.",
-      "Es hat geschneit.",
-      "مثلج"
-     ],
-     [
-      "Es gibt ein Gewitter.",
-      "Es gab ein Gewitter.",
-      "عاصفة رعدية"
+      "جمع",
+      "keine",
+      "keine"
      ]
     ]
    },
@@ -3483,537 +2652,362 @@
     "caption_ar": "أمثلة",
     "items": [
      {
-      "de": "Wenn es morgen warm ist, gehen wir an den See.",
-      "ar": "إذا كان الجو دافئاً غداً ذهبنا إلى البحيرة."
+      "de": "Ich habe kein Geld.",
+      "ar": "ليس عندي نقود."
      },
      {
-      "de": "Nimm einen Schirm mit, wenn du rausgehst.",
-      "ar": "خذ مظلة معك إذا خرجت."
+      "de": "Ich habe keine Zeit.",
+      "ar": "ليس عندي وقت."
      },
      {
-      "de": "Im Winter wird es früh dunkel.",
-      "ar": "في الشتاء يحل الظلام مبكراً."
+      "de": "Ich trinke nicht gern Kaffee.",
+      "ar": "لا أحب شرب القهوة."
      },
      {
-      "de": "Gestern waren es minus fünf Grad.",
-      "ar": "كانت درجة الحرارة أمس خمساً تحت الصفر."
+      "de": "Das ist nicht mein Buch.",
+      "ar": "هذا ليس كتابي."
+     },
+     {
+      "de": "Ich verstehe das nicht.",
+      "ar": "لا أفهم ذلك."
      }
     ]
    },
    {
     "type": "note",
-    "text_ar": "مع الفصول والشهور وأجزاء اليوم نستعمل im و am: im Sommer, im Mai, am Abend. ونقول: in der Nacht."
+    "text_ar": "لا نستعمل kein مع الأفعال أو الصفات. ولا نستعمل nicht مع الأسماء النكرة المفردة (نستعمل kein)."
    }
   ],
   "exercises": [
    {
     "id": "14.1",
     "type": "fill",
-    "q": "___ Herbst fallen die Blätter.",
+    "q": "Ich habe ___ Zeit. (kein)",
     "answers": [
-     "Im"
+     "keine"
     ],
-    "sol_ar": "مع الفصول نستعمل im."
+    "sol_ar": "Zeit مؤنث: keine Zeit."
    },
    {
     "id": "14.2",
     "type": "fill",
-    "q": "Wenn es kalt ___, ziehe ich einen Mantel an. (sein)",
+    "q": "Ich habe ___ Auto. (kein)",
     "answers": [
-     "ist"
+     "kein"
     ],
-    "sol_ar": "الفعل في آخر جملة wenn."
+    "sol_ar": "Auto محايد: kein Auto."
    },
    {
     "id": "14.3",
-    "type": "fill",
-    "q": "Gestern hat es den ganzen Tag ___. (regnen)",
-    "answers": [
-     "geregnet"
+    "type": "choice",
+    "q": "اختر الصحيح: Ich trinke ___ Kaffee.",
+    "options": [
+     "nicht",
+     "keinen",
+     "kein"
     ],
-    "sol_ar": "اسم المفعول من regnen هو geregnet."
+    "answer": 1,
+    "sol_ar": "Kaffee مذكر في النصب: keinen Kaffee."
    },
    {
     "id": "14.4",
     "type": "choice",
-    "q": "Wenn die Sonne scheint, ...",
+    "q": "اختر الصحيح: Das Wetter ist ___ schön.",
     "options": [
-     "wir gehen spazieren.",
-     "gehen wir spazieren.",
-     "wir spazieren gehen."
+     "kein",
+     "nicht",
+     "keine"
     ],
     "answer": 1,
-    "sol_ar": "بعد جملة الشرط يأتي الفعل أولاً."
+    "sol_ar": "الصفات تُنفى بـ nicht."
    },
    {
     "id": "14.5",
     "type": "choice",
-    "q": "Letzte Woche ___ es sehr windig.",
+    "q": "اختر الصحيح: Ich kenne ___ Mann da.",
     "options": [
-     "ist gewesen sein",
-     "war",
-     "wäre gewesen"
+     "nicht den",
+     "den nicht",
+     "kein"
     ],
-    "answer": 1,
-    "sol_ar": "الماضي البسيط من sein هو war."
+    "answer": 0,
+    "sol_ar": "الاسم معرف (den Mann) فننفي بـ nicht، و nicht يأتي قبل الاسم المعرّف: nicht den Mann."
    },
    {
     "id": "14.6",
-    "type": "match",
-    "prompt_ar": "صل الكلمة بمعناها",
-    "pairs": [
-     [
-      "der Nebel",
-      "الضباب"
-     ],
-     [
-      "der Sturm",
-      "العاصفة"
-     ],
-     [
-      "das Eis",
-      "الجليد"
-     ],
-     [
-      "die Hitze",
-      "الحر الشديد"
-     ],
-     [
-      "der Regenbogen",
-      "قوس قزح"
-     ]
-    ]
+    "type": "write",
+    "prompt_ar": "انفِ الجملة: Ich habe ein Handy.",
+    "answer": "Ich habe kein Handy.",
+    "sol_ar": "اسم نكرة مفرد → kein."
    },
    {
     "id": "14.7",
-    "type": "order",
-    "prompt_ar": "رتّب الكلمات، وابدأ بـ Wenn",
-    "words": [
-     "es",
-     "Wenn",
-     "schneit,",
-     "die",
-     "bauen",
-     "Kinder",
-     "einen",
-     "Schneemann"
-    ],
-    "answer": "Wenn es schneit, bauen die Kinder einen Schneemann.",
-    "sol_ar": "الفعلان schneit و bauen يلتقيان حول الفاصلة."
+    "type": "write",
+    "prompt_ar": "انفِ الجملة: Ich arbeite heute.",
+    "answer": "Ich arbeite heute nicht.",
+    "sol_ar": "نفي الفعل بـ nicht، وتوضع عادة في نهاية الجملة."
    },
    {
     "id": "14.8",
-    "type": "write",
-    "prompt_ar": "اربط بـ wenn، وابدأ بـ Wenn: Ich habe Urlaub. Ich fliege in den Süden.",
-    "answer": "Wenn ich Urlaub habe, fliege ich in den Süden.",
-    "accept": [
-     "Wenn ich Urlaub habe, fliege ich in den Süden",
-     "Wenn ich Urlaub habe, dann fliege ich in den Süden."
+    "type": "order",
+    "prompt_ar": "رتّب الكلمات",
+    "words": [
+     "keine",
+     "Ich",
+     "mehr",
+     "habe",
+     "Lust"
     ],
-    "sol_ar": "الفعل habe في آخر جملة الشرط."
+    "answer": "Ich habe keine Lust mehr.",
+    "sol_ar": "Lust مؤنث: keine Lust."
    },
    {
     "id": "14.9",
-    "type": "write",
-    "prompt_ar": "ترجم: كان الجو أمس بارداً وأثلجت. ابدأ بـ Gestern",
-    "answer": "Gestern war es kalt und es hat geschneit.",
-    "accept": [
-     "Gestern war es kalt und es hat geschneit",
-     "Gestern war es kalt, und es hat geschneit."
-    ],
-    "sol_ar": "الفعل war في المكان الثاني بعد Gestern."
-   },
-   {
-    "id": "14.10",
     "type": "reading",
-    "prompt_ar": "اقرأ النص ثم أجب",
-    "text_de": "Am Samstag wollten wir im Garten grillen. Am Morgen war der Himmel blau und es war warm. Gegen Mittag sind dunkle Wolken gekommen und kurz danach hat es stark geregnet. Deshalb haben wir in der Küche gekocht. Am Abend hat die Sonne wieder geschienen. Wenn das Wetter nächste Woche gut ist, versuchen wir es noch einmal.",
+    "prompt_ar": "اقرأ ثم أجب",
+    "text_de": "Tim möchte am Wochenende wegfahren, aber er hat kein Auto. Sein Bruder hat auch kein Auto, denn er hat es verkauft. Tim ruft seinen Freund an. Der Freund ist nicht zu Hause. Also bleibt Tim zu Hause und arbeitet im Garten. Das Wetter ist nicht schön, aber Tim ist zufrieden.",
     "questions": [
      {
-      "q_ar": "ماذا كانوا ينوون يوم السبت؟",
-      "answer": "الشواء في الحديقة."
+      "q_ar": "لماذا لا يستطيع تيم السفر؟",
+      "answer": "لأنه ليس عنده سيارة."
      },
      {
-      "q_ar": "أين طبخوا ولماذا؟",
-      "answer": "في المطبخ، لأن المطر هطل بغزارة."
+      "q_ar": "لماذا لا يستطيع أخوه مساعدته؟",
+      "answer": "لأنه باع سيارته أيضاً."
      },
      {
-      "q_ar": "متى سيحاولون ثانية؟",
-      "answer": "الأسبوع القادم إذا كان الطقس جيداً."
+      "q_ar": "ماذا يفعل تيم في النهاية؟",
+      "answer": "يبقى في البيت ويعمل في الحديقة."
      }
     ]
    },
    {
-    "id": "14.11",
+    "id": "14.10",
     "type": "writing",
-    "prompt_ar": "ما فصلك المفضل؟ اكتب خمس جمل واستعمل wenn.",
-    "sample": "Mein Lieblingsmonat ist der Mai, weil ich den Frühling liebe. Im Frühling blühen die Blumen. Wenn es warm ist, sitze ich gern im Park. Letztes Jahr war der Mai sehr sonnig. Wenn ich Zeit habe, mache ich dann lange Spaziergänge.",
-    "sol_ar": "نوّع بين الحاضر والماضي، وانتبه إلى موقع الفعل."
+    "prompt_ar": "اكتب خمس جمل عمّا ليس عندك وما لا تحبه، واستعمل kein و nicht.",
+    "sample": "Ich habe kein Auto, aber ich habe ein Fahrrad. Ich habe keine Geschwister. Ich trinke nicht gern Kaffee. Meine Wohnung ist nicht groß, aber sie ist schön. Ich gehe nicht oft ins Kino.",
+    "sol_ar": "لاحظ: kein مع الأسماء النكرة، nicht مع الأفعال والصفات."
    }
   ]
  },
  {
   "unit": 15,
-  "title_ar": "الأعياد والتقاليد",
-  "title_de": "Feste und Traditionen",
-  "intro_ar": "الماضي البسيط Präteritum يكثر في الكتابة والحكايات والأخبار.\n\nفي الأفعال المنتظمة نضيف إلى الجذر te ثم نهاية الضمير: feiern تصبح ich feierte, wir feierten.\n\nأما الأفعال الشاذة فيتغير حرف العلة فيها، ولا تأخذ نهاية مع ich ولا مع er/sie/es: kommen تصبح ich kam، و gehen تصبح er ging. ولهذا ينبغي حفظها.",
+  "title_ar": "المبني للمجهول: Passiv (Präsens)",
+  "title_de": "Das Passiv im Präsens",
+  "intro_ar": "المبني للمجهول نستعمله عندما يكون المهم هو الفعل نفسه لا الفاعل.\n\nالصيغة: werden + Partizip II، والفاعل الحقيقي يأتي مع von + Dativ.\n\nAktiv: Der Techniker repariert den Computer.\nPassiv: Der Computer wird (von dem Techniker) repariert.\n\nالمفعول به في الجملة الفعلية يصبح فاعلاً في المجهول، والفعل werden يتصرّف حسب الفاعل الجديد.",
   "blocks": [
    {
     "type": "table",
-    "caption_ar": "تصريف الماضي البسيط",
+    "caption_ar": "تصريف werden",
     "head": [
      "الضمير",
-     "feiern",
-     "gehen",
-     "kommen"
+     "werden"
     ],
     "rows": [
      [
       "ich",
-      "feierte",
-      "ging",
-      "kam"
+      "werde"
      ],
      [
       "du",
-      "feiertest",
-      "gingst",
-      "kamst"
+      "wirst"
      ],
      [
       "er/sie/es",
-      "feierte",
-      "ging",
-      "kam"
+      "wird"
      ],
      [
       "wir",
-      "feierten",
-      "gingen",
-      "kamen"
+      "werden"
      ],
      [
       "ihr",
-      "feiertet",
-      "gingt",
-      "kamt"
+      "werdet"
      ],
      [
       "sie/Sie",
-      "feierten",
-      "gingen",
-      "kamen"
-     ]
-    ]
-   },
-   {
-    "type": "table",
-    "caption_ar": "أعياد ومناسبات في ألمانيا",
-    "head": [
-     "المناسبة",
-     "موعدها",
-     "المعنى"
-    ],
-    "rows": [
-     [
-      "Silvester",
-      "31. Dezember",
-      "ليلة رأس السنة"
-     ],
-     [
-      "Karneval",
-      "Februar oder März",
-      "الكرنفال"
-     ],
-     [
-      "Ostern",
-      "März oder April",
-      "عيد الفصح"
-     ],
-     [
-      "Tag der Deutschen Einheit",
-      "3. Oktober",
-      "يوم الوحدة الألمانية"
-     ],
-     [
-      "Nikolaustag",
-      "6. Dezember",
-      "يوم القديس نيكولاس"
-     ],
-     [
-      "Weihnachten",
-      "25. und 26. Dezember",
-      "عيد الميلاد"
+      "werden"
      ]
     ]
    },
    {
     "type": "examples",
-    "caption_ar": "أمثلة",
+    "caption_ar": "من الفعلي إلى المجهول",
     "items": [
      {
-      "de": "Die Kinder suchten im Garten bunte Eier.",
-      "ar": "بحث الأطفال في الحديقة عن بيض ملوّن."
+      "de": "Man öffnet das Büro um acht Uhr. → Das Büro wird um acht Uhr geöffnet.",
+      "ar": "يُفتح المكتب في الثامنة."
      },
      {
-      "de": "Zu Silvester gab es ein großes Feuerwerk.",
-      "ar": "أقيم في ليلة رأس السنة عرض ألعاب نارية كبير."
+      "de": "Der Arzt untersucht den Patienten. → Der Patient wird vom Arzt untersucht.",
+      "ar": "يُفحص المريض من الطبيب."
      },
      {
-      "de": "Meine Großmutter backte jedes Jahr Plätzchen.",
-      "ar": "كانت جدتي تخبز الكعك الصغير كل سنة."
-     },
-     {
-      "de": "Wir wünschen euch ein frohes Fest!",
-      "ar": "نتمنى لكم عيداً سعيداً!"
+      "de": "Man muss den Ausweis mitbringen. → Der Ausweis muss mitgebracht werden.",
+      "ar": "يجب إحضار الهوية."
      }
     ]
    },
    {
     "type": "note",
-    "text_ar": "للتهنئة نقول: Frohe Ostern، و Frohe Weihnachten، و Guten Rutsch ins neue Jahr قبل رأس السنة."
+    "text_ar": "مع الأفعال الناقصة يأتي الفعل في نهاية الجملة: Das Formular muss unterschrieben werden."
    }
   ],
   "exercises": [
    {
     "id": "15.1",
     "type": "fill",
-    "q": "Gestern ___ er spät nach Hause. (kommen, Präteritum)",
+    "q": "Das Zimmer ___ jede Woche geputzt. (werden)",
     "answers": [
-     "kam"
+     "wird"
     ],
-    "sol_ar": "فعل شاذ بلا نهاية مع er."
+    "sol_ar": "Zimmer محايد مفرد: wird."
    },
    {
     "id": "15.2",
     "type": "fill",
-    "q": "Wir ___ letztes Jahr zusammen. (feiern, Präteritum)",
+    "q": "Die Briefe ___ heute geschickt. (werden)",
     "answers": [
-     "feierten"
+     "werden"
     ],
-    "sol_ar": "فعل منتظم: الجذر ثم ten."
+    "sol_ar": "الجمع Briefe: werden."
    },
    {
     "id": "15.3",
     "type": "fill",
-    "q": "Nach dem Essen ___ die Familie spazieren. (gehen, Präteritum)",
+    "q": "Das Auto wird ___. (اسم المفعول من reparieren)",
     "answers": [
-     "ging"
+     "repariert"
     ],
-    "sol_ar": "die Familie مفرد، فنقول ging."
+    "sol_ar": "Partizip II من reparieren: repariert."
    },
    {
     "id": "15.4",
     "type": "choice",
-    "q": "Es ___ viele Geschenke.",
+    "q": "اختر الصحيح: Die Tür ___ geschlossen.",
     "options": [
-     "gab",
-     "gebte",
-     "gaben"
+     "wird",
+     "werden",
+     "ist geworden"
     ],
     "answer": 0,
-    "sol_ar": "عبارة es gab ثابتة مع المفرد والجمع."
+    "sol_ar": "Tür مفرد مؤنث: wird."
    },
    {
     "id": "15.5",
     "type": "choice",
-    "q": "Wann ist der Tag der Deutschen Einheit?",
+    "q": "اختر الصحيح: Der Patient wird ___ Arzt untersucht.",
     "options": [
-     "am 6. Dezember",
-     "am 3. Oktober",
-     "am 1. Mai"
+     "von dem",
+     "von der",
+     "durch dem"
     ],
-    "answer": 1,
-    "sol_ar": "يُحتفل بيوم الوحدة في الثالث من تشرين الأول/أكتوبر."
+    "answer": 0,
+    "sol_ar": "von + داتيف، والطبيب مذكر: von dem Arzt (vom Arzt)."
    },
    {
     "id": "15.6",
+    "type": "write",
+    "prompt_ar": "حوّل إلى المجهول: Man verkauft das Haus. ابدأ بـ Das Haus",
+    "answer": "Das Haus wird verkauft.",
+    "sol_ar": "المفعول يصبح فاعلاً، والفعل werden في الموقع الثاني."
+   },
+   {
+    "id": "15.7",
+    "type": "write",
+    "prompt_ar": "حوّل إلى المجهول: Man muss das Formular unterschreiben. ابدأ بـ Das Formular",
+    "answer": "Das Formular muss unterschrieben werden.",
+    "sol_ar": "مع الأفعال الناقصة: muss … unterschrieben werden."
+   },
+   {
+    "id": "15.8",
     "type": "match",
-    "prompt_ar": "صل الكلمة بمعناها",
+    "prompt_ar": "صل الفعلي بالمجهول",
     "pairs": [
      [
-      "der Brauch",
-      "العادة الموروثة"
+      "Man baut ein Haus.",
+      "Ein Haus wird gebaut."
      ],
      [
-      "das Geschenk",
-      "الهدية"
+      "Man repariert das Auto.",
+      "Das Auto wird repariert."
      ],
      [
-      "die Kerze",
-      "الشمعة"
+      "Man öffnet die Tür.",
+      "Die Tür wird geöffnet."
      ],
      [
-      "das Feuerwerk",
-      "الألعاب النارية"
-     ],
-     [
-      "der Umzug",
-      "الموكب"
+      "Man liest das Buch.",
+      "Das Buch wird gelesen."
      ]
     ]
    },
    {
-    "id": "15.7",
-    "type": "order",
-    "prompt_ar": "رتّب الكلمات، وابدأ بـ Am",
-    "words": [
-     "Abend",
-     "Am",
-     "zündeten",
-     "wir",
-     "die",
-     "Kerzen",
-     "an"
-    ],
-    "answer": "Am Abend zündeten wir die Kerzen an.",
-    "sol_ar": "الفعل anzünden منفصل، فتذهب an إلى الآخر."
-   },
-   {
-    "id": "15.8",
-    "type": "write",
-    "prompt_ar": "حوّل إلى Präteritum: Ich bin glücklich und habe viel Zeit.",
-    "answer": "Ich war glücklich und hatte viel Zeit.",
-    "accept": [
-     "Ich war glücklich und hatte viel Zeit"
-    ],
-    "sol_ar": "bin تصبح war، و habe تصبح hatte."
-   },
-   {
     "id": "15.9",
-    "type": "write",
-    "prompt_ar": "حوّل إلى Präteritum: Die Gäste kommen um sechs Uhr.",
-    "answer": "Die Gäste kamen um sechs Uhr.",
-    "accept": [
-     "Die Gäste kamen um sechs Uhr",
-     "Die Gäste kamen um 6 Uhr."
-    ],
-    "sol_ar": "الجمع من kam هو kamen."
-   },
-   {
-    "id": "15.10",
     "type": "reading",
-    "prompt_ar": "اقرأ النص ثم أجب",
-    "text_de": "Als Kind verbrachte Paul den Dezember immer bei seinen Großeltern. Am ersten Advent stellte die Großmutter einen Kranz mit vier Kerzen auf den Tisch. Jeden Sonntag zündete Paul eine Kerze mehr an. Am Abend vor dem Nikolaustag putzte er seine Stiefel und stellte sie vor die Tür. Am nächsten Morgen fand er darin Nüsse und Schokolade.",
+    "prompt_ar": "اقرأ ثم أجب",
+    "text_de": "In unserer Firma wird viel gearbeitet. Die Briefe werden jeden Morgen gelesen und dann beantwortet. Neue Mitarbeiter werden zuerst geschult. Die Pause wird um zwölf Uhr gemacht. Am Freitag wird nur bis zwei Uhr gearbeitet.",
     "questions": [
      {
-      "q_ar": "أين كان باول يقضي كانون الأول/ديسمبر؟",
-      "answer": "عند جده وجدته."
+      "q_ar": "متى تُقرأ الرسائل؟",
+      "answer": "كل صباح."
      },
      {
-      "q_ar": "كم شمعة على الإكليل؟",
-      "answer": "أربع شموع."
+      "q_ar": "ماذا يحدث للموظفين الجدد؟",
+      "answer": "يُدرَّبون أولاً."
      },
      {
-      "q_ar": "ماذا وجد في حذائه؟",
-      "answer": "مكسرات وشوكولاتة."
+      "q_ar": "حتى متى يُعمل يوم الجمعة؟",
+      "answer": "حتى الثانية فقط."
      }
     ]
    },
    {
-    "id": "15.11",
+    "id": "15.10",
     "type": "writing",
-    "prompt_ar": "احكِ كيف كنت تحتفل بعيد في طفولتك، مستعملاً Präteritum.",
-    "sample": "Als ich klein war, liebte ich das Zuckerfest. Am Morgen ging ich mit meinem Vater zum Gebet. Danach besuchten wir die Verwandten. Meine Tante backte leckere Kekse und wir Kinder bekamen Geld. Am Abend war ich müde, aber sehr glücklich.",
-    "sol_ar": "راجع صيغ الأفعال الشاذة قبل الكتابة."
+    "prompt_ar": "اكتب أربع جمل عن أشياء تُفعل في مدينتك، واستعمل المبني للمجهول.",
+    "sample": "In meiner Stadt werden viele Häuser gebaut. Die Straßen werden jeden Tag gereinigt. Im Sommer werden viele Feste gefeiert. Die Busse werden regelmäßig kontrolliert.",
+    "sol_ar": "لاحظ werden مع الجمع و wird مع المفرد."
    }
   ]
  },
  {
   "unit": 16,
-  "title_ar": "الأفعال مع حروف الجر",
-  "title_de": "Verben mit Präpositionen",
-  "intro_ar": "كثير من الأفعال الألمانية يلازمها حرف جر معين، وحالة إعرابية معينة. ولا يطابق الحرف دائماً ما نستعمله في العربية، ولذلك نحفظ الفعل مع حرفه وحالته: warten auf مع النصب.\n\nإذا كان الكلام عن شيء استعملنا للسؤال wo(r) مع حرف الجر، وللإشارة da(r) مع حرف الجر. ونضيف r إذا بدأ الحرف بحرف علة: worauf, darauf, worüber, darüber.\n\nأما إذا كان الكلام عن شخص فنستعمل حرف الجر مع الضمير: Auf wen wartest du? Ich warte auf ihn.",
+  "title_ar": "وسائل النقل والفعل dürfen",
+  "title_de": "Verkehrsmittel und dürfen",
+  "intro_ar": "نتحدّث عن وسائل النقل بـ mit + Dativ: mit dem Bus، mit der U-Bahn، mit dem Fahrrad، zu Fuß.\n\nأفعال الحركة: einsteigen (يصعد)، aussteigen (ينزل)، umsteigen (يبدّل)، abfahren (ينطلق)، ankommen (يصل).\n\nوالفعل dürfen يعني «يُسمح له»، ونفيه «غير مسموح»: Hier darf man nicht parken.",
   "blocks": [
    {
     "type": "table",
-    "caption_ar": "أفعال شائعة مع حروف الجر",
+    "caption_ar": "تصريف dürfen",
     "head": [
-     "الفعل",
-     "الحالة",
-     "المعنى"
+     "الضمير",
+     "dürfen"
     ],
     "rows": [
      [
-      "warten auf",
-      "Akkusativ",
-      "ينتظر"
+      "ich",
+      "darf"
      ],
      [
-      "sich freuen auf",
-      "Akkusativ",
-      "يتطلع بفرح إلى أمر قادم"
+      "du",
+      "darfst"
      ],
      [
-      "sich freuen über",
-      "Akkusativ",
-      "يفرح بأمر حاصل"
+      "er/sie/es",
+      "darf"
      ],
      [
-      "denken an",
-      "Akkusativ",
-      "يفكر في"
+      "wir",
+      "dürfen"
      ],
      [
-      "sprechen über",
-      "Akkusativ",
-      "يتحدث عن"
+      "ihr",
+      "dürft"
      ],
      [
-      "sprechen von",
-      "Dativ",
-      "يتحدث عن"
-     ],
-     [
-      "sich interessieren für",
-      "Akkusativ",
-      "يهتم بـ"
-     ],
-     [
-      "träumen von",
-      "Dativ",
-      "يحلم بـ"
-     ],
-     [
-      "teilnehmen an",
-      "Dativ",
-      "يشارك في"
-     ]
-    ]
-   },
-   {
-    "type": "table",
-    "caption_ar": "السؤال والإشارة",
-    "head": [
-     "للأشياء: سؤال",
-     "للأشياء: إشارة",
-     "للأشخاص"
-    ],
-    "rows": [
-     [
-      "Worauf?",
-      "darauf",
-      "auf wen?"
-     ],
-     [
-      "Worüber?",
-      "darüber",
-      "über wen?"
-     ],
-     [
-      "Woran?",
-      "daran",
-      "an wen?"
-     ],
-     [
-      "Wofür?",
-      "dafür",
-      "für wen?"
-     ],
-     [
-      "Wovon?",
-      "davon",
-      "von wem?"
+      "sie/Sie",
+      "dürfen"
      ]
     ]
    },
@@ -4022,224 +3016,222 @@
     "caption_ar": "أمثلة",
     "items": [
      {
-      "de": "Worauf wartest du? Auf den Bus.",
-      "ar": "ماذا تنتظر؟ الحافلة."
+      "de": "Ich fahre mit dem Bus zur Arbeit.",
+      "ar": "أذهب بالباص إلى العمل."
      },
      {
-      "de": "Ich freue mich auf die Ferien.",
-      "ar": "أتطلع بشوق إلى العطلة."
+      "de": "Hier darf man nicht parken.",
+      "ar": "لا يُسمح بالوقوف هنا."
      },
      {
-      "de": "Er freut sich über das Geschenk.",
-      "ar": "هو فرح بالهدية."
+      "de": "Sie müssen am Hauptbahnhof umsteigen.",
+      "ar": "عليك أن تبدّل القطار في المحطة الرئيسية."
      },
      {
-      "de": "Interessierst du dich für Kunst? Ja, ich interessiere mich sehr dafür.",
-      "ar": "هل تهتم بالفن؟ نعم، أهتم به كثيراً."
-     },
-     {
-      "de": "An wen denkst du? An meine Mutter.",
-      "ar": "فيمن تفكر؟ في أمي."
+      "de": "Der Zug fährt um 8:15 ab.",
+      "ar": "القطار ينطلق في الثامنة والربع."
      }
     ]
    },
    {
     "type": "note",
-    "text_ar": "الضمير المنعكس مع ich هو mich، ومع du هو dich، ومع er/sie/es والجمع الغائب هو sich، ومع wir هو uns، ومع ihr هو euch."
+    "text_ar": "zu Fuß = على القدمين (بدون mit). ومع وسائل النقل: mit dem Bus (مذكر)، mit der Bahn (مؤنث)، mit dem Auto (محايد)."
    }
   ],
   "exercises": [
    {
     "id": "16.1",
     "type": "fill",
-    "q": "Ich warte ___ meinen Freund.",
+    "q": "Ich fahre mit ___ Bus. (der)",
     "answers": [
-     "auf"
+     "dem"
     ],
-    "sol_ar": "warten auf مع النصب."
+    "sol_ar": "mit + داتيف: mit dem Bus."
    },
    {
     "id": "16.2",
     "type": "fill",
-    "q": "Wir sprechen ___ das Wetter.",
+    "q": "Sie fährt mit ___ U-Bahn. (die)",
     "answers": [
-     "über"
+     "der"
     ],
-    "sol_ar": "sprechen über مع النصب."
+    "sol_ar": "die في الداتيف: der."
    },
    {
     "id": "16.3",
-    "type": "fill",
-    "q": "Interessierst du ___ für Musik?",
-    "answers": [
-     "dich"
+    "type": "choice",
+    "q": "اختر الصحيح: ___ darf man hier nicht rauchen.",
+    "options": [
+     "Hier",
+     "Hin",
+     "Wohin"
     ],
-    "sol_ar": "الضمير المنعكس مع du."
+    "answer": 0,
+    "sol_ar": "مكان: Hier."
    },
    {
     "id": "16.4",
     "type": "choice",
-    "q": "___ denkst du? An die Prüfung.",
+    "q": "Der Zug ___ um acht Uhr ab.",
     "options": [
-     "Woran",
-     "Worauf",
-     "An wen"
+     "fährt",
+     "fährt ab",
+     "abfährt"
     ],
     "answer": 0,
-    "sol_ar": "السؤال عن شيء مع denken an."
+    "sol_ar": "فعل منفصل: fährt … ab — السابقة ab في نهاية الجملة."
    },
    {
     "id": "16.5",
-    "type": "choice",
-    "q": "Nächste Woche beginnt der Urlaub. Ich freue mich schon ___.",
-    "options": [
-     "darüber",
-     "darauf",
-     "daran"
+    "type": "fill",
+    "q": "Du ___ hier nicht parken. (dürfen)",
+    "answers": [
+     "darfst"
     ],
-    "answer": 1,
-    "sol_ar": "الأمر قادم، فنستعمل freuen auf."
+    "sol_ar": "مع du: darfst."
    },
    {
     "id": "16.6",
-    "type": "match",
-    "prompt_ar": "صل الفعل بمعناه",
-    "pairs": [
-     [
-      "sich ärgern über",
-      "ينزعج من"
-     ],
-     [
-      "Angst haben vor",
-      "يخاف من"
-     ],
-     [
-      "sich kümmern um",
-      "يعتني بـ"
-     ],
-     [
-      "anfangen mit",
-      "يبدأ بـ"
-     ],
-     [
-      "bitten um",
-      "يطلب"
-     ]
-    ]
+    "type": "write",
+    "prompt_ar": "ترجم: أذهب إلى المدرسة بالدراجة.",
+    "answer": "Ich fahre mit dem Fahrrad zur Schule.",
+    "sol_ar": "mit dem Fahrrad + zu + داتيف (zur Schule)."
    },
    {
     "id": "16.7",
     "type": "order",
-    "prompt_ar": "رتّب الكلمات، وابدأ بـ Wir",
+    "prompt_ar": "رتّب الكلمات",
     "words": [
-     "nehmen",
-     "Wir",
-     "an",
-     "dem",
-     "Kurs",
-     "teil"
+     "am",
+     "Sie",
+     "müssen",
+     "Bahnhof",
+     "umsteigen"
     ],
-    "answer": "Wir nehmen an dem Kurs teil.",
-    "sol_ar": "الفعل teilnehmen منفصل."
+    "answer": "Sie müssen am Bahnhof umsteigen.",
+    "sol_ar": "الفعل الناقص في الموقع الثاني، والمصدر في النهاية."
    },
    {
     "id": "16.8",
-    "type": "write",
-    "prompt_ar": "اسأل عن الكلمة المذكورة: Sie träumt von einer Reise.",
-    "answer": "Wovon träumt sie?",
-    "accept": [
-     "Wovon träumt sie"
-    ],
-    "sol_ar": "الشيء يُسأل عنه بـ wovon."
+    "type": "match",
+    "prompt_ar": "صل الفعل بمعناه",
+    "pairs": [
+     [
+      "einsteigen",
+      "يصعد"
+     ],
+     [
+      "aussteigen",
+      "ينزل"
+     ],
+     [
+      "umsteigen",
+      "يبدّل"
+     ],
+     [
+      "abfahren",
+      "ينطلق"
+     ],
+     [
+      "ankommen",
+      "يصل"
+     ]
+    ]
    },
    {
     "id": "16.9",
-    "type": "write",
-    "prompt_ar": "ترجم: من تنتظر؟ (خاطب بـ du)",
-    "answer": "Auf wen wartest du?",
-    "accept": [
-     "Auf wen wartest du"
-    ],
-    "sol_ar": "مع الأشخاص يتقدم حرف الجر على wen."
-   },
-   {
-    "id": "16.10",
     "type": "reading",
-    "prompt_ar": "اقرأ النص ثم أجب",
-    "text_de": "Leila freut sich auf den Sommer, denn sie will nach Spanien reisen. Sie träumt schon lange davon. Seit einem Monat spart sie dafür. Ihre Freundin Mia interessiert sich nicht für Strände, sondern für Museen. Die beiden sprechen oft darüber und suchen eine Stadt, in der es beides gibt.",
+    "prompt_ar": "اقرأ ثم أجب",
+    "text_de": "Sara fährt jeden Tag mit der U-Bahn zur Arbeit. Sie steigt am Marktplatz ein und am Hauptbahnhof um. Die Fahrt dauert zwanzig Minuten. Im Bus darf man nicht essen, aber in der U-Bahn ist es erlaubt. Am Wochenende fährt Sara mit dem Fahrrad, weil sie dann Zeit hat.",
     "questions": [
      {
-      "q_ar": "علام تتطلع ليلى؟",
-      "answer": "إلى الصيف والسفر إلى إسبانيا."
+      "q_ar": "بماذا تذهب سارة إلى العمل؟",
+      "answer": "بمترو الأنفاق."
      },
      {
-      "q_ar": "بم تهتم ميا؟",
-      "answer": "بالمتاحف."
+      "q_ar": "كم تستغرق الرحلة؟",
+      "answer": "عشرين دقيقة."
      },
      {
-      "q_ar": "عم تبحثان؟",
-      "answer": "عن مدينة فيها الشواطئ والمتاحف معاً."
+      "q_ar": "لماذا تركب الدراجة في نهاية الأسبوع؟",
+      "answer": "لأن عندها وقتاً."
      }
     ]
    },
    {
-    "id": "16.11",
+    "id": "16.10",
     "type": "writing",
-    "prompt_ar": "اكتب خمس جمل عما تهتم به وما تتطلع إليه، مستعملاً أربعة أفعال مع حروف الجر.",
-    "sample": "Ich interessiere mich für Geschichte. Am Abend spreche ich oft mit meinem Bruder darüber. Ich freue mich auf das Wochenende. Dann nehme ich an einer Stadtführung teil. Ich träume von einer Reise nach Rom.",
-    "sol_ar": "تأكد من حرف الجر والحالة لكل فعل."
+    "prompt_ar": "اكتب أربع جمل عن تنقّلك اليومي، واستعمل وسيلتين مختلفتين وdürfen.",
+    "sample": "Ich fahre morgens mit dem Bus zur Arbeit. Die Fahrt dauert dreißig Minuten. Im Bus darf man nicht telefonieren. Am Abend gehe ich zu Fuß nach Hause.",
+    "sol_ar": "لاحظ mit + داتيف و zu Fuß."
    }
   ]
  },
  {
   "unit": 17,
-  "title_ar": "الجملة المركبة",
-  "title_de": "Haupt- und Nebensatz",
-  "intro_ar": "الجملة الرئيسية Hauptsatz تقوم بنفسها، ويكون فعلها المصرَّف في المكان الثاني. أما الجملة الثانوية Nebensatz فلا تقوم بنفسها، ويكون فعلها المصرَّف في آخرها.\n\nالروابط und و aber و oder و denn و sondern تربط جملتين رئيسيتين، ولا تغير الترتيب لأنها لا تُحسب في العدّ: ..., denn ich bin müde.\n\nأما weil و dass و ob و wenn فتبدأ جملة ثانوية: ..., weil ich müde bin.\n\nونستعمل ob (هل، إن كان) في السؤال غير المباشر الذي جوابه نعم أو لا. وإذا كان السؤال بأداة استفهام بقيت الأداة وذهب الفعل إلى الآخر: Ich weiß nicht, wann er kommt.",
+  "title_ar": "الصفة قبل الاسم: Adjektivdeklination",
+  "title_de": "Die Adjektivdeklination",
+  "intro_ar": "عندما تأتي الصفة قبل الاسم تأخذ نهاية تتغيّر حسب أداة التعريف والحالة والجنس.\n\nمع أداة التعريف: der alte Mann، die alte Frau، das alte Haus، die alten Leute. وفي النصب: den alten Mann.\n\nمع أداة التنكير: ein alter Mann، eine alte Frau، ein altes Haus. وفي النصب: einen alten Mann، ein altes Haus.\n\nبدون أداة: alter Mann، alte Frau، altes Haus.",
   "blocks": [
    {
     "type": "table",
-    "caption_ar": "الروابط وأثرها في الترتيب",
+    "caption_ar": "مع أداة التعريف",
     "head": [
-     "الرابط",
-     "المعنى",
-     "موقع الفعل"
+     "الجنس",
+     "Nominativ",
+     "Akkusativ",
+     "Dativ"
     ],
     "rows": [
      [
-      "und",
-      "و",
-      "الثاني"
+      "مذكر",
+      "der gute Wein",
+      "den guten Wein",
+      "dem guten Wein"
      ],
      [
-      "aber",
-      "لكن",
-      "الثاني"
+      "مؤنث",
+      "die gute Suppe",
+      "die gute Suppe",
+      "der guten Suppe"
      ],
      [
-      "denn",
-      "لأن",
-      "الثاني"
+      "محايد",
+      "das gute Brot",
+      "das gute Brot",
+      "dem guten Brot"
      ],
      [
-      "weil",
-      "لأن",
-      "الآخر"
+      "جمع",
+      "die guten Freunde",
+      "die guten Freunde",
+      "den guten Freunden"
+     ]
+    ]
+   },
+   {
+    "type": "table",
+    "caption_ar": "مع أداة التنكير",
+    "head": [
+     "الجنس",
+     "Nominativ",
+     "Akkusativ"
+    ],
+    "rows": [
+     [
+      "مذكر",
+      "ein guter Wein",
+      "einen guten Wein"
      ],
      [
-      "dass",
-      "أنّ",
-      "الآخر"
+      "مؤنث",
+      "eine gute Suppe",
+      "eine gute Suppe"
      ],
      [
-      "ob",
-      "هل، إن كان",
-      "الآخر"
-     ],
-     [
-      "wenn",
-      "إذا، عندما",
-      "الآخر"
+      "محايد",
+      "ein gutes Brot",
+      "ein gutes Brot"
      ]
     ]
    },
@@ -4248,402 +3240,298 @@
     "caption_ar": "أمثلة",
     "items": [
      {
-      "de": "Ich bleibe hier, denn es regnet.",
-      "ar": "سأبقى هنا لأن السماء تمطر."
+      "de": "Der kleine Junge spielt im Garten.",
+      "ar": "الولد الصغير يلعب في الحديقة."
      },
      {
-      "de": "Ich bleibe hier, weil es regnet.",
-      "ar": "سأبقى هنا لأنها تمطر."
+      "de": "Ich trinke einen heißen Tee.",
+      "ar": "أشرب شاياً ساخناً."
      },
      {
-      "de": "Weißt du, ob der Laden offen ist?",
-      "ar": "هل تعرف إن كان المتجر مفتوحاً؟"
+      "de": "Sie wohnt in einer kleinen Wohnung.",
+      "ar": "تسكن في شقة صغيرة."
      },
      {
-      "de": "Er sagt, dass er später kommt.",
-      "ar": "يقول إنه سيأتي لاحقاً."
-     },
-     {
-      "de": "Sie ist nicht in Bonn, sondern in Köln.",
-      "ar": "ليست في بون، بل في كولونيا."
+      "de": "Das ist ein schönes Haus.",
+      "ar": "هذا بيت جميل."
      }
     ]
    },
    {
     "type": "note",
-    "text_ar": "نستعمل sondern بعد النفي لتصحيح المعلومة، ونستعمل aber للاستدراك."
+    "text_ar": "القاعدة العملية: مع der/die/das تأخذ الصفة en في معظم الحالات، إلا في الرفع المفرد (der gute، die gute، das gute)."
    }
   ],
   "exercises": [
    {
     "id": "17.1",
     "type": "fill",
-    "q": "Ich trinke Tee, ___ ich mag keinen Kaffee.",
+    "q": "Der klein___ Junge spielt im Garten.",
     "answers": [
-     "denn"
+     "e"
     ],
-    "sol_ar": "الفعل بقي في المكان الثاني، فالرابط denn."
+    "sol_ar": "مع der في الرفع المفرد المذكر: kleine (نهاية e)."
    },
    {
     "id": "17.2",
     "type": "fill",
-    "q": "Er fragt, ___ ich morgen Zeit habe.",
+    "q": "Ich trinke einen heiß___ Tee.",
     "answers": [
-     "ob"
+     "en"
     ],
-    "sol_ar": "سؤال غير مباشر جوابه نعم أو لا."
+    "sol_ar": "مع einen في النصب: en."
    },
    {
     "id": "17.3",
-    "type": "fill",
-    "q": "Das ist nicht mein Buch, ___ deins.",
-    "answers": [
-     "sondern"
+    "type": "choice",
+    "q": "اختر الصحيح: Das ist ein ___ Haus.",
+    "options": [
+     "schöne",
+     "schönes",
+     "schönen"
     ],
-    "sol_ar": "تصحيح بعد النفي."
+    "answer": 1,
+    "sol_ar": "Haus محايد مع ein في الرفع: schönes."
    },
    {
     "id": "17.4",
     "type": "choice",
-    "q": "Ich hoffe, ...",
+    "q": "اختر الصحيح: Die ___ Frau arbeitet hier.",
     "options": [
-     "dass du kommst.",
-     "dass du kommen.",
-     "dass kommst du."
+     "junge",
+     "jungen",
+     "junges"
     ],
     "answer": 0,
-    "sol_ar": "الفعل المصرَّف في آخر جملة dass."
+    "sol_ar": "مع die في الرفع المفرد المؤنث: junge."
    },
    {
     "id": "17.5",
-    "type": "choice",
-    "q": "Sie lernt Deutsch, denn ...",
-    "options": [
-     "sie will hier arbeiten.",
-     "sie hier arbeiten will.",
-     "will sie hier arbeiten."
+    "type": "fill",
+    "q": "Wir wohnen in einer klein___ Wohnung.",
+    "answers": [
+     "en"
     ],
-    "answer": 0,
-    "sol_ar": "بعد denn ترتيب الجملة الرئيسية."
+    "sol_ar": "في الداتيف مع einer: en."
    },
    {
     "id": "17.6",
+    "type": "write",
+    "prompt_ar": "أضف الصفة الصحيحة: Ich habe ein ___ Fahrrad. (neu)",
+    "answer": "Ich habe ein neues Fahrrad.",
+    "sol_ar": "Fahrrad محايد في النصب مع ein: neues."
+   },
+   {
+    "id": "17.7",
+    "type": "write",
+    "prompt_ar": "أضف الصفة: Der ___ Mann liest die Zeitung. (alt)",
+    "answer": "Der alte Mann liest die Zeitung.",
+    "sol_ar": "الرفع المذكر مع der: alte."
+   },
+   {
+    "id": "17.8",
     "type": "match",
-    "prompt_ar": "أكمل الجملة",
+    "prompt_ar": "صل التركيب بالحالة",
     "pairs": [
      [
-      "Ich bin müde,",
-      "weil ich schlecht geschlafen habe."
+      "der gute Wein",
+      "Nominativ مذكر"
      ],
      [
-      "Ich weiß nicht,",
-      "ob der Bus noch fährt."
+      "den guten Wein",
+      "Akkusativ مذكر"
      ],
      [
-      "Ruf mich an,",
-      "wenn du angekommen bist."
+      "dem guten Wein",
+      "Dativ مذكر"
      ],
      [
-      "Er ist arm,",
-      "aber er ist zufrieden."
+      "ein gutes Brot",
+      "Nominativ محايد"
      ]
     ]
    },
    {
-    "id": "17.7",
-    "type": "order",
-    "prompt_ar": "رتّب الكلمات، وابدأ بـ Kannst",
-    "words": [
-     "du",
-     "Kannst",
-     "mir",
-     "sagen,",
-     "wo",
-     "die",
-     "Post",
-     "ist"
-    ],
-    "answer": "Kannst du mir sagen, wo die Post ist?",
-    "sol_ar": "في السؤال غير المباشر يذهب الفعل ist إلى الآخر."
-   },
-   {
-    "id": "17.8",
-    "type": "write",
-    "prompt_ar": "حوّل إلى سؤال غير مباشر، وابدأ بـ Ich weiß nicht: Wann beginnt der Film?",
-    "answer": "Ich weiß nicht, wann der Film beginnt.",
-    "accept": [
-     "Ich weiß nicht, wann der Film beginnt"
-    ],
-    "sol_ar": "تبقى أداة الاستفهام، ويتأخر الفعل."
-   },
-   {
     "id": "17.9",
-    "type": "write",
-    "prompt_ar": "اربط بـ weil: Er nimmt ein Taxi. Er hat den Bus verpasst.",
-    "answer": "Er nimmt ein Taxi, weil er den Bus verpasst hat.",
-    "accept": [
-     "Er nimmt ein Taxi, weil er den Bus verpasst hat",
-     "Weil er den Bus verpasst hat, nimmt er ein Taxi."
-    ],
-    "sol_ar": "الفعل المساعد hat بعد verpasst."
-   },
-   {
-    "id": "17.10",
     "type": "reading",
-    "prompt_ar": "اقرأ النص ثم أجب",
-    "text_de": "Hassan überlegt, ob er den Job in Hamburg annehmen soll. Die Stelle ist interessant und das Gehalt ist gut, aber die Mieten sind dort sehr hoch. Seine Frau meint, dass er es versuchen soll, denn so eine Chance kommt nicht oft. Wenn er eine günstige Wohnung findet, will er zusagen.",
+    "prompt_ar": "اقرأ ثم أجب",
+    "text_de": "In einem kleinen Dorf wohnt eine alte Frau. Sie hat einen großen Garten mit vielen roten Blumen. Jeden Morgen trinkt sie einen heißen Tee und liest die neue Zeitung. Am Sonntag kommen ihre kleinen Enkel zu Besuch. Dann gibt es einen leckeren Kuchen.",
     "questions": [
      {
-      "q_ar": "فيم يفكر حسان؟",
-      "answer": "هل يقبل الوظيفة في هامبورغ أم لا."
+      "q_ar": "أين تسكن المرأة العجوز؟",
+      "answer": "في قرية صغيرة."
      },
      {
-      "q_ar": "ما العيب الذي يقلقه؟",
-      "answer": "ارتفاع الإيجارات."
+      "q_ar": "ماذا تفعل كل صباح؟",
+      "answer": "تشرب شاياً ساخناً وتقرأ الصحيفة الجديدة."
      },
      {
-      "q_ar": "متى سيقبل؟",
-      "answer": "إذا وجد سكناً رخيصاً."
+      "q_ar": "ماذا يحدث يوم الأحد؟",
+      "answer": "يأتي أحفادها الصغار ويأكلون كعكة لذيذة."
      }
     ]
    },
    {
-    "id": "17.11",
+    "id": "17.10",
     "type": "writing",
-    "prompt_ar": "اكتب رأيك في العيش في مدينة كبيرة، مستعملاً weil و dass و aber و wenn.",
-    "sample": "Ich finde, dass das Leben in der Großstadt spannend ist. Man kann viel machen, weil es viele Angebote gibt. Die Wohnungen sind teuer, aber die Busse fahren oft. Wenn ich genug Geld verdiene, ziehe ich nach Berlin.",
-    "sol_ar": "راجع موقع الفعل بعد كل رابط."
+    "prompt_ar": "اكتب خمس جمل تصف فيها بيتاً أو غرفة، واستعمل الصفة قبل الاسم أربع مرات.",
+    "sample": "Meine Wohnung ist in einem alten Haus. Das große Wohnzimmer hat zwei helle Fenster. Auf dem kleinen Tisch steht eine grüne Pflanze. Ich habe einen bequemen Stuhl. Der neue Teppich ist grau.",
+    "sol_ar": "لاحظ نهايات الصفات: alten، große، helle، kleinen، grüne، bequemen، neue."
    }
   ]
  },
  {
   "unit": 18,
-  "title_ar": "مراجعة شاملة",
-  "title_de": "Wiederholung A2",
-  "intro_ar": "نراجع في هذه الوحدة أهم قواعد المستوى A2 بتمارين مختلطة.\n\nقبل الحل اسأل نفسك ثلاثة أسئلة. ما الزمن المطلوب؟ وما الحالة الإعرابية؟ وأين يقع الفعل؟\n\nوإذا أخطأت في تمرين فارجع إلى الوحدة التي تشرح قاعدته، ثم أعد حله بعد يوم أو يومين.",
+  "title_ar": "قصص للتدريب",
+  "title_de": "Geschichten zum Üben",
+  "intro_ar": "في نهاية المستوى نقرأ قصصاً قصيرة تستعمل ما تعلّمناه: الصفات، الجمل النسبية، حروف الجر المتغيرة، والماضي.\n\nاقرأ كل قصة مرتين: مرة للفهم العام، ومرة للتفاصيل. ثم أجب عن الأسئلة بجمل كاملة.",
   "blocks": [
    {
-    "type": "table",
-    "caption_ar": "خلاصة القواعد",
-    "head": [
-     "القاعدة",
-     "مثال",
-     "الوحدة"
-    ],
-    "rows": [
-     [
-      "Perfekt",
-      "Ich bin gereist.",
-      "1"
-     ],
-     [
-      "Adjektivdeklination",
-      "der neue Schrank",
-      "2"
-     ],
-     [
-      "Modalverben (Präteritum)",
-      "Ich musste arbeiten.",
-      "3"
-     ],
-     [
-      "Passiv",
-      "Das Haus wird gebaut.",
-      "5"
-     ],
-     [
-      "Komparativ",
-      "größer als",
-      "6"
-     ],
-     [
-      "Genitiv",
-      "das Buch meines Bruders",
-      "8"
-     ],
-     [
-      "Relativsatz",
-      "der Mann, der lacht",
-      "13"
-     ],
-     [
-      "Nebensatz",
-      "..., weil er lacht.",
-      "17"
-     ]
-    ]
-   },
-   {
     "type": "examples",
-    "caption_ar": "أمثلة",
+    "caption_ar": "عبارات تساعدك في الحكاية",
     "items": [
      {
-      "de": "Nachdem ich die alte Wohnung geputzt hatte, gab ich den Schlüssel ab.",
-      "ar": "بعد أن نظفت الشقة القديمة سلّمت المفتاح."
+      "de": "Es war einmal …",
+      "ar": "كان يا ما كان…"
      },
      {
-      "de": "Die Stadt, in der ich lebe, wird immer größer.",
-      "ar": "المدينة التي أعيش فيها تزداد كبراً."
+      "de": "Eines Tages …",
+      "ar": "في أحد الأيام…"
      },
      {
-      "de": "Ich hätte gern einen Termin, weil mein Ausweis verlängert werden muss.",
-      "ar": "أود موعداً لأن بطاقة هويتي يجب أن تُجدَّد."
+      "de": "Plötzlich …",
+      "ar": "فجأة…"
+     },
+     {
+      "de": "Am Ende …",
+      "ar": "في النهاية…"
      }
     ]
    },
    {
     "type": "note",
-    "text_ar": "انتبه إلى الفرق: werden مع Partizip II للمبني للمجهول، و werden مع صفة معناها «يصبح»."
+    "text_ar": "في الحكاية نستعمل الماضي البسيط (Präteritum) للأفعال الشائعة: war, hatte, ging, kam, sah, sagte."
    }
   ],
   "exercises": [
    {
     "id": "18.1",
-    "type": "fill",
-    "q": "Letztes Jahr ___ wir nach Ägypten geflogen.",
-    "answers": [
-     "sind"
-    ],
-    "sol_ar": "fliegen يأخذ sein."
-   },
-   {
-    "id": "18.2",
-    "type": "fill",
-    "q": "Er stellt die Vase auf ___ Tisch. (der)",
-    "answers": [
-     "den"
-    ],
-    "sol_ar": "Wohin? مع النصب."
-   },
-   {
-    "id": "18.3",
-    "type": "fill",
-    "q": "Ich wohne in einem Haus mit einem klein___ Garten.",
-    "answers": [
-     "en"
-    ],
-    "sol_ar": "بعد أداة النكرة في الجر تنتهي الصفة بـ en."
-   },
-   {
-    "id": "18.4",
-    "type": "choice",
-    "q": "Die Straße ___ gerade repariert.",
-    "options": [
-     "wird",
-     "ist geworden",
-     "hat"
-    ],
-    "answer": 0,
-    "sol_ar": "مبني للمجهول في المضارع."
-   },
-   {
-    "id": "18.5",
-    "type": "choice",
-    "q": "Das ist der Nachbar, ___ Hund immer bellt.",
-    "options": [
-     "der",
-     "dessen",
-     "den"
-    ],
-    "answer": 1,
-    "sol_ar": "الموصول في حالة الإضافة للمذكر هو dessen."
-   },
-   {
-    "id": "18.6",
-    "type": "match",
-    "prompt_ar": "صل الموقف بالعبارة المناسبة",
-    "pairs": [
-     [
-      "Im Restaurant",
-      "Die Rechnung, bitte."
-     ],
-     [
-      "Beim Arzt",
-      "Ich habe Halsschmerzen."
-     ],
-     [
-      "In der Bank",
-      "Ich möchte Geld abheben."
-     ],
-     [
-      "Am Bahnhof",
-      "Von welchem Gleis fährt der Zug?"
-     ]
-    ]
-   },
-   {
-    "id": "18.7",
-    "type": "order",
-    "prompt_ar": "رتّب الكلمات، وابدأ بـ Als",
-    "words": [
-     "ich",
-     "Als",
-     "klein",
-     "war,",
-     "wollte",
-     "ich",
-     "Arzt",
-     "werden"
-    ],
-    "answer": "Als ich klein war, wollte ich Arzt werden.",
-    "sol_ar": "بعد الجملة الثانوية يأتي الفعل wollte مباشرة."
-   },
-   {
-    "id": "18.8",
-    "type": "write",
-    "prompt_ar": "حوّل إلى المبني للمجهول: Man verkauft das Auto. ابدأ بـ Das Auto",
-    "answer": "Das Auto wird verkauft.",
-    "accept": [
-     "Das Auto wird verkauft"
-    ],
-    "sol_ar": "wird مع Partizip II."
-   },
-   {
-    "id": "18.9",
-    "type": "write",
-    "prompt_ar": "استعمل الإضافة: Die Tasche gehört meiner Mutter. ابدأ بـ Das ist",
-    "answer": "Das ist die Tasche meiner Mutter.",
-    "accept": [
-     "Das ist die Tasche meiner Mutter"
-    ],
-    "sol_ar": "المؤنث في الإضافة: meiner بلا s في الاسم."
-   },
-   {
-    "id": "18.10",
-    "type": "write",
-    "prompt_ar": "ترجم: أخي أكبر مني. استعمل alt.",
-    "answer": "Mein Bruder ist älter als ich.",
-    "accept": [
-     "Mein Bruder ist älter als ich"
-    ],
-    "sol_ar": "بعد als يأتي الضمير مرفوعاً هنا."
-   },
-   {
-    "id": "18.11",
     "type": "reading",
-    "prompt_ar": "اقرأ النص ثم أجب",
-    "text_de": "Dina kam vor zwei Jahren nach Deutschland. Am Anfang verstand sie wenig und war oft allein. Dann besuchte sie einen Kurs, in dem sie viele nette Menschen traf. Heute macht sie eine Ausbildung als Apothekenhelferin. Sie sagt, dass die deutsche Grammatik schwer ist, aber sie gibt nicht auf. Nächstes Jahr möchte sie in eine größere Wohnung ziehen.",
+    "prompt_ar": "اقرأ القصة ثم أجب",
+    "text_de": "Romeo war ein junger Mann aus Verona. Eines Abends ging er auf ein Fest, wo er Julia traf. Sie war die Tochter einer reichen Familie. Romeo fand Julia wunderschön, und Julia mochte den jungen Mann mit den dunklen Haaren. Sie sprachen lange miteinander. Am Ende des Abends sagte Romeo: „Ich komme morgen wieder.“",
     "questions": [
      {
-      "q_ar": "متى جاءت دينا إلى ألمانيا؟",
-      "answer": "قبل سنتين."
+      "q_ar": "من كان روميو؟",
+      "answer": "شاب من فيرونا."
      },
      {
-      "q_ar": "أين تعرفت على أناس لطفاء؟",
-      "answer": "في دورة التحقت بها."
+      "q_ar": "أين التقى بجوليا؟",
+      "answer": "في حفل."
      },
      {
-      "q_ar": "ما الذي تخطط له للسنة القادمة؟",
-      "answer": "الانتقال إلى شقة أكبر."
+      "q_ar": "ماذا قال في نهاية الأمسية؟",
+      "answer": "إنه سيعود غداً."
      }
     ]
    },
    {
-    "id": "18.12",
+    "id": "18.2",
+    "type": "reading",
+    "prompt_ar": "اقرأ ثم أجب",
+    "text_de": "Tom, die graue Katze, wohnte in einem großen Haus. Im Keller lebte Jerry, eine kleine braune Maus. Tom wollte Jerry fangen, aber die kluge Maus war immer schneller. Einmal fiel Tom in einen alten Eimer und Jerry lachte laut. Am Ende waren die beiden doch Freunde.",
+    "questions": [
+     {
+      "q_ar": "أين كانت تعيش القطة توم؟",
+      "answer": "في بيت كبير."
+     },
+     {
+      "q_ar": "لماذا لم يستطع توم الإمساك بجيري؟",
+      "answer": "لأن الفأرة الذكية كانت أسرع دائماً."
+     },
+     {
+      "q_ar": "ماذا حدث في النهاية؟",
+      "answer": "صار الاثنان صديقين."
+     }
+    ]
+   },
+   {
+    "id": "18.3",
+    "type": "reading",
+    "prompt_ar": "اقرأ ثم أجب",
+    "text_de": "In einem Zoo wohnt Charly, ein großer Schimpanse. Jeden Morgen wartet er auf den Wärter, der ihm frisches Obst bringt. Die Besucher stehen vor dem Gitter und fotografieren ihn. Charly mag die Kinder am liebsten, weil sie ihm lustige Gesichter machen.",
+    "questions": [
+     {
+      "q_ar": "من هو شارلي؟",
+      "answer": "شمبانزي كبير."
+     },
+     {
+      "q_ar": "على من ينتظر كل صباح؟",
+      "answer": "على الحارس الذي يجلب له الفواكه الطازجة."
+     },
+     {
+      "q_ar": "من يحب أكثر؟",
+      "answer": "الأطفال."
+     }
+    ]
+   },
+   {
+    "id": "18.4",
+    "type": "choice",
+    "q": "أي كلمة تعني «فجأة» في الحكاية؟",
+    "options": [
+     "Plötzlich",
+     "Eines Tages",
+     "Am Ende"
+    ],
+    "answer": 0,
+    "sol_ar": "Plötzlich = فجأة."
+   },
+   {
+    "id": "18.5",
+    "type": "fill",
+    "q": "Eines Tages ___ er auf ein Fest. (gehen, Präteritum)",
+    "answers": [
+     "ging"
+    ],
+    "sol_ar": "الماضي البسيط من gehen مع er: ging."
+   },
+   {
+    "id": "18.6",
+    "type": "fill",
+    "q": "Sie ___ die Tochter einer reichen Familie. (sein, Präteritum)",
+    "answers": [
+     "war"
+    ],
+    "sol_ar": "sein في الماضي: war."
+   },
+   {
+    "id": "18.7",
+    "type": "order",
+    "prompt_ar": "رتّب الكلمات",
+    "words": [
+     "einem",
+     "wohnte",
+     "in",
+     "Haus",
+     "Tom",
+     "großen"
+    ],
+    "answer": "Tom wohnte in einem großen Haus.",
+    "sol_ar": "in + داتيف مع الصفة: in einem großen Haus."
+   },
+   {
+    "id": "18.8",
+    "type": "write",
+    "prompt_ar": "اكتب نهاية مختلفة لقصة توم وجيري في ثلاث جمل.",
+    "answer": "Am Ende wollte Tom Jerry nicht mehr fangen. Er brachte ihm jeden Tag etwas Käse. So lebten sie zusammen im großen Haus.",
+    "sol_ar": "استعمل الماضي البسيط والروابط."
+   },
+   {
+    "id": "18.9",
     "type": "writing",
-    "prompt_ar": "اكتب ثماني جمل عن حياتك: ماضيك وحاضرك وخططك.",
-    "sample": "Ich wurde in einer kleinen Stadt geboren. Als Kind spielte ich gern draußen. Nach der Schule habe ich eine Ausbildung gemacht. Heute arbeite ich in einer Firma, die Möbel verkauft. Mein Beruf gefällt mir, weil ich nette Kollegen habe. In meiner Freizeit interessiere ich mich für Fotografie. Nächstes Jahr möchte ich einen B1-Kurs besuchen. Ich hoffe, dass ich die Prüfung bestehe.",
-    "sol_ar": "نوّع بين Präteritum و Perfekt والحاضر، واستعمل جملة ثانوية وجملة نسبية."
+    "prompt_ar": "اكتب قصة قصيرة (٦ جمل) عن حيوان تعرفه، واستعمل الماضي البسيط والصفات.",
+    "sample": "Meine Katze Mimi war klein und schwarz. Sie lebte bei meiner Großmutter in einem alten Haus. Jeden Morgen saß sie auf dem warmen Dach. Eines Tages kam ein neuer Hund in den Garten. Mimi war zuerst böse, aber dann spielten sie zusammen. Am Ende schliefen beide auf dem Sofa.",
+    "sol_ar": "لاحظ war, lebte, saß, kam, spielten, schliefen — كلها ماضٍ."
    }
   ]
  }
