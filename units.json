@@ -1098,7 +1098,7 @@
     "id": "4.11",
     "type": "writing",
     "prompt_ar": "أنت مريض. اكتب رسالة قصيرة إلى مديرك تعتذر فيها عن عدم الحضور.",
-    "sample": "Liebe Frau Weber, ich kann heute leider nicht zur Arbeit kommen. Ich habe Fieber und Husten. Um 10 Uhr gehe ich zum Arzt, und danach rufe ich Sie an. Viele Grüße, Omar",
+    "sample": "Sehr geehrte Frau Weber, ich kann heute leider nicht zur Arbeit kommen. Ich habe Fieber und Husten. Um 10 Uhr gehe ich zum Arzt, und danach rufe ich Sie an. Viele Grüße, Omar",
     "sol_ar": "اذكر السبب وما ستفعله، واختم بتحية."
    }
   ]
