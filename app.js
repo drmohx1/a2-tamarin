@@ -63,9 +63,11 @@ function hasLatin(s){ return /[A-Za-z\u00C0-\u024F]/.test(String(s)); }
 
 /* ---------- progress ---------- */
 function unitStats(u){
-  const total = u.exercises.length;
+  const extra = (u.listening && u.listening.questions) ? u.listening.questions.length : 0;
+  const total = u.exercises.length + extra;
   let done = 0;
   u.exercises.forEach(e => { const s = STATE.ex[e.id]; if(s && (s.st==='ok'||s.st==='rev')) done++; });
+  for(let i=0;i<extra;i++){ const s = STATE.ex['H'+u.unit+'.'+(i+1)]; if(s && (s.st==='ok'||s.st==='rev')) done++; }
   return {total, done, pct: total? Math.round(done/total*100):0};
 }
 function overallPct(){
@@ -153,6 +155,8 @@ function renderUnit(n){
 
   (u.blocks||[]).forEach(b=> app.appendChild(renderBlock(b)));
 
+  if(u.listening) app.appendChild(renderListening(u));
+
   app.appendChild(el('h2','sec','التمارين'));
   app.appendChild(el('div','sec-de','Übungen'));
   u.exercises.forEach(ex=> app.appendChild(renderExercise(ex, u)));
@@ -207,6 +211,79 @@ function renderBlock(b){
     return d;
   }
   return el('div');
+}
+
+
+/* ---------- listening ---------- */
+function renderListening(u){
+  const L = u.listening;
+  const wrap = el('section','listen');
+  const h = el('h2','sec','اختبار السماع');
+  wrap.appendChild(h);
+  wrap.appendChild(el('div','sec-de','Hörverstehen'));
+  if(L.title){
+    const t = el('div','listen-title'); t.setAttribute('dir','auto'); t.textContent = L.title;
+    wrap.appendChild(t);
+  }
+  const player = el('div','player');
+  const audio = document.createElement('audio');
+  audio.controls = true;
+  audio.preload = 'none';
+  audio.src = (L.audio || (u.site + '-' + String(u.unit).padStart(2,'0') + '.mp3'));
+  player.appendChild(audio);
+  wrap.appendChild(player);
+  const hint = el('div','listen-hint','يمكنك الاستماع أكثر من مرة. اضغط تشغيل ثم أجب عن الأسئلة.');
+  wrap.appendChild(hint);
+
+  (L.questions||[]).forEach((q,i)=>{
+    const id = 'H'+u.unit+'.'+(i+1);
+    const box = el('div','ex listen-q');
+    box.id = 'ex-'+id;
+    const st = STATE.ex[id];
+    if(st && st.st==='ok') box.classList.add('solved');
+    if(st && st.st==='rev') box.classList.add('revealed');
+    const top = el('div','ex-top');
+    top.appendChild(el('span','ex-id', 'ص'+(i+1)));
+    top.appendChild(el('span','ex-type','سماع'));
+    box.appendChild(top);
+    const qd = el('div','q-auto'); qd.setAttribute('dir','auto'); qd.textContent = q.q;
+    box.appendChild(qd);
+    const fb = el('div','fb');
+    const choices = el('div','choices');
+    let sel = -1;
+    if(st && typeof st.v==='number') sel = st.v;
+    const btns = (q.options||[]).map((o,j)=>{
+      const b = el('div','choice');
+      b.appendChild(el('span','mk'));
+      const sp = el('span',null,o); sp.setAttribute('dir','auto');
+      b.appendChild(sp);
+      b.onclick = ()=>{ sel=j; btns.forEach((x,k)=>x.classList.toggle('sel',k===j)); };
+      if(j===sel) b.classList.add('sel');
+      choices.appendChild(b); return b;
+    });
+    box.appendChild(choices);
+    const actions = el('div','actions');
+    const cbtn = el('button','abtn','تحقق');
+    cbtn.onclick = ()=>{
+      if(sel<0){ showBad(fb,'اختر إجابة أولاً.'); return; }
+      const ok = sel === q.answer;
+      btns.forEach((b,j)=>{ b.classList.remove('right','wrong'); if(j===q.answer) b.classList.add('right'); else if(j===sel) b.classList.add('wrong'); });
+      if(ok){ showGood(fb,''); setEx(id,'ok',sel); box.classList.add('solved'); box.classList.remove('revealed'); }
+      else { showBad(fb,'الإجابة الصحيحة معلّمة بالأخضر. أعد الاستماع وحاول مرة أخرى.'); setEx(id,'no',sel); }
+    };
+    const sbtn = el('button','abtn alt','شوف الحل');
+    sbtn.onclick = ()=>{
+      btns.forEach((b,j)=>{ b.classList.remove('wrong'); if(j===q.answer) b.classList.add('right'); });
+      showSol(fb, q.options[q.answer], '');
+      setEx(id,'rev',q.answer); box.classList.add('revealed'); box.classList.remove('solved');
+    };
+    actions.appendChild(cbtn); actions.appendChild(sbtn);
+    box.appendChild(actions);
+    box.appendChild(fb);
+    if(st && st.st==='rev'){ btns.forEach((b,j)=>{ if(j===q.answer) b.classList.add('right'); }); showSol(fb, q.options[q.answer], ''); }
+    wrap.appendChild(box);
+  });
+  return wrap;
 }
 
 /* ---------- exercises ---------- */
@@ -612,6 +689,16 @@ function renderSolutions(){
       it.appendChild(body);
       sec.appendChild(it);
     });
+    if(u.listening && u.listening.questions){
+      u.listening.questions.forEach((q,i)=>{
+        const it = el('div','sol-item');
+        it.appendChild(el('span','sid','ص'+(i+1)));
+        const body = el('span');
+        body.appendChild(el('span','sa', q.options[q.answer]));
+        it.appendChild(body);
+        sec.appendChild(it);
+      });
+    }
     app.appendChild(sec);
   });
   const back = el('a','backlink','← رجوع إلى قائمة الوحدات'); back.href='#';

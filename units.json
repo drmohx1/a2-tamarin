@@ -189,7 +189,43 @@
     "sample": "Ich lerne Deutsch, weil ich in Deutschland studieren möchte. Meine Familie lebt nämlich schon in Berlin. Ich gehe jeden Tag in den Kurs, denn ich möchte schnell sprechen. Außerdem brauche ich die Sprache für meine Arbeit, weil ich Ingenieur werden will.",
     "sol_ar": "لاحظ: weil + فعل في النهاية، denn + ترتيب عادي، nämlich بعد الفعل."
    }
-  ]
+  ],
+  "listening": {
+   "title": "Ich bleibe heute zu Hause",
+   "audio": "a2-01.mp3",
+   "questions": [
+    {
+     "q": "لماذا يبقى في البيت؟",
+     "options": [
+      "لأنه مسافر",
+      "لأنه مريض",
+      "لأنه يعمل",
+      "لأنه في عطلة"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "لماذا يريد أن يتحسن بسرعة؟",
+     "options": [
+      "لأن عنده امتحاناً غداً",
+      "لأنه سيسافر",
+      "لأن أمه ستزوره",
+      "لأنه يريد العمل"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "لماذا لم يغضب مديره؟",
+     "options": [
+      "لأنه لا يعرف",
+      "لأنه كتب له في الصباح",
+      "لأنه في عطلة",
+      "لأنه لم يذهب منذ أسبوع"
+     ],
+     "answer": 1
+    }
+   ]
+  }
  },
  {
   "unit": 2,
@@ -357,7 +393,43 @@
     "sample": "Wenn ich frei habe, schlafe ich lange. Wenn das Wetter schön ist, gehe ich mit Freunden in den Park. Wenn es regnet, bleibe ich zu Hause und lese ein Buch. Am Abend koche ich oft, wenn ich nicht müde bin.",
     "sol_ar": "لاحظ تكرار wenn مع الفعل في النهاية."
    }
-  ]
+  ],
+  "listening": {
+   "title": "Wenn das Wetter gut ist",
+   "audio": "a2-02.mp3",
+   "questions": [
+    {
+     "q": "إلى أين يذهبون إذا كان الجو جيداً؟",
+     "options": [
+      "إلى الجبال",
+      "إلى البحيرة",
+      "إلى المدينة",
+      "إلى المطعم"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "ماذا يفعلون إذا أمطرت؟",
+     "options": [
+      "يذهبون للسباحة",
+      "يبقون في البيت ويلعبون الورق",
+      "يعملون",
+      "يسافرون"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "متى تأتي الأخت معهم؟",
+     "options": [
+      "دائماً",
+      "إذا كان عندها وقت",
+      "أبداً",
+      "إذا كان الجو بارداً"
+     ],
+     "answer": 1
+    }
+   ]
+  }
  },
  {
   "unit": 3,
@@ -529,7 +601,43 @@
     "sample": "Ich finde, dass Sprachen lernen viel Zeit braucht. Das ist aber nicht schlimm. Ich glaube, dass man jeden Tag ein bisschen üben muss. Das Wichtigste ist, dass man Freude daran hat.",
     "sol_ar": "لاحظ dass في الجمل الثانوية و das كضمير إشارة."
    }
-  ]
+  ],
+  "listening": {
+   "title": "Ich glaube, dass es klappt",
+   "audio": "a2-03.mp3",
+   "questions": [
+    {
+     "q": "ماذا يعتقد عن الامتحان؟",
+     "options": [
+      "إنه صعب",
+      "إنه ليس صعباً",
+      "إنه طويل",
+      "إنه غداً"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "ماذا يقول المعلم؟",
+     "options": [
+      "إن الوقت قصير",
+      "إن عندهم وقتاً كثيراً",
+      "إن الامتحان سهل",
+      "إنه لا يوجد امتحان"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "ماذا تريد؟",
+     "options": [
+      "أن تنجح في الدورة",
+      "أن تسافر",
+      "أن تعمل",
+      "أن تتوقف"
+     ],
+     "answer": 0
+    }
+   ]
+  }
  },
  {
   "unit": 4,
@@ -733,7 +841,43 @@
     "sample": "Mein Dorf ist kleiner als die Stadt. In der Stadt gibt es mehr Geschäfte, aber das Leben ist dort teurer. Auf dem Land ist es ruhiger und die Luft ist besser. Am besten finde ich die Nähe zur Natur. Am liebsten wohne ich aber in meinem Dorf.",
     "sol_ar": "لاحظ المقارنة بـ als والتفضيل بـ am ...sten."
    }
-  ]
+  ],
+  "listening": {
+   "title": "Welches Fahrrad ist besser?",
+   "audio": "a2-04.mp3",
+   "questions": [
+    {
+     "q": "أي دراجة أرخص؟",
+     "options": [
+      "الحمراء",
+      "الزرقاء",
+      "الاثنتان",
+      "لا يعرف"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "لماذا يفضّل الحمراء؟",
+     "options": [
+      "لأنها أجمل",
+      "لأنها أثبت وأسرع",
+      "لأنها أرخص",
+      "لأنها جديدة"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "أي دراجة يأخذ في النهاية؟",
+     "options": [
+      "الحمراء",
+      "الزرقاء",
+      "لا واحدة",
+      "يشتري اثنتين"
+     ],
+     "answer": 0
+    }
+   ]
+  }
  },
  {
   "unit": 5,
@@ -911,7 +1055,43 @@
     "sample": "Ich helfe meiner Mutter im Haushalt. Am Wochenende helfe ich meinem Bruder mit den Hausaufgaben. Meine Nachbarin dankt mir oft. Ich gebe ihr auch manchmal Obst aus dem Garten.",
     "sol_ar": "لاحظ: meiner Mutter، meinem Bruder، mir، ihr — كلها داتيف."
    }
-  ]
+  ],
+  "listening": {
+   "title": "Kannst du mir helfen?",
+   "audio": "a2-05.mp3",
+   "questions": [
+    {
+     "q": "ماذا يبحث عنه؟",
+     "options": [
+      "شقة السيدة كلاين",
+      "المصعد",
+      "الطبيب",
+      "المتجر"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "لماذا يستعمل الدرج؟",
+     "options": [
+      "لأن المصعد مكسور",
+      "لأنه يحب الدرج",
+      "لأن المصعد بعيد",
+      "لأنه ممنوع"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "ماذا يطلب المساعدة فيه؟",
+     "options": [
+      "حقيبته",
+      "طفله",
+      "مفتاحه",
+      "هاتفه"
+     ],
+     "answer": 0
+    }
+   ]
+  }
  },
  {
   "unit": 6,
@@ -1163,7 +1343,43 @@
     "sample": "Zum Frühstück esse ich meistens Brot mit Käse und trinke Tee. Mittags esse ich Reis mit Hähnchen und Salat. Ich esse gern Obst, besonders Bananen und Äpfel. Am Abend esse ich nur etwas Leichtes. Am liebsten trinke ich Wasser, weil es gesund ist.",
     "sol_ar": "لاحظ تنوّع الأفعال: essen، trinken، kaufen، وكلها تأخذ النصب."
    }
-  ]
+  ],
+  "listening": {
+   "title": "Was kaufen wir ein?",
+   "audio": "a2-06.mp3",
+   "questions": [
+    {
+     "q": "ماذا يحتاجون من الخضار؟",
+     "options": [
+      "طماطم وبطاطا وبصلاً",
+      "خساً وخياراً",
+      "جزراً فقط",
+      "لا شيء"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "ماذا كان في العرض اليوم؟",
+     "options": [
+      "الخبز",
+      "الجبنة",
+      "الحليب",
+      "الفواكه"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "ماذا يجب ألا ينسوا؟",
+     "options": [
+      "اللحم",
+      "الفواكه",
+      "الماء",
+      "البيض"
+     ],
+     "answer": 1
+    }
+   ]
+  }
  },
  {
   "unit": 7,
@@ -1359,7 +1575,43 @@
     "sample": "Ich habe einen Freund, der in Hamburg studiert. Das ist der Park, den ich am liebsten besuche. Meine Schwester, die in Berlin wohnt, kommt bald zu Besuch. Ich habe ein Fahrrad, das schon zehn Jahre alt ist.",
     "sol_ar": "لاحظ اختلاف ضمير الوصل حسب الجنس والحالة."
    }
-  ]
+  ],
+  "listening": {
+   "title": "Der Mann, der nebenan wohnt",
+   "audio": "a2-07.mp3",
+   "questions": [
+    {
+     "q": "كيف هو الجار؟",
+     "options": [
+      "غير ودود",
+      "ودود جداً",
+      "غريب",
+      "مريض"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "كيف شقته؟",
+     "options": [
+      "كبيرة ومظلمة",
+      "صغيرة ومشرقة",
+      "قديمة فقط",
+      "قذرة"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "من يلعب عندهم؟",
+     "options": [
+      "ابنهم",
+      "ابنتهم",
+      "جار آخر",
+      "طفل غريب"
+     ],
+     "answer": 1
+    }
+   ]
+  }
  },
  {
   "unit": 8,
@@ -1549,7 +1801,43 @@
     "sample": "Ich lasse meine Schuhe reparieren. Am Wochenende lasse ich meine Kinder lange schlafen. Ich höre die Vögel singen. Ich sehe meinen Nachbarn jeden Morgen zur Arbeit gehen.",
     "sol_ar": "لاحظ تركيب lassen + مصدر في النهاية، وأفعال الحواس مع المصدر."
    }
-  ]
+  ],
+  "listening": {
+   "title": "Ich lasse das reparieren",
+   "audio": "a2-08.mp3",
+   "questions": [
+    {
+     "q": "ماذا يفعل بالهاتف؟",
+     "options": [
+      "يبيعه",
+      "يعطيه ليُصلَّح",
+      "يشتري آخر",
+      "يرميه"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "كم يستغرق الإصلاح؟",
+     "options": [
+      "يوماً واحداً",
+      "يومين",
+      "أسبوعاً",
+      "ساعة"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "ماذا يسمع؟",
+     "options": [
+      "الأطفال يلعبون في الساحة",
+      "الموسيقى",
+      "التلفاز",
+      "المطر"
+     ],
+     "answer": 0
+    }
+   ]
+  }
  },
  {
   "unit": 9,
@@ -1793,7 +2081,43 @@
     "sample": "Im Sommer trage ich ein T-Shirt und eine kurze Hose. Ich trage auch gern Sandalen. Im Winter ziehe ich einen warmen Mantel an. Dazu trage ich eine Mütze und Handschuhe.",
     "sol_ar": "لاحظ النصب بعد tragen و anziehen."
    }
-  ]
+  ],
+  "listening": {
+   "title": "Was ziehst du an?",
+   "audio": "a2-09.mp3",
+   "questions": [
+    {
+     "q": "لماذا يرتدي معطفاً؟",
+     "options": [
+      "لأن الجو بارد",
+      "لأنه يحبه",
+      "لأنه يعمل",
+      "لأنه في عيد"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "ماذا تفضّل أخته؟",
+     "options": [
+      "المعطف",
+      "الجاكيت",
+      "الوشاح",
+      "القبعة"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "ما لون حذائه؟",
+     "options": [
+      "أسود",
+      "بني",
+      "أبيض",
+      "رمادي"
+     ],
+     "answer": 1
+    }
+   ]
+  }
  },
  {
   "unit": 10,
@@ -1982,7 +2306,43 @@
     "sample": "Guten Tag, kann ich Ihnen helfen? — Ja, ich suche eine Jacke für den Winter. — Welche Größe brauchen Sie? — Größe 50, und kann ich sie anprobieren?",
     "sol_ar": "لاحظ صيغ المجاملة و Fragen."
    }
-  ]
+  ],
+  "listening": {
+   "title": "Im Geschäft",
+   "audio": "a2-10.mp3",
+   "questions": [
+    {
+     "q": "ماذا تبحث عنه؟",
+     "options": [
+      "بنطالاً",
+      "بلوزة",
+      "معطفاً",
+      "حذاءً"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "ما مقاسها؟",
+     "options": [
+      "٣٦",
+      "٣٨",
+      "٤٠",
+      "٤٢"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "ما رأي البائعة؟",
+     "options": [
+      "إنها صغيرة",
+      "إنها تناسبها جيداً",
+      "إنها غالية",
+      "إنها قديمة"
+     ],
+     "answer": 1
+    }
+   ]
+  }
  },
  {
   "unit": 11,
@@ -2218,7 +2578,43 @@
     "sample": "Guten Tag, ich fühle mich seit drei Tagen nicht gut. Ich habe Kopfschmerzen und Fieber. Mein Hals tut weh und ich huste viel. Ich kann nachts nicht schlafen.",
     "sol_ar": "لاحظ: Ich habe … / Mein … tut weh / ich fühle mich …"
    }
-  ]
+  ],
+  "listening": {
+   "title": "Beim Arzt",
+   "audio": "a2-11.mp3",
+   "questions": [
+    {
+     "q": "ما الأعراض التي يشكو منها؟",
+     "options": [
+      "ألم بطن وسعال",
+      "صداع وألم حلق",
+      "حمى فقط",
+      "ألم ظهر"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "كم حبة يأخذ في اليوم؟",
+     "options": [
+      "واحدة",
+      "اثنتين",
+      "ثلاثاً",
+      "أربعاً"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "متى يعود إلى الطبيب؟",
+     "options": [
+      "الخميس",
+      "الجمعة",
+      "السبت",
+      "بعد أسبوع"
+     ],
+     "answer": 1
+    }
+   ]
+  }
  },
  {
   "unit": 12,
@@ -2414,7 +2810,43 @@
     "sample": "In meinem Zimmer steht ein Bett an der Wand. Über dem Bett hängt ein Bild. Mein Schreibtisch steht vor dem Fenster. Die Bücher liegen auf dem Regal. Meine Tasche steht neben dem Schrank.",
     "sol_ar": "لاحظ: an der Wand، über dem Bett (جر) و auf das Regal (نصب) عند الحركة."
    }
-  ]
+  ],
+  "listening": {
+   "title": "Wo ist die Katze?",
+   "audio": "a2-12.mp3",
+   "questions": [
+    {
+     "q": "أين القطة أولاً؟",
+     "options": [
+      "تحت السرير",
+      "على الخزانة",
+      "في المطبخ",
+      "على الطاولة"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "أين تجلس الآن؟",
+     "options": [
+      "تحت السرير",
+      "على الخزانة",
+      "على الطاولة",
+      "على الكرسي"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "أين يضع الحليب؟",
+     "options": [
+      "على الطاولة",
+      "في المطبخ",
+      "على الخزانة",
+      "تحت السرير"
+     ],
+     "answer": 1
+    }
+   ]
+  }
  },
  {
   "unit": 13,
@@ -2608,7 +3040,43 @@
     "sample": "Liebe Sara,\nwie geht es dir? Ich möchte dich am Samstag zum Essen einladen. Ich koche Reis mit Hähnchen. Kommst du um sieben Uhr?\nViele Grüße\nLina",
     "sol_ar": "التحية الشخصية Liebe + الاسم، والخاتمة Viele Grüße."
    }
-  ]
+  ],
+  "listening": {
+   "title": "Eine E-Mail an die Lehrerin",
+   "audio": "a2-13.mp3",
+   "questions": [
+    {
+     "q": "لمن الإيميل؟",
+     "options": [
+      "إلى المدير",
+      "إلى المعلمة",
+      "إلى الطبيب",
+      "إلى صديقة"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "لماذا لا تستطيع الحضور؟",
+     "options": [
+      "لأنها مريضة",
+      "لأنها يجب أن تذهب إلى الطبيب",
+      "لأنها مسافرة",
+      "لأنها تعمل"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "ماذا تطلب؟",
+     "options": [
+      "أن يعطوها علامة",
+      "أن يخبروها بما يجب تعويضه",
+      "أن يلغوا الدورة",
+      "أن يعيدوا المال"
+     ],
+     "answer": 1
+    }
+   ]
+  }
  },
  {
   "unit": 14,
@@ -2788,7 +3256,43 @@
     "sample": "Ich habe kein Auto, aber ich habe ein Fahrrad. Ich habe keine Geschwister. Ich trinke nicht gern Kaffee. Meine Wohnung ist nicht groß, aber sie ist schön. Ich gehe nicht oft ins Kino.",
     "sol_ar": "لاحظ: kein مع الأسماء النكرة، nicht مع الأفعال والصفات."
    }
-  ]
+  ],
+  "listening": {
+   "title": "Ich habe keine Zeit",
+   "audio": "a2-14.mp3",
+   "questions": [
+    {
+     "q": "لماذا لا يوجد وقت؟",
+     "options": [
+      "لأنه يجب أن يعمل",
+      "لأنه مسافر",
+      "لأنه مريض",
+      "لأنه نائم"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "كيف يذهب إلى العمل؟",
+     "options": [
+      "بالسيارة",
+      "بالباص",
+      "بالدراجة",
+      "سيراً"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "بماذا يفرح؟",
+     "options": [
+      "بالطقس",
+      "بالعطلة غداً",
+      "بالسيارة",
+      "بالعمل"
+     ],
+     "answer": 1
+    }
+   ]
+  }
  },
  {
   "unit": 15,
@@ -2969,7 +3473,43 @@
     "sample": "In meiner Stadt werden viele Häuser gebaut. Die Straßen werden jeden Tag gereinigt. Im Sommer werden viele Feste gefeiert. Die Busse werden regelmäßig kontrolliert.",
     "sol_ar": "لاحظ werden مع الجمع و wird مع المفرد."
    }
-  ]
+  ],
+  "listening": {
+   "title": "In unserer Firma",
+   "audio": "a2-15.mp3",
+   "questions": [
+    {
+     "q": "متى تُقرأ الرسائل؟",
+     "options": [
+      "في المساء",
+      "كل صباح",
+      "عند الظهر",
+      "يوم الجمعة"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "ماذا يحدث للموظفين الجدد؟",
+     "options": [
+      "يُدرَّبون أولاً",
+      "يُطردون",
+      "يعملون في البريد",
+      "لا شيء"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "حتى متى يُعمل يوم الجمعة؟",
+     "options": [
+      "حتى الظهر",
+      "حتى الثانية",
+      "حتى الرابعة",
+      "طوال اليوم"
+     ],
+     "answer": 1
+    }
+   ]
+  }
  },
  {
   "unit": 16,
@@ -3165,7 +3705,43 @@
     "sample": "Ich fahre morgens mit dem Bus zur Arbeit. Die Fahrt dauert dreißig Minuten. Im Bus darf man nicht telefonieren. Am Abend gehe ich zu Fuß nach Hause.",
     "sol_ar": "لاحظ mit + داتيف و zu Fuß."
    }
-  ]
+  ],
+  "listening": {
+   "title": "Mit dem Bus zur Arbeit",
+   "audio": "a2-16.mp3",
+   "questions": [
+    {
+     "q": "بماذا يذهب إلى العمل؟",
+     "options": [
+      "بالباص",
+      "بالقطار",
+      "بالدراجة",
+      "بالسيارة"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "أين يبدّل؟",
+     "options": [
+      "في السوق",
+      "في المحطة الرئيسية",
+      "في المدرسة",
+      "في البيت"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "ماذا لا يُسمح في الباص؟",
+     "options": [
+      "الكلام",
+      "الأكل",
+      "الجلوس",
+      "القراءة"
+     ],
+     "answer": 1
+    }
+   ]
+  }
  },
  {
   "unit": 17,
@@ -3378,7 +3954,43 @@
     "sample": "Meine Wohnung ist in einem alten Haus. Das große Wohnzimmer hat zwei helle Fenster. Auf dem kleinen Tisch steht eine grüne Pflanze. Ich habe einen bequemen Stuhl. Der neue Teppich ist grau.",
     "sol_ar": "لاحظ نهايات الصفات: alten، große، helle، kleinen، grüne، bequemen، neue."
    }
-  ]
+  ],
+  "listening": {
+   "title": "In einem kleinen Dorf",
+   "audio": "a2-17.mp3",
+   "questions": [
+    {
+     "q": "أين تسكن المرأة؟",
+     "options": [
+      "في مدينة كبيرة",
+      "في قرية صغيرة",
+      "في برلين",
+      "عند ابنها"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "ماذا تفعل كل صباح؟",
+     "options": [
+      "تشتري",
+      "تشرب شاياً وتقرأ الصحيفة",
+      "تطبخ",
+      "تعمل في الحديقة"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "ماذا يحدث يوم الأحد؟",
+     "options": [
+      "يأتي الأحفاد",
+      "تسافر",
+      "تعمل",
+      "لا شيء"
+     ],
+     "answer": 0
+    }
+   ]
+  }
  },
  {
   "unit": 18,
@@ -3533,6 +4145,42 @@
     "sample": "Meine Katze Mimi war klein und schwarz. Sie lebte bei meiner Großmutter in einem alten Haus. Jeden Morgen saß sie auf dem warmen Dach. Eines Tages kam ein neuer Hund in den Garten. Mimi war zuerst böse, aber dann spielten sie zusammen. Am Ende schliefen beide auf dem Sofa.",
     "sol_ar": "لاحظ war, lebte, saß, kam, spielten, schliefen — كلها ماضٍ."
    }
-  ]
+  ],
+  "listening": {
+   "title": "Die kleine Katze",
+   "audio": "a2-18.mp3",
+   "questions": [
+    {
+     "q": "أين تلعب القطة؟",
+     "options": [
+      "في البيت",
+      "في الحديقة",
+      "في الشارع",
+      "على السطح"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "ماذا تفعل فجأة؟",
+     "options": [
+      "تقفز على شجرة قديمة",
+      "تنام",
+      "تجري بعيداً",
+      "تأكل"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "كيف تنزل؟",
+     "options": [
+      "بنفسها",
+      "بالجار وسلّم",
+      "بالنافذة",
+      "لا تنزل"
+     ],
+     "answer": 1
+    }
+   ]
+  }
  }
 ]
