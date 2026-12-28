@@ -80,15 +80,29 @@ function updateProgress(){ pbar.style.width = overallPct()+'%'; }
 /* ---------- router ---------- */
 function route(){
   const h = location.hash.replace('#','');
-  if(h.startsWith('u')) renderUnit(parseInt(h.slice(1),10));
-  else if(h === 'solutions') renderSolutions();
+  const m = location.pathname.match(/^\/u(\d+)\/?$/);
+  if(h === 'solutions') renderSolutions();
   else if(h === 'print') renderPrint();
+  else if(m) renderUnit(parseInt(m[1],10));
+  else if(/^u\d+$/.test(h)) go('/u' + h.slice(1));
   else renderHome();
   window.scrollTo(0,0);
 }
+function go(path){
+  try{ history.pushState(null,'',path); }catch(e){ location.hash = (path.indexOf('#')>0? path.slice(path.indexOf('#')+1) : ''); }
+  route();
+}
+document.addEventListener('click', function(e){
+  const a = e.target && e.target.closest ? e.target.closest('a[href^="#"]') : null;
+  if(!a) return;
+  const href = a.getAttribute('href') || '';
+  if(/^#u\d+$/.test(href)){ e.preventDefault(); go('/u' + href.slice(2)); return; }
+  if(location.pathname !== '/'){ e.preventDefault(); go('/' + href); }
+});
 window.addEventListener('hashchange', route);
-document.getElementById('homeBtn').onclick = ()=>{ location.hash=''; };
-document.getElementById('solBtn').onclick = ()=>{ location.hash='solutions'; };
+window.addEventListener('popstate', route);
+document.getElementById('homeBtn').onclick = ()=>{ go('/'); };
+document.getElementById('solBtn').onclick = ()=>{ if(location.pathname !== '/'){ go('/#solutions'); } else { location.hash='solutions'; } };
 
 /* ---------- home ---------- */
 function renderHome(){
@@ -136,7 +150,7 @@ function renderHome(){
 /* ---------- unit ---------- */
 function renderUnit(n){
   const u = UNITS.find(x=>x.unit===n);
-  if(!u){ location.hash=''; return; }
+  if(!u){ history.replaceState(null,'','/'); renderHome(); return; }
   STATE.last = 'u'+n; saveState();
   topTitle.textContent = 'الوحدة '+n+' — '+u.title_ar;
   app.innerHTML = '';
@@ -229,7 +243,7 @@ function renderListening(u){
   const audio = document.createElement('audio');
   audio.controls = true;
   audio.preload = 'metadata';
-  audio.src = (L.audio || (u.site + '-' + String(u.unit).padStart(2,'0') + '.mp3'));
+  audio.src = '/' + (L.audio || (u.site + '-' + String(u.unit).padStart(2,'0') + '.mp3')).replace(/^\//,'');
   player.appendChild(audio);
   wrap.appendChild(player);
   const hint = el('div','listen-hint','يمكنك الاستماع أكثر من مرة. اضغط تشغيل ثم أجب عن الأسئلة.');
@@ -749,7 +763,7 @@ function renderPrint(){
 async function boot(){
   loadState();
   try{
-    const res = await fetch('units.json', {cache:'no-cache'});
+    const res = await fetch('/units.json', {cache:'no-cache'});
     UNITS = await res.json();
   }catch(e){
     app.innerHTML = '<div class="intro"><p>تعذّر تحميل بيانات التمارين.</p></div>';
